@@ -1861,7 +1861,9 @@
     {
       "titolo": "Sito di un installatore di allarmi, videosorveglianza e antenne: quali pagine creare",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-installatore-allarmi-videosorveglianza-antenne",
+      "data": "2026-11-28"
     },
     {
       "titolo": "Pagine dietro un login o un modulo: cosa resta invisibile a Google e agli assistenti AI",
