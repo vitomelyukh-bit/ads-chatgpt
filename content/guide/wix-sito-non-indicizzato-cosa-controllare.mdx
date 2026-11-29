@@ -1,0 +1,95 @@
+---
+title: "Wix: il sito non viene indicizzato, cosa controllare · TiTrovano"
+description: "Sito Wix assente da Google? Le impostazioni da controllare in ordine: indicizzazione del sito e delle pagine, password, piano, Search Console e Site Inspection."
+h1: "Wix: il sito non viene indicizzato da Google, cosa controllare?"
+rispostaBreve: "Controlla prima che il sito sia pubblicato e che nelle impostazioni SEO di Wix sia attiva l'opzione che lascia indicizzare il sito ai motori di ricerca. Poi guarda le singole pagine: ognuna ha un suo interruttore per l'indicizzazione, e le pagine con password o riservate ai membri restano fuori da Google. Se è tutto in ordine, collega Search Console e usa lo strumento Site Inspection di Wix per vedere pagina per pagina cosa ha deciso Google."
+tema: "seo"
+ordine: 100
+datePublished: "2026-11-29"
+dateModified: "2026-11-29"
+guideCorrelate:
+  - "wix-va-bene-per-la-seo"
+  - "rilevata-non-indicizzata-search-console"
+  - "wix-pagine-dinamiche-cms-pagine-vuote-google"
+faq:
+  - domanda: "Ho nascosto una pagina dal menu: Google la vede ancora?"
+    risposta: "Sì. Wix spiega che togliere una pagina dal menu non impedisce ai motori di ricerca di indicizzarla. Per tenerla fuori da Google devi spegnere l'interruttore di indicizzazione nelle impostazioni SEO di quella pagina."
+  - domanda: "Search Console segnala errori 403 sulle pagine riservate: devo preoccuparmi?"
+    risposta: "No. Secondo Wix, quando una pagina ha la password o è solo per i membri, Google riceve una risposta di accesso negato e la registra come errore. Non danneggia il resto del sito: quelle pagine semplicemente non vengono indicizzate."
+---
+
+## Il problema: «ho pubblicato il sito Wix, ma su Google non c'è»
+
+Il sito è online, lo apri dal telefono e funziona. Cerchi il nome della tua attività su Google e non esce niente, oppure escono solo la home e una pagina vecchia. Intanto i clienti che cercano i tuoi servizi trovano altri.
+
+Prima di pensare che Wix «non vada bene», fai i controlli in ordine. Su Wix le cause di un sito non indicizzato sono quasi sempre poche e concrete, e quasi tutte si trovano in due o tre schermate. Se invece il dubbio è se Wix sia adatto alla SEO in generale, ne parliamo in [Wix va bene per la SEO?](/guide/wix-va-bene-per-la-seo).
+
+## Primo passo: capire cosa manca davvero
+
+Scrivi su Google `site:` seguito dal tuo dominio, per esempio `site:studioaria.it`. Ti dice, a grandi linee, quali pagine Google ha già.
+
+- **Non esce nulla**: il problema riguarda tutto il sito. Parti dal controllo sull'impostazione generale.
+- **Escono alcune pagine e altre no**: il sito è indicizzato, ma qualcosa blocca le pagine mancanti. Parti dai controlli sulle singole pagine.
+
+Il comando `site:` è un'indicazione, non un elenco completo. Il dato preciso lo dà Search Console, che vediamo più avanti.
+
+## Controllo 1: l'indicizzazione del sito è attiva?
+
+Su Wix c'è un interruttore che vale per tutto il sito. La guida ufficiale sulla [gestione dell'indicizzazione del sito](https://support.wix.com/en/article/managing-search-engine-indexing-for-your-site) lo chiama **Let search engines index your site** e lo colloca nelle impostazioni SEO: dalla dashboard apri la sezione SEO, poi strumenti e impostazioni, poi impostazioni SEO. I nomi dei menu cambiano spesso: se non li trovi identici, cerca la voce sull'indicizzazione da parte dei motori di ricerca.
+
+Se l'interruttore è spento, Wix chiede ai motori di ricerca di non indicizzare il sito. Capita spesso quando chi ha costruito il sito lo ha nascosto mentre ci lavorava e poi si è dimenticato di riattivarlo.
+
+Wix ricorda anche che le stesse regole valgono per i crawler degli assistenti AI, cioè i programmi che leggono i siti per ChatGPT, Gemini o Perplexity. Un sito chiuso a Google rischia quindi di restare fuori anche dalle loro risposte.
+
+## Controllo 2: le singole pagine sono escluse?
+
+Ogni pagina Wix ha un suo interruttore, **Let search engines index this page**, nella parte delle impostazioni SEO di base della pagina. Wix spiega nella guida su come [escludere una pagina dai motori di ricerca](https://support.wix.com/en/article/hiding-a-page-from-search-engines-google) che, se lo spegni, la pagina riceve l'istruzione noindex e non compare nei risultati.
+
+Apri le impostazioni SEO delle pagine dei servizi che non trovi su Google e controlla una per una. Due cose da sapere:
+
+- **Nascondere una pagina dal menu non la esclude da Google.** Vale anche al contrario: una pagina che non vedi nel menu può essere comunque indicizzabile, oppure esclusa per sbaglio.
+- **Le pagine escluse non vengono analizzate dalla checklist SEO di Wix**, quindi la checklist non ti avvisa del problema.
+
+Se il sito usa pagine dinamiche collegate al CMS, le impostazioni SEO passano anche dal modello della pagina, che vale per tutti gli elementi della collezione: ne parliamo in [Wix: pagine dinamiche e collezioni del CMS](/guide/wix-pagine-dinamiche-cms-pagine-vuote-google).
+
+## Controllo 3: password e pagine per i membri
+
+Wix spiega nella guida sulla [protezione con password](https://support.wix.com/en/article/password-protecting-a-page) che le pagine protette non vengono visitate né indicizzate dai motori di ricerca. Lo stesso vale per le pagine private riservate ai membri.
+
+Va bene così per un'area clienti. Non va bene se, per esempio, hai messo la password su tutto il sito durante il rifacimento e poi l'hai lasciata. Se in Search Console vedi errori 403 su queste pagine, è il segnale che Google ha trovato la porta chiusa: la [guida di Wix sull'errore 403](https://support.wix.com/en/article/google-search-console-403-error) spiega che non danneggia il resto del sito.
+
+## Controllo 4: piano, dominio e Search Console
+
+Per collegare il sito a Search Console dalla checklist SEO di Wix servono un piano Premium e un dominio collegato, come spiega la guida su [come collegare il sito a Google](https://support.wix.com/en/article/connecting-your-site-to-google-in-the-wix-seo-setup-checklist). Con il collegamento Wix invia anche la sitemap.
+
+Se il sito è ancora sull'indirizzo gratuito wixsite, leggi prima [come passare a un dominio tuo senza perdere Google](/guide/wix-indirizzo-wixsite-dominio-tuo-google).
+
+## Controllo 5: cosa dice Google, pagina per pagina
+
+Con Search Console collegata, Wix mette a disposizione **Site Inspection**, uno strumento nella dashboard che mostra per ogni pagina se è indicizzata e, se no, il motivo indicato da Google. La [panoramica ufficiale di Site Inspection](https://support.wix.com/en/article/wix-site-inspection-an-overview) precisa che i dati si riferiscono all'ultima versione della pagina che Google conosce, quindi possono essere indietro rispetto al sito di oggi. Wix ricorda anche che non tutte le pagine devono essere indicizzate: le pagine doppie, per esempio, di solito restano fuori.
+
+In Search Console trovi le stesse informazioni nel [report sull'indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it) e, per una pagina sola, nello [strumento Controllo URL](https://support.google.com/webmasters/answer/9012289?hl=it), da cui puoi anche chiedere una nuova scansione. Chiederla non garantisce che la pagina compaia.
+
+I due messaggi più comuni hanno guide dedicate: [«Rilevata, ma attualmente non indicizzata»](/guide/rilevata-non-indicizzata-search-console) e [«Scansionata ma attualmente non indicizzata»](/guide/pagina-scansionata-non-indicizzata-search-console).
+
+## Se tutto è a posto ma la pagina non entra
+
+A volte le impostazioni sono giuste e Google sceglie comunque di non mostrare una pagina. Su un sito Wix succede spesso con pagine quasi vuote: una foto grande, un titolo e due righe. Google ha bisogno di testo che risponda a una ricerca.
+
+Un esempio, con nomi di fantasia, per uno studio di pilates:
+
+> Prima: pagina «Reformer» con una foto, il titolo «Reformer» e il pulsante «Prenota».
+
+> Dopo: «Pilates reformer per principianti: come funziona la prima lezione · Studio Aria», con chi può iniziare, quanto dura una lezione, quante persone ci sono in sala, cosa portare e come prenotare la prova.
+
+E serve pazienza: un sito nuovo non entra in un giorno. Su quanto può volerci, secondo Google, c'è la guida [quanto tempo serve perché Google mostri le pagine nuove](/guide/quanto-tempo-google-mostra-pagine-nuove-sito).
+
+## Cosa non fare
+
+- **Non creare copie della stessa pagina** con il nome di un paese diverso per «farti trovare ovunque»: le [norme anti-spam di Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=it) le considerano pagine doorway.
+- **Non chiedere l'indicizzazione ogni giorno** della stessa pagina: non accelera nulla.
+- **Non toccare il robots.txt** di Wix se non sai cosa stai cambiando: un errore lì può bloccare tutto il sito.
+
+## Se non hai tempo di farlo da solo
+
+I controlli di questa guida li fai in mezz'ora. Scrivere ogni settimana le pagine che i tuoi clienti cercano è un altro lavoro. Se preferisci affidarlo a noi, [prenota la consulenza gratuita](/#attiva): guardiamo il tuo sito Wix come lo vede Google e ti diciamo da dove partire.
