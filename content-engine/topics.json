@@ -1868,7 +1868,9 @@
     {
       "titolo": "Pagine dietro un login o un modulo: cosa resta invisibile a Google e agli assistenti AI",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "pagine-login-modulo-invisibili-google-assistenti-ai",
+      "data": "2026-11-29"
     },
     {
       "titolo": "Webflow: pagine delle collezioni CMS vuote o doppie, come evitarle su Google",
