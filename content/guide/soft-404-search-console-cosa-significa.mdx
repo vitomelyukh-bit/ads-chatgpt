@@ -1,0 +1,110 @@
+---
+title: "«Soft 404» in Search Console: cosa significa e cosa fare · TiTrovano"
+description: "Search Console segnala pagine «Soft 404»? Cosa vuol dire, perché succede su WordPress, Wix e Shopify, come decidere se riempire, togliere o reindirizzare la pagina."
+h1: "«Soft 404» in Search Console: cosa significa per il sito di un'attività?"
+rispostaBreve: "Vuol dire che Google ha visitato una pagina che sembra vuota o di errore, ma il sito risponde come se fosse tutto a posto. Se la pagina deve esistere, riempila o controlla che si carichi bene per Google; se non serve più, falla rispondere con un vero 404 o 410, oppure reindirizzala alla pagina che ne prende davvero il posto. Non mandare tutto alla home: Google tratta anche quello come un soft 404."
+tema: "seo"
+ordine: 100
+datePublished: "2026-11-29"
+dateModified: "2026-11-29"
+guideCorrelate:
+  - "errore-404-search-console-pagine-non-esistono"
+  - "pagina-scansionata-non-indicizzata-search-console"
+  - "wix-pagine-dinamiche-cms-pagine-vuote-google"
+faq:
+  - domanda: "Un soft 404 penalizza tutto il sito?"
+    risposta: "Google non lo descrive come una penalizzazione: la pagina segnalata semplicemente non viene mostrata nei risultati. Il problema è quando succede a una pagina che ti porta clienti, o quando sono tante e Google perde tempo su pagine inutili."
+  - domanda: "Devo chiedere l'indicizzazione di ogni pagina dopo averla sistemata?"
+    risposta: "Non serve per tutte. Per una o due pagine importanti puoi usare lo strumento Controllo URL. Per un gruppo di pagine con lo stesso problema è più comodo il pulsante di convalida nel report Indicizzazione delle pagine."
+---
+
+## Il messaggio: «Soft 404», ma la pagina c'è
+
+Apri Search Console, vai nel report sull'indicizzazione e trovi la voce **Soft 404** accanto a pagine che, quando le apri, si vedono. A volte è una categoria del blog, a volte una scheda prodotto, a volte proprio la pagina di un servizio. È una segnalazione che confonde, perché il sito non dà nessun errore.
+
+Il punto è questo: quelle pagine non compaiono su Google. Se tra loro c'è «Assistenza caldaie» o «Pulizia dei denti», è una pagina che non porta più telefonate. Se invece sono pagine inutili, è un segnale che il sito ne ha troppe.
+
+## Cosa vuol dire, in parole semplici
+
+Quando qualcuno apre una pagina, il server risponde con un codice. 200 significa «ecco la pagina», 404 significa «questa pagina non esiste». Un soft 404 è una via di mezzo: il server risponde 200, ma la pagina, a guardarla, dice «non trovato» oppure è quasi vuota.
+
+Google lo spiega nella pagina sui [codici di stato HTTP e gli errori di rete](https://developers.google.com/search/docs/crawling-indexing/http-network-errors?hl=it): una pagina che dice all'utente che non esiste, ma risponde con un codice di successo, è un soft 404. Google non la mostra nei risultati.
+
+La differenza con un 404 vero l'abbiamo spiegata in [errore 404: cosa fare con le pagine che non esistono più](/guide/errore-404-search-console-pagine-non-esistono). Qui ci concentriamo sul soft 404, che ha cause e soluzioni sue.
+
+## Dove trovarlo e come leggerlo
+
+Nel [report Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it) apri la voce «Soft 404». Vedi l'elenco degli indirizzi segnalati e un esempio per ciascuno.
+
+Prima di correggere, dividi l'elenco in due gruppi:
+
+- **Pagine che non devono esistere**: categorie vuote, risultati di ricerca interna, vecchie offerte, prodotti tolti dal catalogo.
+- **Pagine che devono esistere**: servizi, prodotti in vendita, pagine dei contatti o delle sedi.
+
+Per ogni pagina del secondo gruppo, usa lo [strumento Controllo URL](https://support.google.com/webmasters/answer/9012289?hl=it) e guarda la pagina come l'ha vista Google. Spesso la sorpresa è lì: tu vedi testo e foto, Google vede un riquadro vuoto o un messaggio di errore.
+
+## Le cause più comuni, piattaforma per piattaforma
+
+### WordPress
+
+- Pagine di **categoria o tag** con zero articoli, o con un solo articolo e nessun testo.
+- Pagine dei **risultati della ricerca interna** finite nella sitemap o linkate da qualche parte.
+- Pagine il cui contenuto arriva da un **plugin** che a Google non si carica, per esempio un elenco di servizi caricato dopo l'apertura della pagina.
+
+Per le pagine di tag e archivi che non servono c'è una guida dedicata: [togliere da Google tag, autori e allegati](/guide/wordpress-togliere-pagine-inutili-tag-autori-allegati).
+
+### Wix
+
+Il caso tipico sono le **pagine dinamiche** collegate al CMS: ogni elemento della collezione diventa una pagina, anche se è un elemento di prova con metà dei campi vuoti. Ne parliamo in [Wix: pagine dinamiche e pagine vuote su Google](/guide/wix-pagine-dinamiche-cms-pagine-vuote-google).
+
+### Shopify
+
+Prodotti **esauriti** ridotti a titolo, foto e scritta «Esaurito», e **collezioni** rimaste senza prodotti. Cosa fare con le schede dei prodotti che non vendi più lo trovi in [Shopify: prodotti esauriti o tolti dal catalogo](/guide/shopify-prodotti-esauriti-tolti-catalogo-pagina).
+
+### Qualunque piattaforma
+
+- **Reindirizzamenti verso la home** di pagine che non esistono più. Per Google la home non è un sostituto di «Riparazione tapparelle», e tratta il reindirizzamento come un soft 404.
+- **Pagine di servizio con due righe**: un titolo, una foto e il pulsante «Contattaci». Google può scambiarle per pagine di errore.
+- **Pagine segnaposto** come «Prossimamente» o «Pagina in costruzione», lasciate online per mesi.
+
+## Cosa fare, caso per caso
+
+### La pagina non serve più
+
+Se non c'è una pagina che ne prenda il posto, falla rispondere con un **404** o un **410**, come indica Google nella pagina sui codici di stato. Toglila dal menu, dai link interni e dalla sitemap. Una pagina di errore ben fatta resta utile a chi ci arriva: un rimando ai servizi principali e il numero di telefono.
+
+### La pagina è stata spostata
+
+Se esiste una pagina nuova con lo stesso contenuto, usa un **reindirizzamento 301** verso quella pagina, non verso la home o una categoria generica.
+
+### La pagina deve esistere ma è vuota
+
+Riempila con quello che un cliente vuole sapere. Un esempio, con nomi di fantasia, per un tecnico di climatizzatori:
+
+> Prima: «Manutenzione climatizzatori». Una foto, una riga («Offriamo manutenzione professionale») e il pulsante «Contattaci».
+
+> Dopo: «Manutenzione climatizzatori: cosa facciamo in un intervento». Cosa controlla il tecnico (filtri, scarico della condensa, unità esterna), quanto dura di solito una visita, quali marche seguite, in quali zone andate, come prenotare e cosa preparare prima che arrivi il tecnico.
+
+Quanto testo serve, e come scriverlo senza allungare, lo spieghiamo in [pagine di servizio troppo corte](/guide/pagine-servizio-troppo-corte-quanto-testo-serve).
+
+### La pagina è piena ma Google la vede vuota
+
+Google scrive che, quando una pagina valida viene segnalata come soft 404, spesso non si è caricata bene per lui: mancavano risorse importanti o compariva un messaggio di errore mentre veniva elaborata. Nel Controllo URL guarda la pagina sottoposta a scansione e lo screenshot.
+
+Se il testo manca, chiedi a chi gestisce il sito di verificare che i contenuti principali non dipendano da uno script che a Google non arriva, e che il robots.txt non blocchi file necessari. Il tema è approfondito in [testi caricati con JavaScript](/guide/testi-caricati-javascript-google-assistenti-ai). Vale anche per gli assistenti AI come ChatGPT, Gemini e Perplexity: se il testo non è nella pagina quando la leggono, per loro quel servizio non c'è.
+
+## Dopo la correzione: la convalida
+
+Quando hai sistemato tutte le pagine dello stesso gruppo, torna sulla voce «Soft 404» del report e premi **Convalida correzione**. La guida al report spiega che conviene correggere prima tutte le pagine con quel problema, perché la convalida si ferma alla prima che trova ancora sbagliata, e che il controllo può richiedere fino a circa due settimane. Se fallisce, puoi ripeterla.
+
+Non tutte le pagine devono sparire dall'elenco. Un risultato di ricerca interna segnalato come soft 404 non è un problema da inseguire: basta che non sia linkato e non sia nella sitemap.
+
+## Cosa non fare
+
+- **Non reindirizzare tutto alla home** per «svuotare» il report: Google lo tratta comunque come un soft 404.
+- **Non gonfiare le pagine con testo di riempimento** o con lo stesso paragrafo copiato su ogni servizio: le [norme anti-spam di Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=it) considerano spam le pagine fatte in serie o piene di parole chiave, scritte per i motori di ricerca e non per le persone.
+- **Non creare pagine vuote in anticipo** per servizi o zone che ancora non hai: pubblicale quando hai qualcosa da scriverci.
+
+## Se non hai tempo di farlo da solo
+
+Separare le pagine da togliere da quelle da riempire richiede un pomeriggio con Search Console aperta, e scrivere le pagine dei servizi è un lavoro che continua. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme le pagine segnalate e decidiamo da quali partire.
