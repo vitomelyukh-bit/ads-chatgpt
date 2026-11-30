@@ -1903,7 +1903,9 @@
     {
       "titolo": "Stesso nome di un'altra attività in un'altra zona: come aiutare Google e le AI a non confonderti",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "stesso-nome-altra-attivita-altra-zona-google-ai",
+      "data": "2026-11-30"
     },
     {
       "titolo": "Indirizzi delle pagine con maiuscole, accenti o spazi: creano problemi su Google?",
