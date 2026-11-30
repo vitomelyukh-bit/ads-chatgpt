@@ -1884,7 +1884,9 @@
     {
       "titolo": "Il sito di prova o la copia di sviluppo è finita su Google: come toglierla",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-di-prova-copia-sviluppo-finita-su-google",
+      "data": "2026-11-30"
     },
     {
       "titolo": "Sito di un centro riparazione smartphone e computer: pagine per modelli e guasti",

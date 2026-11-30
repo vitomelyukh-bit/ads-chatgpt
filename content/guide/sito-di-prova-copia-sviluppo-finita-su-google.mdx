@@ -1,0 +1,96 @@
+---
+title: "Sito di prova finito su Google: come toglierlo · TiTrovano"
+description: "La copia di prova o di sviluppo del sito compare su Google? Come trovarla, toglierla con password, noindex o reindirizzamenti e nasconderla subito con Rimozioni."
+h1: "Il sito di prova o la copia di sviluppo è finita su Google: come toglierla?"
+rispostaBreve: "Se la copia di prova non serve più, eliminala o reindirizza ogni sua pagina alla pagina corrispondente del sito vero. Se serve ancora, proteggila con una password oppure con un noindex che Google possa leggere. Per farla sparire subito dai risultati usa lo strumento Rimozioni di Search Console, ricordando che dura circa sei mesi e funziona solo insieme a una di queste soluzioni."
+tema: "seo"
+ordine: 100
+datePublished: "2026-11-30"
+dateModified: "2026-11-30"
+guideCorrelate:
+  - "sito-vecchio-da-rifare-non-perdere-posizioni"
+  - "bloccata-da-robots-txt-search-console"
+  - "esclusa-tag-noindex-search-console"
+faq:
+  - domanda: "Basta bloccare la copia di prova nel robots.txt?"
+    risposta: "No. Il robots.txt chiede a Google di non leggere le pagine, ma un indirizzo già trovato può restare nei risultati. E se Google non può leggere la pagina, non vede nemmeno il noindex. Meglio una password, o un noindex lasciato leggibile."
+  - domanda: "La copia di prova può danneggiare il sito vero?"
+    risposta: "Può fargli concorrenza con le stesse pagine e confondere i clienti con prezzi, orari o numeri vecchi. Google può anche scegliere la copia come pagina principale al posto di quella vera. Per questo conviene toglierla appena te ne accorgi."
+---
+
+## Il problema: cerchi il tuo nome e trovi la copia
+
+Cerchi la tua attività su Google e, accanto al sito vero, compare un indirizzo strano: `prova.tuosito.it`, `dev.tuosito.it`, un dominio temporaneo dell'hosting o quello dell'agenzia che ha fatto il sito. Dentro ci sono le tue pagine, magari con prezzi vecchi, testi provvisori o il modulo di contatto che non arriva a nessuno.
+
+Costa clienti in due modi. Chi ci finisce sopra legge informazioni sbagliate o scrive a una casella che nessuno guarda. E le due versioni si fanno concorrenza: Google vede le stesse pagine due volte e può scegliere quella sbagliata come principale, come spieghiamo in [«Duplicata, Google ha scelto una pagina canonica diversa»](/guide/duplicata-google-canonica-diversa-search-console).
+
+## Primo passo: trova tutte le copie
+
+Su Google scrivi `site:` seguito dall'indirizzo della copia, per esempio `site:prova.tuosito.it`. Vedi quante pagine sono state trovate. Poi chiedi a chi ha fatto il sito quali altri indirizzi ha usato durante il lavoro: a volte le copie sono due o tre.
+
+I posti dove capita più spesso:
+
+- un **sottodominio** di prova come `dev.`, `test.`, `staging.` o `nuovo.`;
+- l'**indirizzo temporaneo** che l'hosting assegna prima di collegare il dominio;
+- la **copia sul server dell'agenzia**, con il loro dominio;
+- su Webflow, l'indirizzo **webflow.io** che resta pubblicato accanto al dominio vero, di cui parliamo in [Webflow e SEO: cosa controllare](/guide/webflow-seo-cosa-controllare-sito-su-misura).
+
+## Secondo passo: decidi cosa farne
+
+La domanda è una sola: la copia serve ancora?
+
+### Non serve più
+
+Hai due strade. La più pulita, se la copia ha le stesse pagine del sito vero, è un **reindirizzamento permanente (301)** di ogni pagina verso la pagina corrispondente del sito vero: chi arriva da un vecchio link finisce nel posto giusto. Se invece la copia ha pagine che non esistono più, eliminala: il server risponde con un errore 404 o 410 e Google la toglie quando ripassa.
+
+La pagina di Google su [come rimuovere da Google una pagina del tuo sito](https://developers.google.com/search/docs/crawling-indexing/remove-information?hl=it) indica proprio l'eliminazione come il modo più sicuro per tenere un contenuto fuori dai risultati.
+
+### Serve ancora, per provare le modifiche
+
+Allora mettila dietro una **password**. È la soluzione più solida: Google e gli altri motori non possono leggere pagine protette, e nemmeno un cliente curioso. Molti pannelli di hosting permettono di proteggere con password una cartella o un sottodominio; se non lo trovi, chiedilo a chi gestisce il server.
+
+L'alternativa è il **noindex**, un'istruzione nella pagina che dice a Google di non mostrarla. La guida su [come bloccare l'indicizzazione con noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing?hl=it) spiega il punto che molti sbagliano: Google deve poter leggere la pagina per vedere il noindex. Se nello stesso momento la copia è bloccata nel robots.txt, il noindex non arriva mai e la pagina può restare nei risultati. Il blocco nel robots.txt aggiungilo, se vuoi, solo quando le pagine sono sparite.
+
+Su WordPress, nelle impostazioni di lettura, c'è un'opzione per chiedere ai motori di ricerca di non indicizzare il sito. Va bene sulla copia di prova, ma è una richiesta, non una protezione: se la copia è già su Google, la password resta più efficace.
+
+## Terzo passo: nascondila subito con Rimozioni
+
+Le soluzioni sopra funzionano quando Google ripassa sulle pagine, e può volerci del tempo. Per farle sparire prima dai risultati c'è lo [strumento Rimozioni di Search Console](https://support.google.com/webmasters/answer/9689846?hl=it).
+
+Due cose da sapere:
+
+- **devi verificare la copia come proprietà** in Search Console, perché lo strumento funziona solo sugli indirizzi di cui risulti proprietario. Se non hai mai collegato Search Console, parti da [come collegarla al tuo sito](/guide/collegare-search-console-wordpress-wix-shopify);
+- **è temporaneo**: secondo Google la rimozione dura circa sei mesi. Se nel frattempo la copia è ancora aperta e senza noindex, poi torna.
+
+Fai molta attenzione all'indirizzo che scrivi. Lo strumento può nascondere tutte le pagine che iniziano con un certo prefisso: se per errore inserisci il dominio del sito vero, nascondi il sito vero.
+
+## Quarto passo: controlla il sito vero
+
+Quando una copia di prova finisce su Google, spesso c'è un problema anche dall'altra parte. Controlla questi tre punti sul sito vero:
+
+- **non è bloccato**: il blocco messo durante i lavori a volte passa anche sul sito pubblicato. Se Search Console segnala pagine bloccate, leggi [«Bloccata da robots.txt»](/guide/bloccata-da-robots-txt-search-console) e [«Esclusa in base al tag noindex»](/guide/esclusa-tag-noindex-search-console);
+- **il tag canonico punta a sé stesso**: il tag canonico è la riga che indica a Google qual è la versione principale di una pagina. Se nel sito vero punta ancora agli indirizzi della copia, stai dicendo a Google che la principale è quella sbagliata;
+- **niente link verso la copia**: menu, pulsanti, immagini e sitemap a volte contengono ancora gli indirizzi di prova. Ogni link così aiuta Google a ritrovare la copia.
+
+Per il prossimo rifacimento, i controlli del giorno del lancio sono in [sito vecchio da rifare: come non perdere le posizioni](/guide/sito-vecchio-da-rifare-non-perdere-posizioni).
+
+## Un messaggio da mandare a chi gestisce il sito
+
+Se il sito lo segue un'agenzia o un tecnico, scrivigli una richiesta precisa. Un esempio, con nomi di fantasia:
+
+> Ciao Luca, cercando su Google «Studio dentistico Ferri» esce anche prova.studioferri.it, con i vecchi orari. Ti chiedo di: 1) proteggere con password tutto il sottodominio di prova, oppure reindirizzare ogni pagina alla stessa pagina su studioferri.it se non serve più; 2) controllare che sul sito vero il tag canonico, la sitemap e i link non contengano indirizzi di prova; 3) dirmi se ci sono altre copie online. Poi chiedo io la rimozione temporanea in Search Console. Grazie!
+
+## Cosa vedono gli assistenti AI
+
+Anche ChatGPT, Gemini e Perplexity possono leggere pagine pubbliche, copia di prova compresa. Se lì ci sono numeri di telefono o prezzi vecchi, possono ripeterli. La password è l'unica soluzione che chiude la porta a tutti; il noindex è un'istruzione pensata per i motori di ricerca, e non sai in anticipo come la tratterà ogni servizio. Perché un assistente legga le informazioni giuste, il sito vero deve averle scritte bene, come spieghiamo in [cosa legge l'AI del tuo sito](/guide/cosa-legge-ai-del-tuo-sito).
+
+## Cosa non fare
+
+- **Non affidarti solo al robots.txt**: blocca la lettura, non toglie le pagine già trovate.
+- **Non usare solo lo strumento Rimozioni**: dopo circa sei mesi le pagine possono tornare.
+- **Non reindirizzare tutta la copia alla home** del sito vero: chi arriva da un link a «Implantologia» deve trovare quella pagina, non la home.
+- **Non cancellare la copia senza controllare i link**: se il sito vero la richiama ancora per immagini o moduli, rischi di rompere pagine funzionanti.
+
+## Se non hai tempo di farlo da solo
+
+Trovare tutte le copie, scegliere tra password, noindex e reindirizzamenti e seguire la rimozione in Search Console richiede qualche ora e un po' di pazienza. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme cosa compare su Google e da dove partire.
