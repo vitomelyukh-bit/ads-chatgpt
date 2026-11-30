@@ -1891,7 +1891,9 @@
     {
       "titolo": "Sito di un centro riparazione smartphone e computer: pagine per modelli e guasti",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-centro-riparazione-smartphone-computer-modelli-guasti",
+      "data": "2026-11-30"
     },
     {
       "titolo": "Wix Multilingual: sito in due lingue, cosa controllare perché Google mostri la versione giusta",
