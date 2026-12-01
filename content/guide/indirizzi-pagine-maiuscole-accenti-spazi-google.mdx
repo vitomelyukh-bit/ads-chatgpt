@@ -1,0 +1,100 @@
+---
+title: "Indirizzi con maiuscole, accenti o spazi: è un problema? · TiTrovano"
+description: "Pagine con indirizzi come /Servizi, /perché-noi o /riparazione%20caldaie? Cosa dice Google, quando crea pagine doppie e come sistemarli senza perdere visite."
+h1: "Indirizzi delle pagine con maiuscole, accenti o spazi: creano problemi su Google?"
+rispostaBreve: "Di solito Google li legge, ma possono creare piccoli guai: un indirizzo con maiuscole e lo stesso in minuscolo sono due indirizzi diversi, gli accenti nei link condivisi diventano sequenze di simboli e gli spazi spezzano i link nei messaggi. Per le pagine nuove usa parole minuscole, senza accenti e separate da trattini. Le pagine già online e funzionanti cambiale solo se c'è un motivo concreto, sempre con un reindirizzamento permanente dal vecchio indirizzo al nuovo."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-01"
+dateModified: "2026-12-01"
+guideCorrelate:
+  - "duplicata-google-canonica-diversa-search-console"
+  - "wordpress-indirizzi-pagine-date-numeri-cambiarli"
+  - "stessa-pagina-indirizzi-diversi-www-http-come-sistemare"
+faq:
+  - domanda: "Avere le maiuscole nell'indirizzo fa scendere la pagina su Google?"
+    risposta: "Non è una penalizzazione. Il rischio è un altro: se il sito apre la stessa pagina sia con le maiuscole sia in minuscolo, Google la trova due volte e deve scegliere quale mostrare, e può scegliere quella che non volevi."
+  - domanda: "Posso usare le lettere accentate nell'indirizzo?"
+    risposta: "Sì, Google le accetta. Però nei link copiati e condivisi spesso compaiono come sequenze di simboli poco leggibili, e qualche strumento le gestisce male. Per un sito in italiano è più pratico scrivere la lettera senza accento: «perche-sceglierci» invece di «perché-sceglierci»."
+---
+
+## Il dubbio: quell'indirizzo strano è un problema?
+
+Copi il link di una pagina del tuo sito per mandarlo a un cliente su WhatsApp e viene fuori qualcosa come `tuosito.it/Servizi/Riparazione%20Caldaie`. Oppure ti accorgi che la pagina «Perché sceglierci» ha nell'indirizzo una sequenza di simboli al posto della «é». Ti chiedi se Google la legge male, e se per questo la pagina non compare.
+
+La risposta breve è che Google, di solito, la legge. I problemi veri sono altri, e più concreti: pagine doppie, link che si rompono quando li condividi, regole che non funzionano come pensavi. Vediamo quali, e cosa conviene fare.
+
+## Cosa dice Google sugli indirizzi
+
+Nella guida sulla [struttura degli URL](https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=it) Google chiede indirizzi semplici e descrittivi, con parole che il tuo pubblico capisce. Consiglia di separare le parole con i **trattini** (`-`) e non con i trattini bassi (`_`), che in informatica servono a unire le parole invece di separarle. Spiega anche che i caratteri fuori dall'alfabeto inglese di base, come le lettere accentate, nei link vanno codificati: cioè trasformati in sequenze di simboli che iniziano con il segno di percentuale.
+
+Nella sua [guida introduttiva alla SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=it) Google ricorda poi che le parole nell'indirizzo hanno un effetto minimo sul posizionamento. Quindi non stiamo parlando di un trucco per salire nei risultati, ma di ordine: evitare pagine doppie e link che non si aprono.
+
+## Maiuscole: la stessa pagina può diventare due
+
+Per Google, `/Servizi` e `/servizi` sono **due indirizzi diversi**. Il nome del dominio non fa differenza tra maiuscole e minuscole, il resto dell'indirizzo sì.
+
+Il guaio nasce quando il sito apre la stessa pagina con entrambe le scritture. Succede, per esempio, se nel menu c'è un link a `/Contatti` e in un articolo uno a `/contatti`. Google trova due copie dello stesso contenuto e sceglie lui quale mostrare, come spiega la guida su [come indicare la versione preferita di pagine doppie](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=it). In Search Console lo vedi come pagina duplicata: cosa significa lo abbiamo spiegato in [«Duplicata, Google ha scelto una pagina canonica diversa»](/guide/duplicata-google-canonica-diversa-search-console).
+
+C'è anche un effetto meno noto. Nel file robots.txt, che dice a Google quali pagine non visitare, le regole tengono conto delle maiuscole: lo scrive Google nella sua [guida alle specifiche del robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt?hl=it). Una regola che blocca `/area-riservata` non blocca `/Area-Riservata`.
+
+## Accenti: funzionano, ma complicano la vita
+
+Un indirizzo come `/perché-sceglierci` funziona. Ma quando qualcuno copia il link, la «é» compare spesso come una sequenza di simboli e numeri. Chi riceve il messaggio vede un link lungo e poco chiaro, e alcuni programmi di posta o di messaggistica lo tagliano nel punto sbagliato.
+
+C'è poi il rischio di scritture diverse della stessa pagina: chi gestisce il sito scrive a mano un link a `/perche-sceglierci`, senza accento, e la pagina non si apre. Per un sito in italiano la scelta più semplice è scrivere le parole senza accento negli indirizzi. Il titolo e il testo della pagina restano scritti correttamente, con tutti gli accenti.
+
+## Spazi e simboli: da evitare
+
+Uno spazio in un indirizzo non può restare uno spazio: il browser lo trasforma in `%20` o in un segno `+`. Il risultato è un link che si legge male e che, incollato in un messaggio, spesso si interrompe al primo spazio. Lo stesso vale per apostrofi, virgolette, «&» e punti interrogativi messi nel nome della pagina.
+
+Capita soprattutto con i file: un listino caricato come «Listino Prezzi 2026 DEF.pdf» diventa un indirizzo pieno di simboli. Prima di caricarlo, rinomina il file con parole minuscole e trattini.
+
+## Esempi prima e dopo
+
+Ecco come potrebbero cambiare gli indirizzi del sito di un'officina di fantasia, «Officina Ferri»:
+
+> Prima: `/Servizi/Cambio_Gomme` — Dopo: `/servizi/cambio-gomme`
+
+> Prima: `/perché-sceglierci` — Dopo: `/perche-sceglierci`
+
+> Prima: `/revisione auto e tagliando` — Dopo: `/revisione-tagliando`
+
+> Prima: `/files/Listino Officina DEF.pdf` — Dopo: `/files/listino-officina.pdf`
+
+Le regole sono poche: lettere minuscole, nessun accento, trattini tra le parole, solo le parole che servono a capire di cosa parla la pagina.
+
+## Come controllare il tuo sito
+
+1. **Apri la sitemap**, di solito all'indirizzo `/sitemap.xml` del tuo dominio. Scorri l'elenco e cerca maiuscole, simboli con il segno di percentuale e trattini bassi. Se non sai dove trovarla, leggi [dove si trova la sitemap](/guide/sitemap-dove-si-trova-come-inviarla-google).
+2. **Fai una prova con le maiuscole.** Prendi una pagina importante, per esempio `/contatti`, e scrivila a mano come `/Contatti`. Se si apre la stessa pagina con l'indirizzo in maiuscolo, il sito risponde con due indirizzi alla stessa pagina.
+3. **Guarda Search Console.** Nel [report Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it) cerca le voci sulle pagine duplicate e controlla se gli esempi differiscono solo per maiuscole o accenti.
+
+## Cosa fare se trovi indirizzi da sistemare
+
+**Le pagine nuove** falle subito con indirizzi puliti. Su WordPress l'indirizzo viene creato dal titolo e la funzione che lo prepara, descritta nella [documentazione per gli sviluppatori](https://developer.wordpress.org/reference/functions/sanitize_title/), di solito toglie gli accenti, mette le minuscole e trasforma gli spazi in trattini. Controllalo comunque prima di pubblicare. Su Wix, Shopify e Squarespace l'indirizzo si modifica dalle impostazioni di ogni pagina: ricontrollalo quando lo scrivi a mano.
+
+**Le pagine già online** che funzionano e portano visite cambiale solo se c'è un motivo concreto: pagine doppie, link che si rompono, indirizzi illeggibili. Se le cambi:
+
+- crea un **reindirizzamento permanente** (301) dal vecchio indirizzo al nuovo, come indica Google nella guida su [reindirizzamenti e Ricerca Google](https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=it);
+- aggiorna i **link interni** nel menu, nel piè di pagina e negli articoli;
+- controlla che la **sitemap** mostri i nuovi indirizzi;
+- aggiorna i link che controlli tu fuori dal sito: scheda Google, profili social, firme email.
+
+Se il problema sono solo le maiuscole, chi gestisce il sito può impostare un reindirizzamento che porta ogni variante alla versione in minuscolo. Come si fa dipende dall'hosting: è un lavoro breve per un tecnico, da provare bene prima.
+
+Per WordPress c'è una guida dedicata agli [indirizzi con date o numeri](/guide/wordpress-indirizzi-pagine-date-numeri-cambiarli), che segue la stessa logica.
+
+## E gli assistenti AI?
+
+ChatGPT, Gemini e Perplexity leggono il testo delle pagine, non premiano un indirizzo più bello di un altro. Un indirizzo pulito però aiuta chi legge il link in una risposta o in un messaggio a capire subito di cosa parla la pagina, e riduce i link che non si aprono. Quello che conta davvero per farsi leggere resta il testo della pagina.
+
+## Cosa non fare
+
+- **Non cambiare tutti gli indirizzi in un colpo solo** senza reindirizzamenti: le pagine che oggi compaiono su Google finiscono in «pagina non trovata».
+- **Non mandare i vecchi indirizzi alla home**: chi cercava il cambio gomme deve trovare la pagina del cambio gomme.
+- **Non riempire gli indirizzi di parole chiave**, come `/cambio-gomme-economico-cambio-gomme-officina`: non aiuta e si legge male.
+
+## Se non hai tempo di farlo da solo
+
+Controllare gli indirizzi, decidere quali cambiare e preparare i reindirizzamenti richiede un po' di ordine e qualche prova. Se preferisci che ce ne occupiamo noi, insieme al resto della SEO del sito, [prenota la consulenza gratuita](/#attiva): guardiamo gli indirizzi del tuo sito come li vede Google e ti diciamo se conviene toccarli o lasciarli come sono.

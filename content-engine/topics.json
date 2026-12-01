@@ -1910,7 +1910,9 @@
     {
       "titolo": "Indirizzi delle pagine con maiuscole, accenti o spazi: creano problemi su Google?",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "indirizzi-pagine-maiuscole-accenti-spazi-google",
+      "data": "2026-12-01"
     },
     {
       "titolo": "Sito di uno studio notarile: pagine per atti, documenti da preparare e tempi",
