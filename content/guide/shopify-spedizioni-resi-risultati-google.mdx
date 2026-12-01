@@ -1,0 +1,88 @@
+---
+title: "Shopify: spedizioni e resi nei risultati di Google · TiTrovano"
+description: "Su Google i tuoi prodotti Shopify non mostrano costi di spedizione e resi, o li mostrano sbagliati? Dove impostarli: negozio, Search Console, Merchant Center."
+h1: "Shopify: spedizioni e resi nei risultati di Google, cosa impostare nel negozio?"
+rispostaBreve: "Google può mostrare accanto ai prodotti i costi di spedizione e le condizioni di reso, ma solo se le trova scritte in modo chiaro e coerente. Su Shopify parti dalle policy del negozio e dalle regole di reso, poi comunica le stesse condizioni a Google con uno dei canali ufficiali: le impostazioni di spedizione e resi in Search Console, i dati strutturati o Merchant Center tramite l'app Google & YouTube. L'importante è che dicano tutti la stessa cosa e che corrispondano al checkout."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-01"
+dateModified: "2026-12-01"
+guideCorrelate:
+  - "shopify-prodotti-trovati-su-google-piccolo-negozio"
+  - "dati-strutturati-errori-search-console-quali-sistemare"
+  - "seo-negozio-quartiere-vende-anche-online"
+faq:
+  - domanda: "Mi serve per forza un account Merchant Center?"
+    risposta: "No. Google spiega che, se riconosce il tuo sito come negozio online, puoi impostare spedizioni e resi direttamente da Search Console anche senza Merchant Center. Se però hai già un account Merchant Center, va collegato alla proprietà di Search Console, e le policy create lì si gestiscono solo da Merchant Center."
+  - domanda: "Ho spedizioni diverse per i prodotti ingombranti: come faccio?"
+    risposta: "Imposta la policy generale del negozio e indica le eccezioni sui singoli prodotti. Google indica che le informazioni di spedizione sul singolo prodotto hanno la precedenza su quelle generali dell'organizzazione. Su Shopify ricorda che all'app Google & YouTube arrivano solo le tariffe del profilo di spedizione generale."
+---
+
+## Il problema: su Google il tuo prodotto sembra meno conveniente
+
+Cerchi su Google un tuo prodotto e accanto a quello di un altro negozio compaiono «spedizione gratuita» o «reso entro 30 giorni». Accanto al tuo, niente. Oppure peggio: un costo di spedizione che non è quello che fai pagare.
+
+Chi confronta prima di cliccare guarda proprio queste righe. Se mancano, il cliente non sa se da te la spedizione costa tanto o poco, e spesso sceglie il negozio che glielo dice subito. Se sono sbagliate, il cliente scopre la differenza al checkout e abbandona il carrello.
+
+La buona notizia è che queste informazioni non dipendono dal caso: Google le prende da posti precisi, che puoi controllare tu.
+
+## Da dove Google prende spedizioni e resi
+
+Ci sono tre strade ufficiali, che si possono anche usare insieme:
+
+- **Search Console**: nelle impostazioni della proprietà c'è una sezione Shopping con le impostazioni di spedizione e resi. Secondo l'[aiuto di Search Console](https://support.google.com/webmasters/answer/14907594?hl=it), la vedi se Google ha riconosciuto il tuo sito come negozio online e se sei proprietario o utente con accesso completo della proprietà.
+- **Dati strutturati nelle pagine**: informazioni scritte in un formato ordinato che Google legge senza interpretare il testo. Le condizioni di reso si possono indicare per tutto il negozio, come spiega la [guida di Google sulle norme di reso](https://developers.google.com/search/docs/appearance/structured-data/return-policy?hl=it), e da novembre 2025 si può fare lo stesso per le spedizioni, come annunciato nel [blog di Google Search Central](https://developers.google.com/search/blog/2025/11/more-ways-to-share-shipping?hl=it).
+- **Merchant Center**, che su Shopify si collega con l'app Google & YouTube.
+
+Su chi vince in caso di conflitto Google è chiaro: le impostazioni di Search Console hanno la precedenza sui dati strutturati del sito, e le informazioni scritte sul singolo prodotto hanno la precedenza su quelle generali del negozio. Per questo conviene scegliere una fonte principale e tenere le altre allineate, invece di correggere un posto e dimenticarne un altro.
+
+## Passo 1: sistema le policy dentro Shopify
+
+Prima di dire qualcosa a Google, le condizioni devono essere scritte bene nel negozio. Shopify gestisce le policy (reso e rimborso, spedizione, termini di servizio e altre) dalla pagina delle policy nelle impostazioni, come spiega la guida su come [aggiungere le policy del negozio](https://help.shopify.com/en/manual/checkout-settings/refund-privacy-tos). Ogni policy ha un indirizzo fisso, del tipo tuodominio.it/policies/shipping-policy e tuodominio.it/policies/refund-policy.
+
+Due dettagli che sfuggono spesso:
+
+- le **regole di reso** (finestra di reso, chi paga la spedizione del reso, articoli non restituibili) si impostano a parte, e Shopify avverte che il testo della policy generato in automatico non le riprende da solo;
+- Shopify indica che il modello di testo per resi e rimborsi è disponibile solo in inglese; in ogni caso le norme sul recesso per chi compra online restano obbligatorie, quindi fai controllare il testo da chi ti segue per la parte legale.
+
+Una policy di spedizione utile risponde in poche righe alle domande vere del cliente. Un esempio per un negozio di fantasia:
+
+> **Spedizioni** – Bottega Fili e Nodi
+> Spediamo in tutta Italia con corriere tracciato. Gli ordini ricevuti entro le 13 dei giorni feriali partono lo stesso giorno; la consegna richiede di solito da 2 a 4 giorni lavorativi, isole comprese con un giorno in più. Il costo esatto lo vedi nel carrello prima di pagare, e sopra la soglia indicata nel carrello la spedizione è gratuita. Puoi anche ritirare in laboratorio, senza costi.
+
+> **Resi** – Hai 30 giorni dalla consegna per restituire un articolo non usato, nella sua confezione. Il reso è gratuito con l'etichetta che ti mandiamo via email. Non si possono restituire i filati tagliati su misura. Il rimborso arriva sullo stesso metodo di pagamento entro pochi giorni dalla ricezione del pacco.
+
+Metti un link a queste pagine nel piè di pagina e, se le condizioni cambiano da prodotto a prodotto, una riga anche nella scheda prodotto.
+
+## Passo 2: comunica le stesse condizioni a Google
+
+### La via più semplice: Search Console
+
+Se non vendi con Google Shopping e non hai Merchant Center, la strada più diretta è Search Console. Dalle impostazioni della proprietà, nella parte Shopping, aggiungi una policy di spedizione per ogni paese in cui spedisci e la policy di reso. Non serve toccare il tema. Se non hai ancora collegato il negozio, i passaggi sono in [come collegare Search Console a Shopify](/guide/collegare-search-console-wordpress-wix-shopify).
+
+Se invece hai già un account Merchant Center, Google chiede di associarlo alla proprietà di Search Console, e le policy create in Merchant Center restano gestibili solo da lì.
+
+### Se usi l'app Google & YouTube
+
+L'app sincronizza i prodotti con Merchant Center e può importare le tariffe di spedizione. Nella guida sulle [spedizioni per gli utenti Shopify](https://support.google.com/merchants/answer/14232591?hl=it), Google precisa che si sincronizzano solo le tariffe del **profilo di spedizione generale**: se hai creato profili personalizzati, per esempio per i prodotti ingombranti, i costi possono arrivare sbagliati. Google chiede anche che i costi inviati corrispondano a quelli del checkout.
+
+Per i resi, Google consiglia di inserire la policy sia in Shopify sia in Merchant Center, come spiega la sua guida sulle [norme di reso per gli utenti Shopify](https://support.google.com/merchants/answer/14232691?hl=it). Shopify, nei [requisiti del canale Google & YouTube](https://help.shopify.com/en/manual/online-sales-channels/google/requirements), chiede comunque che il negozio abbia una policy di rimborso e i termini di servizio.
+
+### I dati strutturati del tema
+
+Molti temi Shopify aggiungono già i dati strutturati di prodotto con nome, prezzo e disponibilità. Non dare per scontato che contengano anche spedizioni e resi: incolla l'indirizzo di una scheda nel [test dei risultati avanzati](https://search.google.com/test/rich-results) e guarda cosa compare. Se mancano e hai già impostato tutto in Search Console o Merchant Center, non è un problema: quelle impostazioni hanno la precedenza. Se Search Console segnala avvisi su questi campi, leggi [quali errori dei dati strutturati sistemare](/guide/dati-strutturati-errori-search-console-quali-sistemare) prima di installare un'app che li aggiunge.
+
+## Errori da evitare
+
+- **Tre versioni diverse delle stesse condizioni**: la policy dice resi entro 30 giorni, Merchant Center 14, il banner in home «reso gratuito». Scegli una versione e allinea tutto.
+- **Costi a Google più bassi di quelli del checkout**: è il modo più rapido per far arrabbiare un cliente. Se un costo non si può indicare con precisione, Google suggerisce di stare più alto, non più basso.
+- **Correzioni a mano in Merchant Center** mentre l'app importa le spedizioni da Shopify: alla sincronizzazione successiva possono essere sovrascritte. Correggi in Shopify.
+- **Policy scritte solo dentro un'immagine o un PDF**: né Google né gli assistenti AI le leggono bene. Tienile come testo nella pagina.
+
+## E gli assistenti AI?
+
+Chi chiede a ChatGPT, Gemini o Perplexity «dove compro questo prodotto con reso gratuito» ottiene risposte costruite su pagine leggibili. Una pagina di spedizione e resi chiara, in testo, con le stesse condizioni ovunque, è la base: non garantisce che un assistente faccia il nome del tuo negozio, ma evita che dica cose sbagliate. Le altre regole per le schede prodotto sono in [come far trovare su Google i prodotti di un piccolo negozio](/guide/shopify-prodotti-trovati-su-google-piccolo-negozio).
+
+## Se non hai tempo di farlo da solo
+
+Controllare policy, profili di spedizione, Search Console e Merchant Center richiede attenzione, e va ripetuto ogni volta che cambi corriere o condizioni. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme cosa mostra Google dei tuoi prodotti e cosa conviene sistemare per primo.
