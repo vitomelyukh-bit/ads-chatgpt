@@ -1917,7 +1917,9 @@
     {
       "titolo": "Sito di uno studio notarile: pagine per atti, documenti da preparare e tempi",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-studio-notarile-pagine-atti-documenti-tempi",
+      "data": "2026-12-01"
     },
     {
       "titolo": "Shopify: spedizioni e resi nei risultati di Google, cosa impostare nel negozio",
