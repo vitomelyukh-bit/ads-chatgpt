@@ -1943,7 +1943,9 @@
     {
       "titolo": "Sito di un centro ripetizioni e doposcuola: pagine per materie, livelli e orari",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-centro-ripetizioni-doposcuola-materie-livelli-orari",
+      "data": "2026-12-02"
     },
     {
       "titolo": "WordPress: menu, widget e piè di pagina pieni di link, cosa tenere per Google",
