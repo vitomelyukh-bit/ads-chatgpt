@@ -1,0 +1,95 @@
+---
+title: "Calo di clic in Search Console: come capire la causa · TiTrovano"
+description: "I clic in Search Console sono scesi all'improvviso? Come capire, passo per passo, se è la stagione, un aggiornamento di Google o un problema del tuo sito."
+h1: "Calo improvviso di clic in Search Console: stagione, aggiornamento di Google o problema del sito?"
+rispostaBreve: "Confronta prima il periodo del calo con lo stesso periodo dell'anno prima: se il calo si ripete ogni anno, è la stagione. Poi guarda insieme clic, impressioni e posizione media: se scendono le impressioni ma la posizione resta uguale, cercano meno; se peggiora la posizione, spesso c'entra un aggiornamento di Google; se crollano solo alcune pagine, di solito c'è un problema tecnico. Il report Rendimento, la dashboard dello stato della Ricerca e il report sull'indicizzazione bastano per capirlo."
+tema: "seo"
+ordine: 100
+datePublished: "2026-12-02"
+dateModified: "2026-12-02"
+guideCorrelate:
+  - "sito-sparito-da-google-cosa-fare"
+  - "search-console-ricerche-per-pagine-nuove"
+  - "panoramiche-ai-google-search-console-visite"
+faq:
+  - domanda: "Quanto indietro posso guardare i dati in Search Console?"
+    risposta: "Il report Rendimento conserva gli ultimi 16 mesi. Basta per confrontare un mese con lo stesso mese dell'anno prima, ma non oltre: se vuoi uno storico più lungo, esporta i dati ogni tanto e salvali."
+  - domanda: "Gli ultimi due giorni del grafico sono sempre più bassi: è un calo?"
+    risposta: "Di solito no. I dati più recenti arrivano con un po' di ritardo e possono essere incompleti. Prima di preoccuparti, escludi gli ultimi giorni dal confronto e guarda di nuovo dopo qualche giorno."
+---
+
+## Il problema: il grafico scende e non sai perché
+
+Apri Search Console e la linea dei clic è più bassa del mese scorso. Meno clic da Google vuol dire meno persone sul sito, e spesso meno telefonate e richieste di preventivo. La prima reazione è cambiare qualcosa subito: i testi, il tema, il plugin SEO.
+
+È la mossa sbagliata. Un calo può avere cause molto diverse, e alcune non dipendono da te. Prima si capisce quale, poi si decide se c'è qualcosa da fare. Google stesso propone questo metodo nella sua [guida per analizzare i cali di traffico dalla Ricerca](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops?hl=it), che elenca tra le cause i problemi tecnici, quelli di sicurezza, le azioni manuali, gli aggiornamenti di Google e i cambiamenti nell'interesse delle persone.
+
+Se il sito non compare proprio più su Google, il caso è diverso: parti dalla guida [il mio sito è sparito da Google](/guide/sito-sparito-da-google-cosa-fare). Qui parliamo di un sito che c'è, ma riceve meno clic.
+
+## Passo 0: è un calo vero?
+
+Tre controlli veloci prima di tutto:
+
+- **Gli ultimi giorni.** I dati più recenti possono essere incompleti. Togli dal confronto gli ultimi giorni.
+- **Le anomalie dei dati.** Ogni tanto Search Console registra male i dati per un periodo. Google le elenca nella pagina sulle [anomalie dei dati in Search Console](https://support.google.com/webmasters/answer/6211453?hl=it) e le può segnalare anche sul grafico.
+- **Le visite sul sito.** Se usi uno strumento di statistiche, guarda se anche lì le visite da Google sono scese. Se scende solo Search Console, o solo le statistiche, il problema può essere nella misurazione e non nelle persone.
+
+## Passo 1: confronta con lo stesso periodo dell'anno prima
+
+Nel [report Rendimento](https://support.google.com/webmasters/answer/7576553?hl=it) apri il filtro della data e scegli il confronto tra due periodi. Metti a confronto le ultime settimane con le stesse settimane dell'anno prima, non solo con il mese precedente. Il report conserva 16 mesi di dati, quindi il confronto anno su anno si può fare.
+
+Se confronti periodi lunghi, la vista per settimana o per mese è più facile da leggere di quella giornaliera: i fine settimana non cadono negli stessi giorni e la linea giornaliera inganna.
+
+Se l'anno prima, nello stesso periodo, era successa la stessa cosa, il calo è la stagione. Una scuola sci a fine marzo, un tecnico dei climatizzatori a novembre, un fiorista dopo San Valentino: meno persone cercano quei servizi, non è il sito che è peggiorato.
+
+## Passo 2: leggi insieme clic, impressioni, CTR e posizione
+
+Il report mostra quattro numeri. Attivali tutti: le **impressioni** sono le volte in cui il sito è comparso nei risultati, i **clic** le volte in cui qualcuno ci ha cliccato, il **CTR** è la quota di impressioni che diventano clic, la **posizione media** dice quanto in alto compari. Insieme ti dicono dove guardare:
+
+- **Impressioni e clic scendono insieme, la posizione resta uguale.** Ti vedono meno volte perché cercano meno. Controlla le ricerche principali su [Google Trends](https://trends.google.it/): se la curva scende anche lì, è la domanda che è calata.
+- **La posizione media peggiora.** Google ti mostra più in basso. Può essere un aggiornamento di Google, un concorrente che ha fatto pagine migliori o una tua pagina che non risponde più bene alla ricerca.
+- **Le impressioni tengono, i clic scendono.** Compari ancora, ma clicca meno gente. Può essere cambiato l'aspetto dei risultati, per esempio con una Panoramica AI sopra di te: come verificarlo lo spiega la guida sulle [Panoramiche AI in Search Console](/guide/panoramiche-ai-google-search-console-visite). Oppure il titolo che Google mostra non convince più.
+- **Alcune pagine crollano quasi a zero, le altre no.** Raramente è la stagione. Più spesso è un problema su quelle pagine: vai al Passo 4.
+
+## Passo 3: trova le pagine e le ricerche che hanno perso di più
+
+Sempre in modalità confronto, apri la scheda delle pagine sotto il grafico e ordina per differenza di clic, come suggerisce la guida di Google. Poi fai lo stesso con la scheda delle query. Ti servono due o tre nomi, non cinquanta.
+
+Togli le ricerche con il nome della tua attività: se calano quelle, cercano meno te per nome, e la causa è spesso fuori da Google (meno passaparola, meno pubblicità, la stagione).
+
+## Passo 4: escludi un problema del sito
+
+Per le pagine che hanno perso di più, controlla:
+
+- nel report sull'[indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it), se sono diventate «non indicizzate» e da quando;
+- nelle sezioni su azioni manuali e problemi di sicurezza, se c'è qualche segnalazione;
+- con il controllo URL, se la pagina si apre senza errori e mostra il testo giusto.
+
+Poi chiediti cosa è cambiato sul sito nei giorni prima del calo: tema nuovo, indirizzi cambiati, un plugin aggiornato, una pagina tolta dal menu. Un calo che parte il giorno dopo una modifica è un indizio forte.
+
+## Passo 5: controlla gli aggiornamenti di Google
+
+Google pubblica le date dei suoi aggiornamenti sulla [dashboard dello stato della Ricerca Google](https://status.search.google.com/summary?hl=it). Se il calo è iniziato durante uno di questi, la pagina sugli [aggiornamenti principali](https://developers.google.com/search/docs/appearance/core-updates?hl=it) consiglia di aspettare almeno una settimana dopo la fine e poi confrontare i dati.
+
+In questo caso non c'è una correzione tecnica. Si migliorano le pagine perché rispondano meglio a chi cerca, e il recupero non è garantito né ha tempi certi.
+
+## Un esempio: il tecnico caldaie di novembre
+
+Un'impresa di fantasia, Termoservice Gallo, vede i clic di ottobre e novembre più bassi di settembre. Confronta con l'anno prima: la pagina sulla manutenzione dei climatizzatori era calata anche l'anno scorso negli stessi mesi, mentre la pagina «Assistenza caldaie» quest'anno ha perso clic proprio quando di solito ne guadagna. La posizione di quella pagina è peggiorata, le impressioni no. Il controllo URL mostra che dopo il cambio di tema il titolo della pagina è diventato «Servizi 2».
+
+Due cause diverse, quindi: la stagione per i climatizzatori, un errore del sito per le caldaie. Si corregge solo il secondo. Per ricordarsene, il titolare aggiunge una nota sul grafico con le [annotazioni personalizzate](https://developers.google.com/search/blog/2025/11/custom-chart-annotations?hl=it) del report Rendimento:
+
+> 14 ottobre: cambio di tema. Corretto il titolo di /assistenza-caldaie (era «Servizi 2»).
+
+Così, quando riapri il report tra qualche mese, sai cosa è successo e quando.
+
+## Cosa non fare
+
+- **Non riscrivere tutto il sito per un calo di pochi giorni.** Aspetta di avere un confronto chiaro.
+- **Non confrontare solo con il mese prima**: è il modo più rapido per scambiare la stagione per un problema.
+- **Non comprare link o pacchetti di recensioni** per «recuperare»: sono contro le [norme anti-spam di Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=it) e possono peggiorare le cose.
+- **Non fidarti di chi promette di riportarti dov'eri in una settimana**: nessuno decide al posto di Google.
+
+## Se non hai tempo di farlo da solo
+
+Leggere Search Console una volta al mese e capire cosa cambia è parte del lavoro che facciamo, insieme al report mensile. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme il tuo calo e da dove partire.
