@@ -1931,7 +1931,9 @@
     {
       "titolo": "Le immagini del sito non compaiono su Google Immagini: cosa controllare",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "immagini-sito-non-compaiono-google-immagini",
+      "data": "2026-12-02"
     },
     {
       "titolo": "La home in una riga: cosa scrivere perché un assistente AI capisca subito cosa fai e dove",

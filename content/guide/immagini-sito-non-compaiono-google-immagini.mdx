@@ -1,0 +1,91 @@
+---
+title: "Foto del sito assenti su Google Immagini: cosa controllare · TiTrovano"
+description: "Le foto del tuo sito non escono su Google Immagini? I controlli da fare: immagini messe come sfondo, robots.txt, caricamento ritardato, testo alternativo, sitemap."
+h1: "Le immagini del sito non compaiono su Google Immagini: cosa controllare?"
+rispostaBreve: "Prima controlla che Google possa trovarle: legge le immagini inserite come immagini vere nella pagina, non quelle messe come sfondo con il foglio di stile, e non le vede se il robots.txt le blocca o se si caricano solo dopo un clic. Poi aiutalo a capire cosa mostrano, con testo alternativo, nome del file e testo vicino alla foto. Comparire non è garantito: Google sceglie quali immagini mostrare, ma senza questi controlli parte svantaggiato."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-02"
+dateModified: "2026-12-02"
+guideCorrelate:
+  - "wordpress-testo-alternativo-immagini-libreria-media"
+  - "immagini-pesanti-sito-come-alleggerirle"
+  - "squarespace-gallerie-portfolio-senza-testo-google"
+faq:
+  - domanda: "Serve una sitemap apposta per le immagini?"
+    risposta: "Per un sito piccolo di solito no: se le immagini sono nelle pagine come immagini vere, Google le trova seguendo le pagine. La sitemap delle immagini aiuta quando le foto si caricano in modi che Google fatica a vedere, o quando stanno su un altro dominio, come una rete di distribuzione dei contenuti."
+  - domanda: "Ho caricato le foto ieri: perché non le trovo ancora su Google Immagini?"
+    risposta: "Google deve prima visitare di nuovo la pagina e poi decidere se mostrare la foto, e non c'è una data fissa. Se dopo qualche settimana la pagina è indicizzata ma le foto no, fai i controlli di questa guida."
+---
+
+## Il problema: foto curate che nessuno trova
+
+Hai fatto fotografare i lavori, li hai messi sul sito, e cercando su Google Immagini escono le foto dei concorrenti, di un portale o di nessuno. Per un falegname, un fiorista o un'impresa edile è un'occasione persa: chi cerca idee per una cucina su misura o per un bouquet guarda le immagini e da lì apre il sito che le ha pubblicate.
+
+Di solito il motivo è tecnico e si trova con pochi controlli. Google lo spiega nella sua guida alle [best practice SEO per Google Immagini](https://developers.google.com/search/docs/appearance/google-images?hl=it): prima deve poter **trovare** l'immagine, poi deve **capire** cosa mostra. Partiamo dal primo punto, che è quello che blocca più spesso.
+
+## Primo controllo: le foto ci sono davvero su Google?
+
+Apri Google Immagini e cerca `site:tuodominio.it`. Vedi quali foto del sito Google conosce già. Se non esce nulla, il problema è quasi sempre di accesso. Se escono solo il logo e qualche icona, è probabile che le foto dei lavori siano inserite in un modo che Google non legge.
+
+Poi apri Search Console, report **Rendimento**, e cambia il filtro del tipo di ricerca da Web a **Immagine**. Secondo l'[aiuto di Search Console sul report Rendimento](https://support.google.com/webmasters/answer/7576553?hl=it) qui vedi i clic arrivati dalla scheda Immagini. Attenzione: l'elenco delle pagine mostra le pagine del sito su cui arrivano le persone, non gli indirizzi delle singole foto.
+
+## Le cause più comuni, una per una
+
+### 1. La foto è uno sfondo, non un'immagine
+
+È la causa che sorprende di più. Molti temi e page builder mettono la foto grande in cima alla pagina, o le foto delle sezioni, come **sfondo** impostato nel foglio di stile (il CSS). A occhio non c'è differenza. Per Google sì: la sua guida dice che non indicizza le immagini inserite nel CSS e che trova quelle indicate nell'attributo `src` dell'elemento `<img>`, cioè le immagini vere della pagina.
+
+Per verificarlo, da computer fai clic destro sulla foto: se il menu non propone di aprire o salvare l'immagine, spesso è uno sfondo. Le foto che vuoi far trovare, come i lavori fatti, vanno inserite con il blocco immagine o galleria, non come sfondo di una sezione.
+
+### 2. Il robots.txt blocca le immagini
+
+Il file robots.txt dice ai programmi di Google cosa non visitare. Una regola rivolta a `Googlebot-Image`, o una che blocca la cartella in cui stanno le foto, le esclude da Google Immagini: lo spiega Google nella pagina su come [togliere le immagini del proprio sito dalla Ricerca](https://developers.google.com/search/docs/crawling-indexing/prevent-images-on-your-page?hl=it). Apri `tuodominio.it/robots.txt` e cerca righe con «Disallow» che riguardano immagini, cartelle di caricamento o tipi di file come .jpg. Se trovi blocchi che non sai spiegare, leggi la guida su [«Bloccata da robots.txt»](/guide/bloccata-da-robots-txt-search-console).
+
+Nella stessa pagina Google descrive altri due blocchi, più rari: l'istruzione `noimageindex` messa nella pagina e un'intestazione `noindex` inviata insieme al file dell'immagine. Se le foto di tutto il sito mancano e il robots.txt è pulito, chiedi a chi gestisce il sito di controllare anche questi.
+
+### 3. Le foto si caricano solo dopo un'azione
+
+Caricare le foto solo quando si scorre la pagina va bene e alleggerisce il sito. Il problema nasce quando la foto compare solo dopo un clic, uno scorrimento laterale o l'apertura di una finestra. Google, nella guida sui [contenuti caricati in modo ritardato](https://developers.google.com/search/docs/crawling-indexing/javascript/lazy-loading?hl=it), scrive che non carica contenuti che richiedono un'azione dell'utente, come scorrere, cliccare o scrivere.
+
+Per controllare, usa il Controllo URL di Search Console su una pagina con le foto e guarda l'HTML che Google ha letto: gli indirizzi delle immagini devono comparire nell'attributo `src`. Se ci sono solo segnaposto vuoti, va cambiato il sistema di caricamento delle foto, o lo slider che le mostra.
+
+### 4. Formato o indirizzo dell'immagine
+
+Google supporta BMP, GIF, JPEG, PNG, WebP, SVG e AVIF, e consiglia che l'estensione del file corrisponda al tipo di file. Se il sito usa versioni diverse della stessa foto per telefono e computer, Google chiede di indicare sempre anche un indirizzo di riserva nell'attributo `src`, perché non tutti i programmi capiscono le altre soluzioni.
+
+Conta anche l'indirizzo: usa lo stesso indirizzo per la stessa foto in tutte le pagine. Se le stesse immagini sono servite da più domini, Google avverte che potrebbe sceglierne una copia diversa da quella che preferisci e indicizzarle più lentamente.
+
+## Poi aiuta Google a capire cosa mostrano
+
+Trovare la foto non basta: Google deve capire quando mostrarla. Secondo la sua guida, il **testo alternativo** è l'informazione più importante che puoi aggiungere a un'immagine, e serve anche a chi usa un lettore di schermo. Poi contano il **nome del file**, la **didascalia** e il testo intorno alla foto.
+
+Ecco un esempio per il sito di una falegnameria di fantasia:
+
+> Nome del file prima: `IMG_4821.jpg` — dopo: `armadio-sottotetto-rovere.jpg`
+
+> Testo alternativo prima: «foto 3» — dopo: «Armadio su misura in rovere sotto la falda inclinata di un sottotetto, con ante scorrevoli»
+
+> Didascalia: «Armadio per un sottotetto con soffitto basso: ante scorrevoli per non perdere spazio davanti.»
+
+Il testo alternativo descrive la foto come la descriveresti al telefono, senza ripetere parole chiave: Google avverte che riempirlo di parole chiave peggiora l'esperienza e può far sembrare il sito spam. Su WordPress si scrive dalla libreria media, con un tranello che spieghiamo in [immagini senza testo alternativo su WordPress](/guide/wordpress-testo-alternativo-immagini-libreria-media). Su Squarespace cambia da contenitore a contenitore: lo trovi nella guida su [gallerie e portfolio senza testo](/guide/squarespace-gallerie-portfolio-senza-testo-google).
+
+Infine, metti la foto nella pagina giusta. Una foto del bagno rifatto dentro la pagina «Rifacimento bagni», con due righe che raccontano il lavoro, dà a Google molto più contesto della stessa foto in una galleria di cento immagini senza parole.
+
+## La sitemap delle immagini: quando serve
+
+Google può trovare le immagini anche da una [sitemap delle immagini](https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps?hl=it). Per un sito piccolo in cui le foto sono immagini vere della pagina di solito non è indispensabile. Diventa utile se le foto stanno su un altro dominio, per esempio una rete di distribuzione dei contenuti: Google accetta nella sitemap indirizzi di immagini su altri domini e consiglia di verificare anche quel dominio in Search Console, per ricevere le segnalazioni di errore. Molti plugin SEO e piattaforme includono già le immagini nella sitemap: controlla la tua prima di crearne un'altra. Dove trovarla lo spieghiamo nella guida sulla [sitemap](/guide/sitemap-dove-si-trova-come-inviarla-google).
+
+## E gli assistenti AI?
+
+ChatGPT, Gemini e Perplexity non guardano una foto come un cliente: per capire cosa mostra si affidano soprattutto al testo della pagina, compresi testo alternativo e didascalie. Una foto descritta bene aiuta quindi anche loro a capire che lavori fai, ma non garantisce che un assistente ti consigli.
+
+## Cosa non fare
+
+- **Non usare foto prese da altri siti o dal catalogo del fornitore** come se fossero lavori tuoi: oltre al problema dei diritti, sono già online altrove.
+- **Non rimuovere il blocco nel robots.txt alla cieca**: prima capisci chi l'ha messo e perché, a volte protegge cartelle che non devono uscire.
+- **Non caricare foto enormi** per farle sembrare più belle su Google: rallentano la pagina. Come alleggerirle lo trovi in [immagini pesanti](/guide/immagini-pesanti-sito-come-alleggerirle).
+
+## Se non hai tempo di farlo da solo
+
+Capire se una foto è uno sfondo, leggere il robots.txt e controllare l'HTML che vede Google richiede un po' di pazienza e qualche prova. Se preferisci che ce ne occupiamo noi, insieme al resto della SEO del sito, [prenota la consulenza gratuita](/#attiva): guardiamo con te come Google vede le immagini del tuo sito e cosa conviene sistemare per primo.
