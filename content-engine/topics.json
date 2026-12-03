@@ -1964,7 +1964,9 @@
     {
       "titolo": "Sito di un caseificio o di un produttore con spaccio aziendale: pagine per prodotti, orari e visite",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-caseificio-spaccio-aziendale-prodotti-orari-visite",
+      "data": "2026-12-03"
     },
     {
       "titolo": "Tante pagine simili sul sito: come scegliere quali tenere perché Google e le AI capiscano quale conta",
