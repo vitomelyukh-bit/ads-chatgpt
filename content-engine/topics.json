@@ -1957,7 +1957,9 @@
     {
       "titolo": "Hai cambiato nome all'attività: cosa aggiornare sul sito perché Google se ne accorga",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "cambiato-nome-attivita-cosa-aggiornare-sito-google",
+      "data": "2026-12-03"
     },
     {
       "titolo": "Sito di un caseificio o di un produttore con spaccio aziendale: pagine per prodotti, orari e visite",
