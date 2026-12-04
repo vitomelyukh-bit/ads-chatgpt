@@ -1992,7 +1992,9 @@
     {
       "titolo": "Sito di un amministratore di condominio: quali pagine fare per servizi, zone e richieste dei condòmini",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-amministratore-condominio-pagine-servizi-zone",
+      "data": "2026-12-04"
     },
     {
       "titolo": "Wix Bookings: le pagine dei servizi prenotabili si trovano su Google? Cosa controllare",
