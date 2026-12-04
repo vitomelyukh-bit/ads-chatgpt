@@ -1,0 +1,87 @@
+---
+title: "Shopify: recensioni dei prodotti e stelline su Google · TiTrovano"
+description: "Hai le recensioni sulle schede prodotto Shopify ma su Google non compaiono le stelline? Cosa chiede Google, cosa controllare nel tema e nell'app, errori da evitare."
+h1: "Shopify: recensioni dei prodotti e stelline nei risultati di Google, cosa serve davvero?"
+rispostaBreve: "Per i prodotti Google può mostrare le stelline, a differenza di quanto succede per le recensioni che un'attività pubblica su se stessa. Servono recensioni vere, visibili nella scheda prodotto e descritte con i dati strutturati del prodotto, che di solito aggiunge l'app delle recensioni insieme al tema. Anche con tutto in regola Google non è obbligato a mostrarle: controlla con il test dei risultati avanzati e con i report Shopping di Search Console che i dati siano letti e senza doppioni."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-04"
+dateModified: "2026-12-04"
+guideCorrelate:
+  - "shopify-prodotti-trovati-su-google-piccolo-negozio"
+  - "dati-strutturati-errori-search-console-quali-sistemare"
+  - "recensioni-sito-mostrarle-clienti-google"
+faq:
+  - domanda: "Posso importare le recensioni della mia scheda Google nelle schede prodotto?"
+    risposta: "Non come recensioni del prodotto. Quelle parlano del negozio, non di un articolo preciso, e appartengono a chi le ha scritte. Nella scheda prodotto metti solo recensioni su quel prodotto, lasciate da chi l'ha comprato."
+  - domanda: "Se cambio app delle recensioni perdo tutto?"
+    risposta: "Rischi di perderle se disinstalli prima di averle trasferite. Shopify avverte che le recensioni si gestiscono dentro l'app che le ha raccolte: esportale e importale nella nuova app prima di togliere la vecchia, poi ricontrolla qualche scheda con il test dei risultati avanzati."
+---
+
+## Il problema: il concorrente ha le stelline, tu no
+
+Cerchi su Google un prodotto che vendi. Accanto al risultato di un altro negozio compaiono le stelline e il numero di recensioni. Accanto al tuo, solo titolo e descrizione. Eppure sulla scheda prodotto le recensioni le hai.
+
+Chi confronta due risultati simili tende a guardare quello che mostra un giudizio di altri clienti. Non è una garanzia di clic, ma è un'informazione in più che il tuo risultato non dà. Di solito la causa è una di queste: Google non trova le recensioni nel codice della pagina, le trova scritte male, oppure le trova due volte con dati diversi.
+
+## Cosa dice Google sulle stelline dei prodotti
+
+La regola che spaventa molti titolari riguarda le attività, non i prodotti. Dal 2019 Google non mostra le stelline per le recensioni che un'attività pubblica su se stessa, come spiegato nel [blog di Google Search Central](https://developers.google.com/search/blog/2019/09/making-review-rich-results-more-helpful?hl=it). Per i prodotti invece le stelline restano possibili: la [guida di Google sugli snippet delle recensioni](https://developers.google.com/search/docs/appearance/structured-data/review-snippet?hl=it) elenca il prodotto tra i tipi di contenuto ammessi.
+
+Le condizioni principali sono tre:
+
+- **le recensioni devono essere visibili** a chi apre la scheda prodotto, non solo scritte nel codice;
+- **devono riguardare quel prodotto**, non il negozio in generale;
+- **niente recensioni false o incentivate senza dirlo**: le linee guida chiedono di non metterle né nella pagina né nei dati strutturati.
+
+C'è poi un limite che vale per tutti: Google scrive nelle [linee guida generali sui dati strutturati](https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=it) che dati corretti rendono la pagina idonea, ma non garantiscono che il risultato avanzato compaia.
+
+## Da dove arrivano le recensioni su Shopify
+
+Su Shopify le recensioni dei prodotti di solito le raccoglie un'app dell'App Store di Shopify, che le mostra nel tema con un blocco apposito. In più, se usi il canale Shop, Shopify raccoglie recensioni dai clienti che hanno comprato, le controlla prima di pubblicarle e le può passare alle app partner supportate, come spiega la guida sulle [recensioni dei prodotti in Shop](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews). Se le mostri nel negozio, portano un'etichetta di verifica di Shop che non puoi togliere.
+
+Il punto da capire è chi scrive i dati strutturati, cioè le informazioni nascoste nel codice che dicono a Google nome, prezzo, disponibilità e voto medio del prodotto:
+
+- **il tema**: quasi tutti i temi aggiungono già i dati del prodotto, ma il voto lo sanno solo se l'app glielo passa;
+- **l'app delle recensioni**: molte aggiungono il voto medio e il numero di recensioni, a volte dentro il blocco del tema, a volte in un blocco separato.
+
+Se tutti e due scrivono un blocco prodotto completo, Google si trova due descrizioni dello stesso articolo. Se nessuno scrive il voto, le recensioni sono visibili alle persone ma non a Google come dato strutturato.
+
+## Come controllare, passo per passo
+
+1. **Apri una scheda prodotto con almeno qualche recensione** e controlla che si vedano da telefono senza dover aprire finestre o caricare altre pagine. Google legge il sito come uno smartphone.
+2. **Incolla l'indirizzo della scheda nel [test dei risultati avanzati](https://search.google.com/test/rich-results).** Cerca le voci relative a prodotti e snippet di recensioni: se c'è il prodotto ma non compaiono voto e numero di recensioni, l'app non li sta passando.
+3. **Guarda quanti elementi prodotto trova il test.** Due prodotti per la stessa pagina, uno dal tema con prezzo e uno dall'app con il voto, sono il caso tipico da far sistemare: l'obiettivo è un solo prodotto con tutti i dati.
+4. **Apri Search Console, sezione Shopping.** Google ha diviso i report in [snippet di prodotto e schede del commerciante](https://developers.google.com/search/blog/2022/09/merchant-listings?hl=it): per un negozio dove si compra online conta soprattutto il secondo. Guarda se ci sono elementi non validi e su quali pagine. Se non hai ancora collegato il negozio, parti da [come collegare Search Console a Shopify](/guide/collegare-search-console-wordpress-wix-shopify).
+5. **Correggi alla fonte.** Nelle impostazioni dell'app di solito c'è un'opzione per i dati strutturati o per l'integrazione con il tema; se non è chiaro, chiedi al supporto dell'app quale blocco aggiunge e come evitare il doppione. Le modifiche al codice del tema falle fare a chi lo segue.
+6. **Chiedi una nuova verifica** dal report, dopo la correzione, e lascia tempo a Google di ripassare sulle pagine.
+
+Per leggere gli avvisi senza farti prendere dal panico, trovi la differenza tra errori e campi facoltativi in [quali errori dei dati strutturati sistemare](/guide/dati-strutturati-errori-search-console-quali-sistemare).
+
+## Un esempio di scheda fatta bene
+
+Un negozio di fantasia di articoli per il tè, con una teiera in ghisa e qualche recensione:
+
+> **Prima**: in fondo alla scheda un carosello che carica «le ultime recensioni del negozio», tutte generiche («Spedizione velocissima!»). Il test dei risultati avanzati trova il prodotto con il prezzo, nessun voto.
+
+> **Dopo**: sotto la descrizione, le recensioni di quella teiera, scritte come testo, con nome e data.
+> «La uso tutte le mattine da tre mesi, tiene il caldo a lungo. Attenzione: va asciugata subito, come spiegato nella scheda.» Laura P., novembre 2026
+> Il test trova un solo prodotto con prezzo, disponibilità, voto medio e numero di recensioni.
+
+Nota che la recensione non è perfetta: dice anche un limite. Per chi compra è più credibile di cinque righe di complimenti.
+
+## Cosa non fare
+
+- **Scrivere o far scrivere recensioni finte**, anche «per partire»: sono contrarie alle linee guida di Google e alle [norme anti-spam](https://developers.google.com/search/docs/essentials/spam-policies?hl=it), e Google prevede azioni manuali per i dati strutturati ingannevoli. In Italia ci sono anche regole del Codice del consumo, di cui parliamo in [come mostrare le recensioni sul sito](/guide/recensioni-sito-mostrarle-clienti-google).
+- **Dare sconti o regali in cambio di una recensione**, soprattutto senza dirlo: le linee guida di Google escludono dai dati strutturati le recensioni incentivate non dichiarate, e una recensione «pagata» vale poco anche per chi legge.
+- **Mettere nella scheda prodotto il voto della scheda Google** o un voto medio del negozio: non parla di quel prodotto.
+- **Nascondere le recensioni negative** filtrando l'app: oltre a ingannare chi legge, rende il voto medio diverso da quello reale.
+- **Disinstallare l'app per provarne un'altra**: Shopify, nella guida sulla [sincronizzazione con le app partner](https://help.shopify.com/en/manual/online-sales-channels/shop/product-reviews/sync-partner-apps), avverte che le recensioni vanno gestite nell'app che le ha raccolte, quindi prima trasferiscile.
+
+## E gli assistenti AI?
+
+Chi chiede a ChatGPT, Gemini o Perplexity «quale teiera in ghisa comprare» riceve risposte costruite anche sul testo delle pagine che trovano. Recensioni scritte come testo nella scheda, che dicono per cosa il prodotto va bene e per cosa no, sono più facili da leggere di un widget caricato da un altro sito. Nessuno può garantirti che un assistente faccia il nome del tuo negozio, ma una scheda chiara evita che dica cose vaghe o sbagliate. Le altre basi per le schede prodotto sono in [come far trovare su Google i prodotti di un piccolo negozio](/guide/shopify-prodotti-trovati-su-google-piccolo-negozio).
+
+## Se non hai tempo di farlo da solo
+
+Capire quale app scrive cosa, togliere i doppioni e seguire i report di Search Console richiede un po' di pazienza, e va ricontrollato ogni volta che cambi tema o app. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme come Google legge oggi le schede prodotto del tuo negozio.
