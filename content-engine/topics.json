@@ -1985,7 +1985,9 @@
     {
       "titolo": "«Errore di reindirizzamento» in Search Console: catene e loop di redirect, come trovarli e sistemarli",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "errore-reindirizzamento-search-console-catene-loop",
+      "data": "2026-12-04"
     },
     {
       "titolo": "Sito di un amministratore di condominio: quali pagine fare per servizi, zone e richieste dei condòmini",

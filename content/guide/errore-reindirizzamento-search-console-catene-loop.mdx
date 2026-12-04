@@ -1,0 +1,95 @@
+---
+title: "«Errore di reindirizzamento» in Search Console: cosa fare · TiTrovano"
+description: "Search Console segnala «Errore di reindirizzamento»? Come trovare catene troppo lunghe e loop di redirect, e come sistemarli su WordPress, Shopify o Cloudflare."
+h1: "«Errore di reindirizzamento» in Search Console: catene e loop di redirect, come trovarli e sistemarli?"
+rispostaBreve: "Vuol dire che Google ha provato ad aprire un indirizzo del sito, è stato mandato da un'altra parte e non è mai arrivato a una pagina vera: la catena di reindirizzamenti era troppo lunga, girava in tondo oppure portava a un indirizzo sbagliato o vuoto. Segui a mano il percorso dell'indirizzo, trova il passaggio che si ripete o si rompe e fai puntare ogni vecchio indirizzo direttamente alla pagina finale. Poi chiedi a Search Console di convalidare la correzione."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-04"
+dateModified: "2026-12-04"
+guideCorrelate:
+  - "pagina-con-reindirizzamento-tag-canonico-search-console"
+  - "stessa-pagina-indirizzi-diversi-www-http-come-sistemare"
+  - "sito-vecchio-da-rifare-non-perdere-posizioni"
+faq:
+  - domanda: "«Errore di reindirizzamento» e «Pagina con reindirizzamento» sono la stessa cosa?"
+    risposta: "No. «Pagina con reindirizzamento» di solito è normale: l'indirizzo porta a un'altra pagina che funziona. «Errore di reindirizzamento» vuol dire che Google non è riuscito ad arrivare a nessuna pagina, e va sistemato."
+  - domanda: "Se l'errore riguarda un indirizzo che non mi serve più, devo intervenire?"
+    risposta: "Se nessuno lo linka e non è in sitemap, puoi anche farlo rispondere con un errore 404 invece di reindirizzarlo. Conta che non resti un percorso rotto: chi ci arriva da un vecchio link deve trovare una pagina o un errore chiaro, non un giro senza fine."
+---
+
+## Cosa ti sta dicendo Search Console
+
+In Google Search Console, nel report **Indicizzazione delle pagine**, sotto «Perché le pagine non sono indicizzate», compare la voce «Errore di reindirizzamento». Dentro ci sono indirizzi del tuo sito: a volte vecchie pagine, a volte, ed è il caso peggiore, la home o la pagina di un servizio.
+
+Un reindirizzamento è un'istruzione che dice «questa pagina adesso sta qui». Di solito funziona in un passaggio: il vecchio indirizzo porta al nuovo e basta. La [guida di Search Console sul report Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it) spiega che l'errore compare quando invece qualcosa va storto lungo il percorso, in uno di questi quattro modi:
+
+- **catena troppo lunga**: l'indirizzo A porta a B, B a C, C a D, e così via;
+- **loop**: il percorso torna su un indirizzo già visitato e gira in tondo;
+- **indirizzo che si allunga**: a ogni passaggio si aggiunge un pezzo, finché supera la lunghezza massima;
+- **indirizzo sbagliato o vuoto**: un passaggio della catena porta a un indirizzo scritto male o a niente.
+
+## Perché ti costa clienti
+
+Una pagina in errore di reindirizzamento non entra nei risultati di Google, perché Google non arriva mai al suo contenuto. Se è un vecchio indirizzo che nessuno usa, il danno è piccolo. Se è la pagina «Pronto intervento caldaie» o la home, quella pagina non porta più telefonate.
+
+Spesso il problema non si vede nemmeno dal browser: il browser mostra un errore sui troppi reindirizzamenti solo se il loop c'è per tutti. Se riguarda solo la versione `http://`, o solo quella senza `www`, tu apri il sito dal tuo link salvato e lo vedi funzionare. Lo stesso vale per gli assistenti AI come ChatGPT, Gemini e Perplexity: una pagina che gira in tondo non la legge nessuno.
+
+## Quanti passaggi accetta Google
+
+La documentazione di Google su [come i codici di stato HTTP influiscono sui crawler](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes?hl=it) dice che i crawler di Google seguono di norma fino a 10 reindirizzamenti di fila. Oltre, si fermano e Search Console segnala l'errore.
+
+Non conviene però avvicinarsi a quel limite. Nella guida sugli [spostamenti di siti](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=it) Google consiglia di reindirizzare direttamente alla destinazione finale e, se non è possibile, di tenere la catena corta: ogni passaggio in più rallenta il caricamento per chi visita il sito.
+
+## Da dove nascono catene e loop nei siti delle attività
+
+Quasi mai qualcuno li crea apposta. Si accumulano nel tempo:
+
+- **rifacimenti a strati**: nel 2019 `/servizi.html` è diventata `/servizi`, nel 2023 `/servizi` è diventata `/idraulica`, e nessuno ha aggiornato il primo reindirizzamento. Ecco una catena di tre passaggi;
+- **http, https e www gestiti in due posti**: l'hosting manda la versione con `www` a quella senza, mentre WordPress, nelle impostazioni generali, ha come indirizzo del sito quello con `www`. I due si rimandano la pagina a vicenda;
+- **Cloudflare in modalità «Flexible»**: la [documentazione di Cloudflare sull'errore ERR_TOO_MANY_REDIRECTS](https://developers.cloudflare.com/ssl/troubleshooting/too-many-redirects/) spiega che in questa modalità Cloudflare chiede le pagine al server senza https; se il server rimanda tutto a https, nasce un loop;
+- **plugin di reindirizzamento con regole vecchie**: una regola manda A su B, una più recente manda B su A;
+- **regole che aggiungono pezzi all'indirizzo**, come un parametro della lingua o una barra finale, ripetuti a ogni passaggio.
+
+## Come trovarli, passo per passo
+
+1. **Apri la voce nel report** e copia gli indirizzi d'esempio. Parti da quelli che contano: home, servizi, contatti.
+2. **Segui il percorso a mano.** Apri una finestra in incognito, apri gli strumenti per sviluppatori del browser, scheda Rete, e attiva l'opzione che conserva il registro tra una pagina e l'altra. Poi incolla l'indirizzo: vedrai ogni passaggio, con il codice di risposta (301, 302, 308) e la destinazione. La guida di Search Console suggerisce anche Lighthouse, lo strumento di Google integrato in Chrome, per avere più dettagli.
+3. **Prova anche le varianti**: con e senza `www`, con `http://` e con `https://`, con e senza barra finale. Spesso il loop è solo su una di queste.
+4. **Scrivi il percorso su un foglio.** Vedi subito dove si ripete un indirizzo o dove la catena si allunga.
+5. **Controlla la pagina finale** con lo [strumento Controllo URL](https://support.google.com/webmasters/answer/9012289?hl=it). Attenzione: la stessa documentazione di Google precisa che gli strumenti di controllo non seguono i reindirizzamenti, quindi va controllato l'indirizzo di arrivo, non quello di partenza.
+
+Un esempio di come si presenta un percorso da sistemare:
+
+> http://idraulicaserra.it/servizi.html → https://idraulicaserra.it/servizi.html (301)
+> https://idraulicaserra.it/servizi.html → https://idraulicaserra.it/servizi (301)
+> https://idraulicaserra.it/servizi → https://www.idraulicaserra.it/servizi (301)
+> https://www.idraulicaserra.it/servizi → https://idraulicaserra.it/servizi (301) ← loop
+
+## Come sistemare
+
+**Accorcia le catene.** Ogni vecchio indirizzo deve portare in un solo passaggio alla pagina finale. Nell'esempio sopra:
+
+> /servizi.html → https://idraulicaserra.it/idraulica
+> /servizi → https://idraulicaserra.it/idraulica
+
+**Rompi i loop decidendo un solo responsabile.** Per http, https e `www` le regole vanno messe in un posto solo: o l'hosting, o Cloudflare, o la piattaforma. Come scegliere la versione da tenere lo spieghiamo in [stessa pagina con indirizzi diversi](/guide/stessa-pagina-indirizzi-diversi-www-http-come-sistemare). Con Cloudflare, la sua documentazione indica due strade: togliere il reindirizzamento a https dal server oppure passare alla modalità «Full» o «Full (strict)», che richiede un certificato sul server.
+
+**Usa reindirizzamenti permanenti lato server.** Google consiglia i [reindirizzamenti permanenti lato server](https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=it), cioè 301 o 308, quando una pagina ha cambiato indirizzo per sempre. Su WordPress li gestisci dal plugin che usi per i reindirizzamenti o dal pannello dell'hosting; su Shopify dalla sezione dei [reindirizzamenti URL](https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect); su Wix, per le pagine rinominate, trovi i dettagli nella guida sui [reindirizzamenti 301 su Wix](/guide/wix-reindirizzamenti-301-cambio-indirizzo-pagina).
+
+**Aggiorna i link interni e la sitemap.** Menu, piè di pagina e testi devono linkare l'indirizzo finale, non quello vecchio. In sitemap devono esserci solo pagine che si aprono senza reindirizzamenti.
+
+**Convalida.** Quando il percorso è pulito, torna sulla voce del report e clicca «Convalida correzione». Non c'è un tempo fisso: Google ricontrolla gli indirizzi quando torna a visitarli.
+
+## Cosa non fare
+
+- **Mandare tutto alla home** per far sparire l'errore: il cliente che cercava un servizio deve ricominciare da capo.
+- **Bloccare gli indirizzi con robots.txt**: Google non li visita più e non vede nemmeno la correzione.
+- **Aggiungere un altro reindirizzamento sopra quelli che ci sono**: allunghi la catena invece di accorciarla.
+- **Usare reindirizzamenti fatti con JavaScript** se puoi farli dal server: Google li vede solo se riesce a leggere la pagina fino in fondo.
+
+Se dopo un rifacimento compaiono tante voci insieme, conviene ripartire dall'elenco dei vecchi indirizzi, come raccontiamo in [sito vecchio da rifare senza perdere posizioni](/guide/sito-vecchio-da-rifare-non-perdere-posizioni). E se nel report trovi anche «Pagina con reindirizzamento», di solito quella è normale: lo spieghiamo in [«Pagina con reindirizzamento» è un errore?](/guide/pagina-con-reindirizzamento-tag-canonico-search-console).
+
+## Se non hai tempo di farlo da solo
+
+Seguire i percorsi uno per uno e capire quale regola li rompe richiede pazienza, soprattutto quando le regole stanno in posti diversi. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme il report e ti diciamo cosa va sistemato.
