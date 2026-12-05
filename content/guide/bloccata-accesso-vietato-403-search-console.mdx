@@ -1,0 +1,104 @@
+---
+title: "«Bloccata a causa di accesso vietato (403)»: cosa fare · TiTrovano"
+description: "Search Console segnala pagine bloccate con errore 403? Come capire se il blocco è voluto o se un firewall o un plugin di sicurezza ferma Google, e cosa chiedere."
+h1: "«Bloccata a causa di accesso vietato (403)» in Search Console: perché Google non entra e come risolvere?"
+rispostaBreve: "Vuol dire che quando Google ha chiesto quelle pagine il server gli ha risposto «accesso vietato», cioè con il codice 403. Se sono pagine riservate, come un'area clienti, va bene così e non devi fare niente. Se invece sono pagine pubbliche, come la home o i servizi, di solito c'è un firewall, un plugin di sicurezza o una regola dell'hosting che scambia Google per un visitatore da bloccare: va sistemata, perché Google non mostra le pagine che rispondono così."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-05"
+dateModified: "2026-12-05"
+guideCorrelate:
+  - "errore-server-5xx-search-console"
+  - "sito-cloudflare-assistenti-ai-riescono-leggerlo"
+  - "pagine-login-modulo-invisibili-google-assistenti-ai"
+faq:
+  - domanda: "Il sito da me si apre bene: come fa Google a trovare la porta chiusa?"
+    risposta: "Perché molti blocchi guardano chi fa la richiesta: da dove arriva, quante pagine chiede, che programma usa. Tu passi, Google no. Per questo il controllo giusto è il test dal vivo dello strumento Controllo URL, non aprire la pagina dal tuo telefono."
+  - domanda: "Posso usare il 403 per far venire Google meno spesso?"
+    risposta: "No. Google sconsiglia di usare i codici 4xx per rallentare le sue visite, perché le pagine che rispondono così escono dai risultati. Se il server non regge per qualche ora, Google indica come segnale temporaneo i codici 503 o 429."
+---
+
+## Che cosa ti sta dicendo Google
+
+Apri Google Search Console, vai su **Indicizzazione delle pagine** e tra i motivi per cui alcune pagine non sono indicizzate trovi «Bloccata a causa di accesso vietato (403)». È una delle righe descritte nella [guida al report Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it).
+
+Ogni volta che qualcuno apre una pagina, il server risponde con un codice. 200 vuol dire «ecco la pagina», 404 «non esiste», 403 «esiste, ma tu non puoi entrare». Google non inserisce password e non accede come cliente registrato: se il server gli dice «vietato», si ferma lì.
+
+Non è una penalizzazione. È una porta chiusa. Il punto è capire se l'hai chiusa tu di proposito o se si è chiusa da sola.
+
+## Perché può costarti clienti
+
+Google spiega nella pagina su [come i codici di stato influiscono sui suoi crawler](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes?hl=it) che le pagine che rispondono con un codice 4xx (tranne il 429) non vengono considerate per l'indicizzazione. E quelle che erano già nei risultati, se iniziano a rispondere così, vengono tolte.
+
+Per un'attività locale vuol dire questo: se il 403 colpisce la pagina «Riparazione tapparelle» o «Pulizia dei denti», chi cerca quel servizio non la trova più. Tu non te ne accorgi, perché dal tuo telefono il sito si apre benissimo.
+
+## Primo passo: guarda quali pagine sono nell'elenco
+
+Clicca sulla riga «Bloccata a causa di accesso vietato (403)» e leggi gli indirizzi. Di solito ricadono in uno di questi due gruppi.
+
+**Pagine che è giusto tenere chiuse:**
+
+- area clienti, area riservata, pagine «il mio account»;
+- pagine di amministrazione del sito, come `/wp-admin/` su WordPress;
+- pagine protette da password o riservate ai membri, per esempio su Wix.
+
+Qui il 403 è normale. Anche l'[aiuto di Wix sull'errore 403](https://support.wix.com/it/article/google-search-console-errore-403) spiega che le pagine protette da password o riservate ai membri restano fuori da Google e che questo non danneggia il resto del sito. Controlla solo che nessuna pagina pubblica sia finita lì per sbaglio. Di questo tipo di pagine parliamo anche in [pagine dietro un login o un modulo](/guide/pagine-login-modulo-invisibili-google-assistenti-ai).
+
+**Pagine che dovrebbero essere aperte a tutti:** la home, i servizi, i contatti, gli articoli. Se sono qui, c'è un blocco da togliere. Vai avanti.
+
+## Secondo passo: prova la pagina come la vede Google
+
+Copia uno degli indirizzi pubblici nello [strumento Controllo URL](https://support.google.com/webmasters/answer/9012289?hl=it) e fai il **test dal vivo**. Se anche il test risulta bloccato, il problema è ancora attivo. Se invece la pagina ora risponde bene, il blocco può essere stato temporaneo o intermittente: tieni d'occhio il report nelle settimane seguenti.
+
+Annota gli indirizzi e le date del grafico. Ti servono per il messaggio a chi gestisce il sito.
+
+## Le cause più comuni
+
+### Plugin di sicurezza su WordPress
+
+Molti plugin di sicurezza bloccano chi chiede tante pagine in poco tempo, o chi arriva da certi paesi. Google visita il sito proprio così: tante pagine, in modo automatico. Se il plugin non lo riconosce, gli risponde 403. Spesso succede dopo un aggiornamento o dopo aver attivato una protezione «più severa».
+
+### Firewall dell'hosting o servizi come Cloudflare
+
+Il blocco può stare anche prima del sito: nel firewall dell'hosting o in un servizio che sta «davanti» al sito, come Cloudflare. Regole contro i bot troppo larghe fermano anche Google. Come controllare le regole di Cloudflare lo spieghiamo in [sito dietro Cloudflare](/guide/sito-cloudflare-assistenti-ai-riescono-leggerlo).
+
+### Blocco dei paesi esteri
+
+È un errore frequente nei siti di attività che lavorano solo in Italia: si bloccano le visite dall'estero «per sicurezza». Ma Google, nella pagina su [come scansiona le pagine adattate al paese](https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages?hl=it), spiega che di solito Googlebot visita i siti da indirizzi che risultano negli Stati Uniti. Se blocchi gli Stati Uniti, blocchi anche Google.
+
+### Password lasciata dopo il rifacimento
+
+Durante i lavori sul sito si mette spesso una password su tutto, poi ci si dimentica di toglierla da qualche sezione. Oppure si copia il sito nuovo da un ambiente di prova con le regole di protezione ancora attive.
+
+## Come riconoscere Google senza aprire la porta a tutti
+
+Chi gestisce il sito potrebbe obiettare: «Se tolgo il blocco entrano anche i bot cattivi». Non serve togliere tutto. Basta lasciar passare Google, sapendo che è davvero lui: chiunque può scrivere «Googlebot» nel nome del proprio programma.
+
+Google spiega nella guida per [verificare le richieste dei suoi crawler](https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests?hl=it) due modi per farlo: controllare con una ricerca DNS che l'indirizzo IP appartenga a domini come googlebot.com o google.com, oppure confrontarlo con gli elenchi di indirizzi IP che Google pubblica. Molti plugin di sicurezza e firewall hanno già un'opzione per riconoscere i motori di ricerca verificati: va attivata, non inventata.
+
+## Il messaggio da mandare a chi gestisce il sito
+
+> Ciao Luca, in Google Search Console vedo «Bloccata a causa di accesso vietato (403)» su 9 pagine pubbliche, tra cui la home, /riparazione-tapparelle e /contatti. Il problema è iniziato verso il 20 novembre e il test dal vivo del Controllo URL risulta ancora bloccato.
+> Puoi controllare plugin di sicurezza, firewall dell'hosting ed eventuali blocchi per paese? Googlebot deve poter entrare sulle pagine pubbliche. Le aree riservate possono restare chiuse. Se serve, per riconoscere Google si può usare la verifica DNS o gli elenchi di indirizzi IP pubblicati da Google.
+
+## Cosa non fare
+
+- **Non usare il 403 per rallentare Google.** Nel post [«Don't 404 my yum»](https://developers.google.com/search/blog/2023/02/dont-404-my-yum) Google chiede di non usare i codici 4xx per questo, perché le pagine escono dai risultati. Per un problema di carico temporaneo indica i codici 500, 503 o 429.
+- **Non far rispondere 403 al file robots.txt.** Lo stesso post avverte che, in quel caso, Google lo tratta come se non esistesse. Come si legge questo file lo trovi in [«Bloccata da robots.txt»](/guide/bloccata-da-robots-txt-search-console).
+- **Non togliere tutte le protezioni** solo per far passare Google: basta una regola precisa per i crawler verificati.
+
+## Dopo la correzione
+
+1. **Rifai il test dal vivo** sulle pagine pubbliche segnalate, a partire dalla home.
+2. **Clicca «Convalida correzione»** sulla riga del report, così Google ricontrolla gli indirizzi.
+3. **Dai tempo a Google.** Le pagine uscite dai risultati non tornano tutte subito. Se il blocco era durato a lungo, possono servire giorni o settimane, come spieghiamo in [quanto tempo ci vuole perché Google mostri le pagine](/guide/quanto-tempo-google-mostra-pagine-nuove-sito).
+
+Se dopo aver tolto il 403 compaiono errori 5xx, il server forse ora fatica a reggere le visite: trovi cosa controllare in [«Errore del server (5xx)»](/guide/errore-server-5xx-search-console).
+
+## E gli assistenti AI?
+
+Le stesse regole che fermano Google spesso fermano anche i programmi di ricerca di ChatGPT, Gemini e Perplexity. Se una pagina risponde 403, nessuno di loro può leggerla. Toglierlo non garantisce che un assistente faccia il tuo nome, ma lasciarlo è un ostacolo sicuro.
+
+## Se non hai tempo di farlo da solo
+
+Capire quale regola blocca Google vuol dire incrociare il report, il test dal vivo e le impostazioni di sicurezza del sito. Se preferisci affidarlo a noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme Search Console e ti diciamo cosa va sistemato e a chi chiederlo.

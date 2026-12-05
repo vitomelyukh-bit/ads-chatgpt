@@ -2013,7 +2013,9 @@
     {
       "titolo": "«Bloccata a causa di accesso vietato (403)» in Search Console: perché Google non entra e come risolvere",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "bloccata-accesso-vietato-403-search-console",
+      "data": "2026-12-05"
     },
     {
       "titolo": "Sito di un centro revisioni auto: pagine per scadenze, prenotazioni e documenti",
