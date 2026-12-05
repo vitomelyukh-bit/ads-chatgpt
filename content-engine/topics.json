@@ -2006,7 +2006,9 @@
     {
       "titolo": "Servizi che non fai: scriverli sul sito aiuta clienti e assistenti AI a mandarti le richieste giuste",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "servizi-che-non-fai-scriverli-sito-clienti-assistenti-ai",
+      "data": "2026-12-05"
     },
     {
       "titolo": "«Bloccata a causa di accesso vietato (403)» in Search Console: perché Google non entra e come risolvere",
