@@ -2020,7 +2020,9 @@
     {
       "titolo": "Sito di un centro revisioni auto: pagine per scadenze, prenotazioni e documenti",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-centro-revisioni-auto-scadenze-prenotazioni-documenti",
+      "data": "2026-12-06"
     },
     {
       "titolo": "WordPress: le pagine della ricerca interna del sito finiscono su Google, come evitarlo",
