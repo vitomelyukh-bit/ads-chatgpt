@@ -2039,7 +2039,9 @@
     {
       "titolo": "Pagine di confronto («questo o quello?») sul sito: come scriverle per le domande che i clienti fanno all'AI",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "pagine-confronto-sito-domande-clienti-assistenti-ai",
+      "data": "2026-12-06"
     },
     {
       "titolo": "Sito di un consulente del lavoro: argomenti e pagine per farsi trovare dalle piccole imprese",
