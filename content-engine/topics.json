@@ -2032,7 +2032,9 @@
     {
       "titolo": "Sitelink sotto il risultato del sito su Google: si possono scegliere o togliere?",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sitelink-risultato-google-scegliere-togliere",
+      "data": "2026-12-06"
     },
     {
       "titolo": "Pagine di confronto («questo o quello?») sul sito: come scriverle per le domande che i clienti fanno all'AI",
