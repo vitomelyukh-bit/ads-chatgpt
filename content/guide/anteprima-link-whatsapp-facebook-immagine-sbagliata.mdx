@@ -1,0 +1,105 @@
+---
+title: "Anteprima del link su WhatsApp sbagliata: come cambiarla · TiTrovano"
+description: "Mandi il link del sito su WhatsApp o Facebook ed esce il logo del tema, un banner o nessuna immagine? Da dove arriva l'anteprima e come sceglierla tu."
+h1: "Immagine sbagliata nell'anteprima del link su WhatsApp e Facebook: come scegliere quella giusta?"
+rispostaBreve: "L'anteprima che compare quando condividi un link la decide un tag nel codice della pagina, og:image, che indica quale immagine mostrare. Se manca o punta all'immagine sbagliata, WhatsApp e Facebook ne scelgono una da soli o non ne mostrano nessuna. La imposti dalle impostazioni social della tua piattaforma o del plugin SEO, poi carichi l'immagine nuova con un nome di file nuovo, perché le anteprime restano in memoria a lungo."
+tema: "seo"
+ordine: 100
+datePublished: "2026-12-07"
+dateModified: "2026-12-07"
+guideCorrelate:
+  - "favicon-sbagliata-assente-risultati-google"
+  - "titolo-descrizione-google-sbagliati-come-cambiarli"
+  - "immagini-pesanti-sito-come-alleggerirle"
+faq:
+  - domanda: "L'immagine dell'anteprima fa salire il sito su Google?"
+    risposta: "No, non è un modo per posizionarsi meglio. Google però può usare la stessa immagine come indicazione per la miniatura nei risultati e in Discover, quindi conviene che sia un'immagine pertinente alla pagina."
+  - domanda: "Posso usare la stessa immagine per tutte le pagine?"
+    risposta: "Sì, come immagine generale per le pagine che non ne hanno una loro. Per le pagine che condividi più spesso, come i servizi principali, è meglio un'immagine specifica che mostri quel servizio."
+---
+
+## Il problema: il link c'è, l'immagine no
+
+Un cliente chiede in un gruppo WhatsApp «qualcuno conosce un buon tappezziere?». Un'amica manda il link del tuo sito. Sotto il link, al posto di una foto del tuo laboratorio, compare il logo del tema WordPress, il banner dei cookie, una foto tagliata a metà o un riquadro grigio.
+
+Non è un problema di Google, ma costa lo stesso: è la prima immagine che chi riceve il link vede di te. Un'anteprima curata invita a toccare il link, una vuota o sbagliata fa pensare a un sito abbandonato. E succede ogni volta che qualcuno ti consiglia condividendo il sito, su WhatsApp, Facebook, Telegram o via messaggio.
+
+## Da dove arriva l'anteprima
+
+Quando incolli un link, l'app visita la pagina e legge alcune righe nascoste nel codice, chiamate **tag Open Graph**. Le ha introdotte Facebook e oggi le leggono anche molte altre app di messaggi e social. Le principali sono:
+
+- `og:title`: il titolo che compare nell'anteprima;
+- `og:description`: la riga di testo sotto il titolo;
+- `og:image`: l'indirizzo dell'immagine da mostrare;
+- `og:url`: l'indirizzo della pagina.
+
+Se `og:image` manca, l'app prova a indovinare e spesso prende la prima immagine che trova: il logo, un'icona, una foto decorativa. Se punta a un file sparito o troppo pesante, l'anteprima esce senza immagine.
+
+In una pagina fatta bene, le righe nel codice sono simili a queste:
+
+> `<meta property="og:title" content="Tappezzeria Moretti: rifacimento divani e sedie">`
+> `<meta property="og:image" content="https://www.tappezzeriamoretti.it/img/divano-rifatto-velluto.jpg">`
+
+Non devi scriverle a mano: su quasi tutte le piattaforme le genera il sito a partire da un'immagine che scegli tu.
+
+## Che immagine scegliere e di che misura
+
+Meta, nella documentazione per i siti sulle [immagini nelle condivisioni dei link](https://developers.facebook.com/docs/sharing/webmasters/images), indica che le immagini di almeno 1200 per 630 pixel si vedono meglio sugli schermi ad alta risoluzione. Per l'anteprima grande servono almeno 600 per 315 pixel, e il minimo assoluto è 200 per 200.
+
+Per WhatsApp, la [documentazione di Meta sulle anteprime dei link](https://developers.facebook.com/documentation/business-messaging/whatsapp/link-previews/) chiede che l'indirizzo dell'immagine sia completo (con `https://` e il dominio), che il file pesi meno di 600 KB e sia largo almeno 300 pixel, con un rapporto tra larghezza e altezza non oltre 4 a 1.
+
+Quanto al contenuto, scegli una foto vera del tuo lavoro, non il logo da solo:
+
+> Prima: il logo della tappezzeria su fondo bianco, ritagliato a caso dall'app.
+>
+> Dopo: un divano appena rifatto in velluto verde, fotografato in laboratorio con luce naturale, in formato orizzontale 1200 per 630.
+
+Tieni il soggetto al centro: alcune app tagliano i bordi o mostrano l'immagine quadrata. Evita testi piccoli dentro la foto, che dal telefono non si leggono. Se le foto del sito sono molto pesanti, la guida su [come alleggerire le immagini](/guide/immagini-pesanti-sito-come-alleggerirle) spiega come ridurle senza perdere qualità.
+
+## Come impostarla sulla tua piattaforma
+
+### WordPress con Yoast SEO
+
+Yoast spiega nella guida sui [tag Open Graph per Facebook](https://yoast.com/help/custom-open-graph-tags) che prima va attivata l'opzione dei dati Open Graph nelle impostazioni del plugin. Poi, in ogni pagina o articolo, nella sezione dedicata ai social della barra di Yoast, scegli immagine, titolo e descrizione per la condivisione. Se non scegli nulla, di solito viene usata l'immagine in evidenza della pagina: controlla che ce ne sia una adatta. Rank Math ha impostazioni simili nella scheda social della pagina.
+
+### Wix
+
+L'aiuto di Wix sulle [impostazioni di condivisione social delle pagine](https://support.wix.com/en/article/customizing-the-social-share-settings-for-your-sites-pages) spiega che per ogni pagina puoi scegliere l'immagine og:image. Titolo e descrizione, se non li cambi, sono quelli che hai impostato per Google. Se una pagina non ha un'immagine sua, viene usata quella generale del sito. Wix avverte anche che ogni social decide da sé cosa mostrare: le tue impostazioni saranno probabilmente usate, ma non è garantito.
+
+### Shopify
+
+Secondo l'aiuto di Shopify sulla [scelta dell'immagine per i social](https://help.shopify.com/en/manual/online-store/images/showing-social-media-thumbnail-images), prodotti, collezioni e articoli del blog usano la loro immagine in evidenza. Per le pagine che non ne hanno una, come la home o «Chi siamo», si usa l'immagine di condivisione del negozio, che imposti nelle preferenze del negozio online. Attenzione: se il tuo tema ha un'impostazione propria per l'immagine social, prevale su quella delle preferenze.
+
+### Squarespace
+
+Squarespace ha un'immagine di condivisione generale del sito, nelle impostazioni, e la possibilità di sceglierne una diversa nelle impostazioni social di ogni pagina o articolo. Se la home esce con un'immagine strana, controlla prima quella generale.
+
+## Hai cambiato immagine ma esce ancora la vecchia
+
+È la situazione più frequente. Meta, nella stessa documentazione sulle immagini, spiega che le immagini restano in memoria in base al loro indirizzo e non si aggiornano finché l'indirizzo non cambia. Se sostituisci il file mantenendo lo stesso nome, Facebook può continuare a mostrare quello vecchio.
+
+Fai così:
+
+1. **Carica l'immagine nuova con un nome di file nuovo**, per esempio `divano-velluto-2026.jpg` invece di sovrascrivere `anteprima.jpg`.
+2. **Impostala come immagine social** della pagina, come visto sopra.
+3. **Apri il [Debugger di condivisione di Meta](https://developers.facebook.com/tools/debug/)**, incolla l'indirizzo della pagina e chiedi di recuperare di nuovo i dati: lo strumento mostra l'anteprima che vede Facebook e gli eventuali avvisi.
+4. **Se usi un plugin di cache o un servizio come Cloudflare**, svuota la cache dopo la modifica, altrimenti l'app può leggere ancora la versione vecchia della pagina.
+
+Per WhatsApp non c'è uno strumento pubblico equivalente: il nome di file nuovo resta il modo più sicuro per far comparire l'immagine giusta nelle condivisioni successive.
+
+## E Google? Cosa c'entra con la SEO
+
+L'anteprima non ti fa salire su Google. Ma gli stessi tag non sono inutili per la ricerca:
+
+- nelle [buone pratiche per le immagini](https://developers.google.com/search/docs/appearance/google-images?hl=it), Google spiega che puoi indicare un'immagine preferita per la pagina con i dati strutturati o con il tag `og:image`, e che può tenerne conto per la miniatura nei risultati e in Discover. Consiglia un'immagine pertinente e rappresentativa della pagina, e nella guida su [Discover](https://developers.google.com/search/docs/appearance/google-discover?hl=it) sconsiglia immagini generiche come il logo del sito;
+- nella guida sul [nome del sito](https://developers.google.com/search/docs/appearance/site-names?hl=it), Google mette `og:site_name` tra le fonti che usa per scegliere il nome mostrato sopra il risultato, insieme al titolo della home e ai dati strutturati del sito.
+
+Quindi un'immagine scelta bene serve due volte: a chi riceve il link e come indicazione per Google. Se nei risultati anche il titolo o la descrizione non ti somigliano, la guida su [titolo e descrizione sbagliati su Google](/guide/titolo-descrizione-google-sbagliati-come-cambiarli) spiega da dove li prende.
+
+## Un messaggio da mandare a chi ti fa il sito
+
+> Ciao Paolo, quando mandiamo il link del sito su WhatsApp esce il logo del tema invece di una foto. Puoi controllare che ogni pagina abbia il tag og:image con un indirizzo completo, verso un'immagine di almeno 1200 per 630 pixel e sotto i 600 KB? Per la home e per la pagina «Rifacimento divani» ti mando due foto nuove: caricale con nomi di file nuovi e poi verifichiamo l'anteprima con il Debugger di condivisione di Meta.
+
+## Se non hai tempo di farlo da solo
+
+Se le anteprime escono sbagliate e non capisci da quale impostazione dipendono, possiamo guardarle insieme al resto del sito: [prenota la consulenza gratuita](/#attiva).
