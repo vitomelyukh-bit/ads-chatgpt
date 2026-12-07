@@ -2046,7 +2046,9 @@
     {
       "titolo": "Sito di un consulente del lavoro: argomenti e pagine per farsi trovare dalle piccole imprese",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-consulente-lavoro-pagine-piccole-imprese",
+      "data": "2026-12-07"
     },
     {
       "titolo": "Squarespace: pagine dei servizi fatte con lo stesso modello, come renderle diverse per Google",
