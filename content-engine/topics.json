@@ -2067,7 +2067,9 @@
     {
       "titolo": "Sito di una toelettatura per cani e gatti: pagine per servizi, razze e prenotazioni",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-toelettatura-cani-gatti-servizi-razze-prenotazioni",
+      "data": "2026-12-08"
     },
     {
       "titolo": "Pagina «Come lavoriamo»: spiegare il processo passo per passo aiuta clienti e assistenti AI a capire cosa offri",
