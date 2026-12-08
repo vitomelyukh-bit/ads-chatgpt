@@ -2074,7 +2074,9 @@
     {
       "titolo": "Pagina «Come lavoriamo»: spiegare il processo passo per passo aiuta clienti e assistenti AI a capire cosa offri",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "pagina-come-lavoriamo-processo-clienti-assistenti-ai",
+      "data": "2026-12-08"
     },
     {
       "titolo": "WooCommerce: descrizione breve e descrizione lunga del prodotto, cosa legge Google e cosa scriverci",
