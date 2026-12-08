@@ -1,0 +1,102 @@
+---
+title: "WooCommerce: descrizione breve e lunga del prodotto · TiTrovano"
+description: "Nella scheda prodotto WooCommerce ci sono due descrizioni: dove compaiono, quale usa Google nei dati strutturati e cosa scrivere in ciascuna, con un esempio."
+h1: "WooCommerce: descrizione breve e descrizione lunga del prodotto, cosa legge Google e cosa scriverci?"
+rispostaBreve: "Google legge tutte e due, perché di solito sono entrambe nel testo della pagina: la breve accanto al prezzo, la lunga nella scheda «Descrizione». La breve conta un po' di più di quanto sembri, perché WooCommerce la usa come descrizione del prodotto nei dati strutturati. Conviene scrivere nella breve cos'è il prodotto e per chi è, e nella lunga i dettagli che servono per scegliere."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-08"
+dateModified: "2026-12-08"
+guideCorrelate:
+  - "woocommerce-categorie-tag-prodotti-google"
+  - "testi-copiati-fornitore-altri-siti-google"
+  - "titolo-descrizione-google-sbagliati-come-cambiarli"
+faq:
+  - domanda: "Posso lasciare vuota la descrizione breve?"
+    risposta: "Sì, il prodotto funziona lo stesso. Però accanto al prezzo il cliente non legge niente e, nei dati strutturati, WooCommerce usa al suo posto la descrizione lunga, che spesso parte con dettagli tecnici poco utili come riassunto."
+  - domanda: "La descrizione per Google del plugin SEO è la stessa cosa della descrizione breve?"
+    risposta: "No. La descrizione breve è testo visibile nella pagina. La descrizione per Google, che imposti nel riquadro di Yoast o Rank Math, è un'indicazione per lo snippet nei risultati e il cliente non la vede sulla scheda. Possono somigliarsi, ma sono due campi diversi."
+---
+
+## Due caselle di testo e il dubbio su quale conti
+
+Apri un prodotto in WooCommerce e trovi due spazi per scrivere: il grande editor in alto e, più in basso, il riquadro **Descrizione breve del prodotto**. In molti negozi uno dei due resta vuoto, oppure contiene lo stesso testo incollato due volte. Altre volte la breve ha tre parole («Olio extravergine 750 ml») e la lunga è la scheda tecnica del fornitore.
+
+Il dubbio è sempre lo stesso: quale delle due legge Google, e dove conviene mettere il testo buono? La risposta dipende da dove WooCommerce mostra ciascun campo e da cosa ne fa nel codice della pagina.
+
+## Dove compaiono le due descrizioni
+
+Con un tema standard le cose stanno così, come si vede nei modelli di pagina di WooCommerce:
+
+- **La descrizione breve** compare in alto, nel riepilogo del prodotto: di solito sotto il nome e il prezzo, sopra il pulsante per aggiungere al carrello. È la prima cosa che il cliente legge dal telefono.
+- **La descrizione lunga** compare più in basso, nella scheda (tab) **Descrizione**, accanto a quelle delle informazioni aggiuntive e delle recensioni. Se è vuota, la scheda non viene proprio mostrata.
+
+Alcuni temi e page builder spostano questi blocchi o li nascondono. Se il tuo negozio è stato personalizzato, apri un prodotto e guarda dove finisce ciascun testo.
+
+## Cosa legge Google, e cosa legge in più
+
+Il testo delle schede (tab) non è nascosto a Google: WooCommerce scrive nella pagina il contenuto di tutte le schede, poi il cliente le apre e le chiude. Puoi verificarlo da solo: apri il prodotto, guarda il sorgente della pagina dal browser e cerca una frase della descrizione lunga. Se la trovi, è nel testo che leggono Google e gli assistenti AI come ChatGPT, Gemini e Perplexity quando visitano la pagina.
+
+C'è però un punto in cui la descrizione breve ha un ruolo particolare. WooCommerce aggiunge a ogni prodotto dei **dati strutturati**, cioè un riassunto in un formato che i motori di ricerca leggono senza interpretare la pagina: nome, prezzo, disponibilità, descrizione. Nel [codice attuale di WooCommerce](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-structured-data.php) la descrizione del prodotto in questi dati è la **descrizione breve**; solo se è vuota viene usata la lunga.
+
+Quindi la descrizione breve è il testo che il tuo negozio presenta come «riassunto ufficiale» del prodotto. Vale la pena scriverla bene. Se usi un plugin SEO che gestisce i dati strutturati al posto di WooCommerce, il comportamento può cambiare: controlla con il [test dei risultati avanzati](https://search.google.com/test/rich-results) di Google cosa esce davvero. Se il test segnala avvisi, la guida sugli [errori dei dati strutturati in Search Console](/guide/dati-strutturati-errori-search-console-quali-sistemare) ti aiuta a capire quali contano.
+
+## E lo snippet nei risultati?
+
+Lo snippet è il testo che compare sotto il titolo su Google. Secondo la [guida di Google sugli snippet](https://developers.google.com/search/docs/appearance/snippet?hl=it), Google lo costruisce soprattutto dal contenuto della pagina, scegliendo la parte più adatta alla ricerca. La meta description, quella che imposti nel riquadro di Yoast o Rank Math, la usa quando descrive la pagina meglio del resto.
+
+In pratica: una descrizione breve chiara e una meta description scritta per quel prodotto aumentano le probabilità che sotto il titolo esca qualcosa di sensato. Nessuno dei due campi decide da solo cosa mostra Google. Se oggi esce un testo sbagliato, trovi i passaggi in [titolo e descrizione su Google sbagliati](/guide/titolo-descrizione-google-sbagliati-come-cambiarli).
+
+## Cosa scrivere nella descrizione breve
+
+Due o tre frasi che rispondono a tre domande: **cos'è**, **per chi o per cosa è**, **cosa lo distingue**. Niente elenchi di misure, niente slogan.
+
+Un esempio per un produttore di fantasia, l'Oleificio Colle Ventoso:
+
+> Prima: «Olio EVO 750 ml. Qualità superiore.»
+>
+> Dopo: «Olio extravergine di oliva da sole olive leccino e frantoio, raccolte e frante nel nostro frantoio in collina. Gusto morbido con un finale leggermente amaro, adatto a crudo su verdure, legumi e pesce. Bottiglia in vetro scuro da 750 ml.»
+
+La seconda versione dice a un cliente se fa per lui, e dice a Google e a un assistente AI di che prodotto si tratta, con le parole che qualcuno userebbe per cercarlo.
+
+## Cosa scrivere nella descrizione lunga
+
+Qui vanno le informazioni che servono a chi sta decidendo e che oggi ti chiedono per telefono o su WhatsApp:
+
+- **Come è fatto**: origine, materiali, lavorazione, annata o lotto se cambia.
+- **Come si usa o si conserva**, con indicazioni pratiche.
+- **Misure, formati e compatibilità**, se il prodotto ne ha.
+- **Cosa non è adatto a fare**: aiuta a evitare resi e domande inutili.
+- **Spedizione e confezione**, se per quel prodotto c'è qualcosa di particolare.
+
+Usa qualche sottotitolo per dividere le parti: dal telefono un muro di testo non lo legge nessuno. Per l'esempio dell'olio:
+
+> **Raccolta e frangitura.** Raccogliamo a mano tra ottobre e novembre e frangiamo entro la giornata, nel nostro frantoio.
+>
+> **Come conservarlo.** Al buio e lontano da fonti di calore. Una volta aperta, la bottiglia va chiusa bene dopo l'uso.
+>
+> **Formati.** Bottiglia da 750 ml e latta da 3 litri, che trovi nella stessa categoria.
+
+## Gli errori più comuni
+
+- **Lo stesso testo nei due campi.** Il cliente lo legge due volte in pagina e non impara niente di nuovo. Fai della breve un riassunto e della lunga il dettaglio.
+- **Il testo del fornitore incollato pari pari.** Google non ti punisce per questo, ma tra decine di pagine uguali di solito ne mostra una sola, spesso non la tua: lo spiega la guida sui [testi copiati dal fornitore](/guide/testi-copiati-fornitore-altri-siti-google).
+- **Descrizioni quasi identiche tra prodotti simili.** Se due oli cambiano solo per il formato, valuta un unico prodotto con varianti invece di due schede con lo stesso testo.
+- **Parole chiave ripetute** o elenchi di città nella descrizione: le [norme anti-spam di Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=it) li considerano un problema e al cliente non servono.
+- **Informazioni solo nelle immagini.** Una tabella delle misure caricata come foto non è testo: riscrivi le parti importanti nella descrizione.
+- **Promesse che non puoi mantenere** nella breve, come effetti sulla salute. Quel testo finisce anche nei dati strutturati, e le [linee guida di Google sui dati strutturati](https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=it) chiedono che non contengano informazioni fuorvianti.
+
+## Da dove partire
+
+Non serve riscrivere tutto il catalogo in un giorno:
+
+1. Parti dai prodotti che vendi di più e da quelli che Search Console mostra con impressioni ma pochi clic.
+2. Per ognuno scrivi la breve, poi sistema la lunga.
+3. Imposta la meta description nel plugin SEO, diversa per ogni prodotto.
+4. Controlla un prodotto con il test dei risultati avanzati.
+
+Se stai sistemando anche le categorie del negozio, il ragionamento continua in [categorie e tag dei prodotti WooCommerce](/guide/woocommerce-categorie-tag-prodotti-google).
+
+## Se non hai tempo di farlo da solo
+
+Riscrivere le schede prodotto è un lavoro lungo ma semplice, che dà il meglio se fatto con regolarità. Se preferisci affidarlo a noi, [prenota la consulenza gratuita](/#attiva): guardiamo il tuo negozio come lo vedono Google e gli assistenti AI e ti diciamo da quali prodotti conviene partire.

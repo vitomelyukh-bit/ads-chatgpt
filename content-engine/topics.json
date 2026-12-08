@@ -2081,7 +2081,9 @@
     {
       "titolo": "WooCommerce: descrizione breve e descrizione lunga del prodotto, cosa legge Google e cosa scriverci",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "woocommerce-descrizione-breve-lunga-prodotto",
+      "data": "2026-12-08"
     },
     {
       "titolo": "Data sbagliata accanto al risultato su Google: da dove la prende e come correggerla",
