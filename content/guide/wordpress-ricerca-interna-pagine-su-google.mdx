@@ -1,0 +1,98 @@
+---
+title: "WordPress: pagine della ricerca interna su Google · TiTrovano"
+description: "Su Google escono pagine «Risultati della ricerca per…» del tuo sito WordPress, a volte con testi di spam? Come controllarle, toglierle e cosa non fare."
+h1: "WordPress: le pagine della ricerca interna del sito finiscono su Google, come evitarlo?"
+rispostaBreve: "Ogni ricerca fatta nel campo «Cerca» di WordPress crea un indirizzo come /?s=parola, e chiunque può inventarne uno e linkarlo. Dalla versione 5.7 WordPress aggiunge da solo il noindex a queste pagine, e lo fanno anche Yoast e Rank Math: controlla con Search Console che ci sia davvero. Se ne trovi già su Google, lascia il noindex e non bloccarle con robots.txt finché non sono uscite dai risultati."
+tema: "seo"
+ordine: 100
+datePublished: "2026-12-09"
+dateModified: "2026-12-09"
+guideCorrelate:
+  - "wordpress-togliere-pagine-inutili-tag-autori-allegati"
+  - "esclusa-tag-noindex-search-console"
+  - "sito-hackerato-pagine-strane-google-cosa-fare"
+faq:
+  - domanda: "Devo togliere il campo «Cerca» dal sito?"
+    risposta: "Non per forza. Se i clienti lo usano, per esempio per trovare un prodotto, tienilo: con il noindex le sue pagine non finiscono su Google. Se nessuno lo usa, puoi toglierlo dal menu o dal tema, ma l'indirizzo /?s= di WordPress continua a esistere, quindi il noindex serve comunque."
+  - domanda: "Le pagine di ricerca con testi di spam vogliono dire che il sito è stato hackerato?"
+    risposta: "Di solito no. Chi le crea non entra nel sito: scrive un indirizzo di ricerca con il suo testo e lo pubblica altrove. Se invece trovi su Google pagine vere che non hai mai creato, con un indirizzo normale e senza ?s=, il caso è diverso e va controllato subito."
+---
+
+## Cerchi il tuo sito e trovi «Risultati della ricerca per…»
+
+Scrivi il nome della tua attività su Google, o `site:tuodominio.it`, e tra le pagine dei servizi compare un risultato strano: «Risultati della ricerca per: caldaia» oppure, peggio, «Hai cercato: scommesse online Telegram…» seguito da una frase in una lingua che non c'entra niente. L'indirizzo è il tuo dominio, con dentro `/?s=` oppure `/search/`.
+
+Non le hai scritte tu. Sono le pagine dei risultati del campo «Cerca» di WordPress. Il problema non è solo estetico: un cliente che cerca il tuo nome e vede una frase di spam accanto al tuo dominio si chiede se il sito è affidabile.
+
+## Da dove arrivano
+
+WordPress crea una pagina per **ogni ricerca possibile**. Basta scrivere nel browser `tuodominio.it/?s=` seguito da una parola qualsiasi, e il sito risponde con una pagina che mostra quella parola nel titolo. Non serve nessun accesso al sito.
+
+Google le trova in tre modi:
+
+- **link dentro il sito**: un tema o un menu che linka a ricerche già fatte, per esempio «Vedi tutti i prodotti per caldaie» che porta a `/?s=caldaia`;
+- **una sitemap sbagliata**, generata da un plugin che ci mette anche indirizzi di ricerca;
+- **link da altri siti**: chi fa spam pubblica in giro tanti indirizzi di ricerca di siti altrui, con dentro il testo che vuole far circolare. È il caso più fastidioso, e Yoast lo descrive nel suo articolo sullo [spam nella ricerca interna](https://yoast.com/internal-site-search-spam/).
+
+## Prima controlla se il noindex c'è
+
+Il **noindex** è un'istruzione nella pagina che dice a Google di non mostrarla nei risultati. Per le pagine di ricerca dovrebbe esserci già:
+
+- **WordPress** lo aggiunge da solo ai risultati di ricerca dalla versione 5.7, come risulta dal [ticket ufficiale di WordPress](https://core.trac.wordpress.org/ticket/52457) che ha introdotto la modifica;
+- **Yoast** lo aggiunge in automatico, come spiega nello stesso articolo sullo spam;
+- **Rank Math** ha un'impostazione apposta nella sezione titoli e meta, tra le pagine varie, descritta nella sua [guida allo spam della ricerca interna](https://rankmath.com/kb/internal-site-search-spam/).
+
+Fidati, ma controlla. Un tema vecchio, un plugin che riscrive le istruzioni per Google o un'impostazione cambiata per errore possono toglierlo. Ecco come:
+
+1. In Search Console apri il report **Indicizzazione delle pagine** e guarda gli esempi di indirizzi. Google spiega come leggerlo nella [guida al report Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it). Se gli indirizzi con `?s=` stanno sotto «Esclusa in base al tag noindex», va tutto bene: è lì che devono stare.
+2. Copia un indirizzo di ricerca, per esempio `tuodominio.it/?s=prova`, e incollalo nello strumento [Controllo URL](https://support.google.com/webmasters/answer/9012289?hl=it). Con il test dal vivo vedi se Google trova il noindex.
+3. Se l'indirizzo con `?s=` risulta indicizzabile, il noindex manca. Controlla le impostazioni del plugin SEO e, se non basta, chiedi a chi gestisce il sito quale tema o plugin lo toglie.
+
+Se ti accorgi che anche altre pagine automatiche di WordPress, come tag e autori, sono su Google, la pulizia è simile: la trovi in [come togliere da Google le pagine inutili di WordPress](/guide/wordpress-togliere-pagine-inutili-tag-autori-allegati).
+
+## Se le pagine di spam sono già su Google
+
+### Lascia il noindex e lascia entrare Google
+
+Una pagina con noindex esce dai risultati solo dopo che Google l'ha visitata di nuovo e ha letto l'istruzione. Per questo **non bisogna bloccarla con robots.txt** proprio adesso: Google, nella guida su come [bloccare l'indicizzazione con noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing?hl=it), scrive che la pagina non deve essere bloccata da robots.txt, altrimenti non vede il noindex e può restare nei risultati.
+
+Ci vuole pazienza: Google torna sulle pagine con i suoi tempi, e quelle di spam non sono in cima alla lista.
+
+### Riduci lo spam alla fonte
+
+Yoast, nelle impostazioni avanzate sull'ottimizzazione della scansione, ha una sezione per ripulire la ricerca interna: può limitare la lunghezza delle ricerche e bloccare quelle con emoji o con forme tipiche dello spam. Le opzioni disponibili cambiano con la versione e con il piano del plugin, quindi controlla quelle che hai davanti. Non fermano chi pubblica i link, ma rendono inutili molti indirizzi inventati.
+
+### Per un'urgenza: lo strumento Rimozioni
+
+Se una frase di spam accanto al tuo dominio ti crea un danno serio, in Search Console puoi nascondere gli indirizzi che iniziano con `/?s=`. È temporaneo: la [guida allo strumento Rimozioni](https://support.google.com/webmasters/answer/9689846?hl=it) spiega che vale per circa sei mesi. Nel frattempo il noindex fa il lavoro vero.
+
+### Dopo la pulizia, robots.txt se vuoi
+
+Quando gli indirizzi di ricerca sono usciti dai risultati, puoi aggiungere al file robots.txt due righe che dicono a Google di non visitarli più:
+
+```
+User-agent: *
+Disallow: /?s=
+Disallow: /search/
+```
+
+È facoltativo, e va fatto **dopo**, non prima. Se non sai dove si trova il file o come leggerlo, parti da [«Bloccata da robots.txt» in Search Console](/guide/bloccata-da-robots-txt-search-console).
+
+## Un esempio
+
+> Ferramenta Colombo, sito WordPress con un piccolo catalogo. Cercando il nome del negozio, il titolare trova tre risultati «Hai cercato:» con frasi in caratteri cinesi e un numero di telefono straniero.
+>
+> Cosa fa: con Controllo URL vede che le pagine di ricerca non hanno il noindex, perché il tema le gestisce a modo suo. Le impostazioni di Yoast sono giuste, quindi chiede al tecnico di correggere il tema. Rifà il test: il noindex c'è. Toglie dal menu il link «Tutti gli attrezzi da giardino», che apriva una ricerca, e lo sostituisce con la pagina vera della categoria. Usa lo strumento Rimozioni per gli indirizzi con /?s= e aspetta che Google ripassi.
+
+Nomi e dettagli sono di fantasia.
+
+## Cosa non fare
+
+- **Non linkare le ricerche come se fossero pagine.** Se una ricerca ti serve nel menu, crea una pagina vera di categoria o di servizio, con il suo testo.
+- **Non bloccare con robots.txt prima del noindex.** È l'errore più comune: le pagine restano su Google, solo senza descrizione.
+- **Non mettere noindex a tutto il sito per «stare tranquillo».** Dopo ogni modifica, controlla con Controllo URL una pagina di servizio: deve risultare indicizzabile.
+- **Non confondere lo spam nella ricerca con un sito hackerato.** Se trovi pagine vere che non hai creato, senza `?s=` nell'indirizzo, leggi [cosa fare con un sito hackerato](/guide/sito-hackerato-pagine-strane-google-cosa-fare). Google descrive i casi più gravi nelle sue [norme anti-spam](https://developers.google.com/search/docs/essentials/spam-policies?hl=it).
+
+## Se non hai tempo di farlo da solo
+
+Il controllo dura poco, ma capire quale tema o plugin toglie il noindex a volte richiede un tecnico. Se preferisci affidarlo a noi, insieme al resto della pulizia del sito, [prenota la consulenza gratuita](/#attiva): guardiamo il tuo sito WordPress come lo vede Google e ti diciamo cosa sistemare.

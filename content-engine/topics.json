@@ -2027,7 +2027,9 @@
     {
       "titolo": "WordPress: le pagine della ricerca interna del sito finiscono su Google, come evitarlo",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "wordpress-ricerca-interna-pagine-su-google",
+      "data": "2026-12-09"
     },
     {
       "titolo": "Sitelink sotto il risultato del sito su Google: si possono scegliere o togliere?",
