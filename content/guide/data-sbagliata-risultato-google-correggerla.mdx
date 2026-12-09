@@ -1,0 +1,100 @@
+---
+title: "Data sbagliata accanto al risultato su Google · TiTrovano"
+description: "Accanto al tuo sito su Google compare una data vecchia o sbagliata? Da dove la prende Google, come trovare la data giusta nella pagina e cosa correggere."
+h1: "Data sbagliata accanto al risultato su Google: da dove la prende e come correggerla?"
+rispostaBreve: "Google sceglie da solo se mostrare una data e quale, guardando più elementi della pagina: la data visibile, i dati strutturati, a volte altre date scritte nel testo. Non puoi imporla né toglierla con un'impostazione, ma puoi renderla chiara: una sola data visibile con l'etichetta «Pubblicato» o «Aggiornato», gli stessi valori nei dati strutturati e meno date che possono confondere. Poi Google deve tornare sulla pagina per accorgersene."
+tema: "seo"
+ordine: 100
+datePublished: "2026-12-09"
+dateModified: "2026-12-09"
+guideCorrelate:
+  - "dati-strutturati-attivita-locale-senza-programmare"
+  - "titolo-descrizione-google-sbagliati-come-cambiarli"
+  - "wordpress-cambio-tema-titoli-intestazioni-sbagliati"
+faq:
+  - domanda: "Posso far sparire del tutto la data dal risultato?"
+    risposta: "Non c'è un'impostazione per farlo. Google decide quando la data è utile a chi cerca. Puoi togliere dalla pagina le date che non servono e i dati strutturati con le date, ma anche Yoast avverte che nessun intervento garantisce che la data non compaia."
+  - domanda: "Se cambio la data a ogni piccola modifica, il sito sembra più aggiornato?"
+    risposta: "No. Google chiede che la data descriva quando la pagina è stata pubblicata o aggiornata davvero. Cambiare la data senza cambiare il contenuto non è un aggiornamento: aggiornala quando riscrivi qualcosa che conta, come prezzi indicativi, servizi o orari."
+---
+
+## Il problema: una data che non c'entra
+
+Cerchi la pagina del tuo servizio principale su Google e sotto il titolo, prima della descrizione, compare una data. A volte è vecchia di anni, anche se hai riscritto la pagina il mese scorso. A volte è una data che non riconosci: il giorno di un evento, la scadenza di una vecchia promozione, perfino una data futura.
+
+Sembra un dettaglio, ma chi cerca la legge. Una pagina «Riparazione caldaie» con accanto una data di anni fa fa pensare a un sito abbandonato, e il cliente passa al risultato dopo. Una data sbagliata su un articolo del blog fa sembrare superate informazioni che invece sono giuste.
+
+## Come sceglie la data Google
+
+Google lo spiega nella sua guida su come [influire sulle date mostrate nella Ricerca](https://developers.google.com/search/docs/appearance/publication-dates?hl=it). I punti utili per te:
+
+- **la data compare solo quando Google la ritiene utile** a chi cerca, per esempio su notizie e articoli. Su molte pagine di servizio non compare affatto;
+- **non dipende da un solo elemento**: i sistemi di Google guardano più segnali per stimare quando la pagina è stata pubblicata o aggiornata in modo significativo, proprio perché ogni singolo segnale può essere sbagliato;
+- tra questi segnali ci sono **la data visibile nella pagina** e **i dati strutturati**, cioè le informazioni nascoste nel codice che descrivono la pagina a Google con i campi `datePublished` (pubblicazione) e `dateModified` (ultima modifica).
+
+Quindi non esiste un pulsante «cambia data su Google». Esistono indizi che puoi rendere chiari e coerenti.
+
+## Da dove arrivano le date sbagliate
+
+Sui siti delle attività locali le cause più frequenti sono queste:
+
+- **date di eventi o scadenze scritte nel testo**: «Open day sabato 12 aprile», «Promozione valida fino al 30 giugno». Google può scambiarle per la data della pagina;
+- **la data di pubblicazione mostrata dal tema**: molti temi WordPress stampano «Pubblicato il…» su articoli e a volte anche sulle pagine, e quella data resta ferma anche se la pagina l'hai riscritta;
+- **dati strutturati vecchi o incoerenti**: un plugin che scrive una data, il tema che ne mostra un'altra, magari con un fuso orario diverso;
+- **barre laterali e piè di pagina con date**: «Ultimi articoli» con le date accanto, commenti datati, un calendario degli eventi;
+- **pagine copiate da un modello**: testi demo del tema o vecchie pagine duplicate con la loro data originale. Se il sito ne ha ancora, leggi [come togliere da Google i contenuti demo di WordPress](/guide/wordpress-contenuti-demo-tema-togliere-google).
+
+## Come trovare la data che legge Google
+
+1. **Guarda la pagina come un cliente.** Scorri tutta la pagina e annota ogni data che vedi: sotto il titolo, nel testo, nella barra laterale, nel piè di pagina.
+2. **Guarda il codice.** Dal browser apri il codice sorgente della pagina (su computer di solito con il tasto destro, «Visualizza sorgente pagina») e cerca `datePublished`, `dateModified` e `published_time`. Annota le date che trovi.
+3. **Usa il test di Google.** Incolla l'indirizzo nel [Test dei risultati avanzati](https://search.google.com/test/rich-results): ti mostra i dati strutturati che Google legge, con le date dentro.
+4. **Confronta.** Se la data che compare su Google è una di quelle che hai annotato, hai trovato la fonte. Se le date nel codice non corrispondono a quelle visibili, il problema è lì.
+
+Se usi Yoast, sappi che il plugin scrive da solo `datePublished` e `dateModified` nei dati strutturati, oltre ai tag `article:published_time` e `article:modified_time`. Nella sua [guida sulla data nei risultati di ricerca](https://yoast.com/help/date-appears-search-results/) spiega anche che le sue impostazioni non decidono se Google mostra la data: quella scelta resta a Google.
+
+## Cosa correggere
+
+### Una data sola, chiara ed etichettata
+
+Google consiglia di mostrare una data visibile, ben in evidenza, con un'etichetta come «Pubblicato» o «Ultimo aggiornamento». Su un articolo del blog va sotto il titolo:
+
+> Prima: «12/03/2019 · Admin · 0 commenti»
+>
+> Dopo: «Ultimo aggiornamento: 2 dicembre 2026»
+
+Sulle pagine di servizio di solito la data non serve. Se il tema la mostra anche lì, chiedi di toglierla da quelle pagine invece di lasciarne una vecchia.
+
+### Dati strutturati uguali alla data visibile
+
+La guida di Google chiede che data, ora e fuso orario nei dati strutturati corrispondano a quelli visibili, e che le date descrivano la pubblicazione o l'aggiornamento della pagina, **non gli eventi di cui parla**. Niente date future. Se i dati strutturati li aggiunge un plugin, controlla che non ce ne sia un secondo a scriverne altri. Per capire meglio come funzionano, c'è la guida sui [dati strutturati per un'attività locale](/guide/dati-strutturati-attivita-locale-senza-programmare).
+
+### Meno date che confondono
+
+Se Google sceglie la data sbagliata, la sua guida suggerisce di togliere alcune o tutte le altre date presenti nella pagina. In pratica:
+
+- scrivi gli eventi finiti in una pagina archivio, non nella pagina del servizio;
+- togli le promozioni scadute invece di lasciarle con la loro scadenza;
+- nella barra laterale delle pagine di servizio non servono gli «Ultimi articoli» con le date.
+
+### Aggiorna la data solo quando aggiorni davvero
+
+Quando riscrivi una parte importante della pagina, aggiorna la data di modifica. Non farlo a ogni virgola e non copiare una pagina vecchia in una nuova solo per avere una data fresca: Google, nel suo articolo su come [aiutare la Ricerca a capire la data giusta](https://developers.google.com/search/blog/2019/03/help-google-search-know-best-date-for?hl=it), sconsiglia di copiare un articolo vecchio, cambiarlo appena e reindirizzare il vecchio indirizzo al nuovo.
+
+## Dopo la correzione
+
+Google se ne accorge solo quando torna sulla pagina. Puoi chiedergli di ripassare con lo strumento [Controllo URL di Search Console](https://support.google.com/webmasters/answer/9012289?hl=it), usando «Richiedi indicizzazione». Non c'è un tempo preciso: può servire qualche giorno o di più. E anche con tutto in ordine, la data mostrata resta una scelta di Google.
+
+Se insieme alla data anche il titolo o la descrizione nel risultato non sono quelli che hai scritto, il discorso è simile: lo trovi in [titolo e descrizione su Google sbagliati](/guide/titolo-descrizione-google-sbagliati-come-cambiarli).
+
+## Un esempio
+
+> Studio Fisio Moretti, sito WordPress. Su Google la pagina «Riabilitazione del ginocchio» compare con una data di cinque anni fa, anche se il testo è stato riscritto in autunno.
+>
+> Cosa fanno: nel codice trovano due blocchi di dati strutturati: quello di Yoast, giusto, e uno scritto da un vecchio plugin ancora attivo, con `dateModified` ferma alla data originale. Il tema mostrava anche «Pubblicato il…» sotto il titolo. Disattivano il vecchio plugin, tolgono la data visibile dalle pagine di servizio, verificano con il Test dei risultati avanzati che la data di modifica sia quella giusta e chiedono a Google di ripassare con Controllo URL.
+
+Nomi e dettagli sono di fantasia.
+
+## Se non hai tempo di farlo da solo
+
+Il controllo è semplice, ma capire quale tema o plugin scrive date sbagliate a volte richiede un tecnico. Se preferisci affidarlo a noi, insieme al resto del lavoro sul sito, [prenota la consulenza gratuita](/#attiva): guardiamo le tue pagine come le legge Google e ti diciamo cosa sistemare.
