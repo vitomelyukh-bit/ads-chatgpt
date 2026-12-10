@@ -1,0 +1,105 @@
+---
+title: "Due domini, .it e .com, con lo stesso sito: cosa fare · TiTrovano"
+description: "Il sito si apre sia con il .it sia con il .com? Come capire quale dominio tenere, come reindirizzare l'altro pagina per pagina e cosa controllare dopo."
+h1: "Due domini, .it e .com, con le stesse pagine: quale tenere e come reindirizzare l'altro?"
+rispostaBreve: "Tieni il dominio che usi già sull'insegna, sui biglietti da visita e nella scheda Google, e fai in modo che l'altro porti lì con un reindirizzamento permanente, pagina per pagina. Se i due domini mostrano lo stesso sito senza reindirizzare, Google vede due copie e sceglie da solo quale mostrare. Il secondo dominio non va buttato: serve a portare sul sito chi lo scrive."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-10"
+dateModified: "2026-12-10"
+guideCorrelate:
+  - "stessa-pagina-indirizzi-diversi-www-http-come-sistemare"
+  - "cambio-dominio-non-perdere-visite-google"
+  - "duplicata-google-canonica-diversa-search-console"
+faq:
+  - domanda: "Il .com è meglio del .it per Google?"
+    risposta: "Per un'attività che lavora in Italia non c'è motivo di cambiare dominio per questo. Scegli quello che i clienti conoscono già e che compare sulla scheda Google: cambiare comporta reindirizzamenti, aggiornamenti e un periodo di assestamento."
+  - domanda: "Se reindirizzo il .com, smettono di funzionare le email?"
+    risposta: "Di solito no: il reindirizzamento riguarda il sito, mentre le email dipendono da altre impostazioni del dominio. Prima di toccare qualcosa chiedi comunque a chi gestisce il dominio di confermarlo, soprattutto se usi indirizzi email con il .com."
+---
+
+## Il problema: lo stesso sito su due indirizzi
+
+Anni fa hai comprato `otticabellini.it` e, per sicurezza, anche `otticabellini.com`. Chi ha fatto il sito li ha collegati tutti e due. Oggi scrivi il .com nel browser e il sito si apre, ma nella barra resta il .com. Scrivi il .it e succede la stessa cosa con il .it.
+
+Per te è un sito solo. Per Google sono due siti con le stesse pagine. Non è una penalizzazione, ma Google deve scegliere da solo quale versione mostrare, pagina per pagina, e può scegliere quella che non usi. Nel frattempo i link che altri siti fanno alla tua attività si dividono tra i due domini, e i dati di Search Console si spezzano.
+
+Google lo spiega nella guida su [come specificare un URL canonico](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=it): quando la stessa pagina risponde a più indirizzi, anche su domini diversi, conviene sceglierne uno e mandare gli altri lì.
+
+## Il controllo da fare in cinque minuti
+
+Apri una finestra in incognito, così il browser non ricorda visite vecchie.
+
+1. **Scrivi i due domini**, uno alla volta, e guarda cosa resta nella barra dopo il caricamento. Se resta quello che hai scritto, il secondo dominio non reindirizza.
+2. **Prova una pagina interna**, per esempio `otticabellini.com/lenti-a-contatto`. Deve arrivare a `otticabellini.it/lenti-a-contatto`, non alla home.
+3. **Cerca su Google** `site:otticabellini.com`. Se escono pagine, Google ha in archivio anche la copia sul .com.
+4. **In Search Console**, con il Controllo URL su una pagina importante, guarda l'URL canonico scelto da Google: ti dice quale dominio considera quello vero.
+
+## Quale dominio tenere
+
+Non scegliere in base a quale «piace di più a Google». Scegli in base a quello che hai già fuori dal sito:
+
+- il dominio scritto sull'insegna, sui biglietti da visita, sui furgoni e sui volantini;
+- quello indicato nella scheda Google e nei profili social;
+- quello che usi per le email;
+- quello che Google mostra già nei risultati, se il controllo di prima te lo ha detto.
+
+Quasi sempre questi punti portano allo stesso dominio. Se portano a domini diversi, tieni quello che Google mostra già e cambia il resto un po' alla volta: è il modo che sposta meno cose.
+
+C'è un caso che è un'altra storia: se il .com contiene il sito **in inglese** per i turisti e il .it quello in italiano, non hai due copie, hai due lingue. Lì non si reindirizza: si collegano le versioni tra loro, come spieghiamo in [sito in italiano e in inglese](/guide/sito-italiano-inglese-google-lingua-giusta).
+
+## Come reindirizzare l'altro dominio
+
+La regola è una: ogni indirizzo del dominio scartato deve portare allo **stesso indirizzo** sul dominio scelto, con un reindirizzamento permanente (il codice 301). La guida di Google sui [reindirizzamenti](https://developers.google.com/search/docs/crawling-indexing/301-redirects?hl=it) lo indica come il segnale più chiaro quando una pagina ha un indirizzo definitivo diverso.
+
+Per l'ottica di fantasia, il risultato giusto è questo:
+
+> otticabellini.com → https://www.otticabellini.it/
+> otticabellini.com/lenti-a-contatto → https://www.otticabellini.it/lenti-a-contatto
+> www.otticabellini.com/esame-della-vista → https://www.otticabellini.it/esame-della-vista
+
+### Wix
+
+Su Wix puoi collegare più domini allo stesso sito: uno è il principale, gli altri reindirizzano lì in automatico con un 301. Lo spiega la guida su [più domini e SEO](https://support.wix.com/en/article/multiple-domains-on-your-site-and-seo). Il controllo da fare è che il dominio principale sia quello scelto e che il secondo risulti collegato come reindirizzamento.
+
+### Shopify
+
+Nelle impostazioni dei domini del negozio scegli il dominio principale. L'aiuto di Shopify sul [tipo e la destinazione dei domini](https://help.shopify.com/en/manual/domains/domain-type) distingue i domini che reindirizzano al principale da quelli che si limitano a mostrare il negozio senza reindirizzare. Il secondo dominio deve essere del primo tipo.
+
+### Squarespace
+
+Anche Squarespace ha un dominio principale nelle impostazioni dei domini, e gli altri domini collegati allo stesso sito portano lì. Controlla quale è indicato come principale.
+
+### WordPress o sito su misura
+
+Qui di solito il secondo dominio è stato aggiunto nel pannello dell'hosting come «alias» o dominio parcheggiato, che mostra lo stesso sito senza reindirizzare. La soluzione la fa l'hosting o chi gestisce il sito. Puoi mandare un messaggio come questo:
+
+> Ciao Davide, il sito si apre sia su otticabellini.it sia su otticabellini.com, e sul .com l'indirizzo resta .com. Vorrei tenere https://www.otticabellini.it come unico indirizzo. Puoi impostare un reindirizzamento 301 di tutto il .com, con e senza www, verso la stessa pagina sul .it, mantenendo il resto dell'indirizzo? Le email sul dominio .com devono continuare a funzionare. Grazie!
+
+## Metti d'accordo il resto
+
+Il reindirizzamento è il segnale più forte, ma Google guarda anche gli altri:
+
+- **tag canonico**: ogni pagina indica sé stessa con l'indirizzo sul dominio scelto;
+- **link interni e sitemap**: solo indirizzi del dominio scelto, mai del .com;
+- **scheda Google, social e portali**: lo stesso dominio ovunque.
+
+Lo stesso lavoro, in piccolo, lo descriviamo per le versioni con e senza www in [stessa pagina con indirizzi diversi](/guide/stessa-pagina-indirizzi-diversi-www-http-come-sistemare).
+
+Se finora Google mostrava il dominio che hai deciso di scartare, il tuo caso è più simile a un trasloco. Dopo i reindirizzamenti, in Search Console c'è lo strumento [Cambio di indirizzo](https://support.google.com/webmasters/answer/9370220?hl=it), che va usato solo quando il sito si sposta davvero da un dominio all'altro. I passaggi completi sono nella guida su [come cambiare dominio senza perdere visite](/guide/cambio-dominio-non-perdere-visite-google). Se invece Google mostrava già il dominio giusto, lo strumento non serve.
+
+## E gli assistenti AI?
+
+ChatGPT, Gemini e Perplexity, quando cercano sul web, leggono le pagine che trovano. Con due domini attivi possono trovare due versioni del sito e mostrare l'indirizzo che non usi. Con un solo dominio e l'altro che reindirizza, la versione da leggere è una sola. Non è una garanzia di essere consigliati, ma toglie una fonte di confusione.
+
+## Cosa non fare
+
+- **Lasciare tutti e due i domini attivi affidandoti solo al tag canonico**: per Google è un suggerimento e può scegliere un'altra pagina.
+- **Reindirizzare tutto il .com alla home del .it**: chi arriva da un link a una pagina precisa deve trovare quella pagina.
+- **Usare l'inoltro «mascherato»** che alcuni registrar offrono, quello che lascia il .com nella barra e mostra il sito dentro una cornice: per Google non è un reindirizzamento.
+- **Mettere noindex o bloccare il .com con robots.txt**: Google non legge più quelle pagine e non vede il reindirizzamento.
+- **Lasciar scadere subito il dominio scartato**: continua a portare visite da link vecchi, biglietti da visita e abitudini dei clienti.
+
+## Se non hai tempo di farlo da solo
+
+Il controllo richiede pochi minuti; la sistemazione, spesso, un messaggio all'hosting e un giro sulle impostazioni del sito. Se preferisci che ce ne occupiamo noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme come rispondono i tuoi domini e cosa va sistemato.

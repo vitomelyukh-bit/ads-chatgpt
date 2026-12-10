@@ -1817,7 +1817,9 @@
     {
       "titolo": "Due domini, .it e .com, con le stesse pagine: quale tenere e come reindirizzare l'altro",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "due-domini-it-com-stesse-pagine-quale-tenere",
+      "data": "2026-12-10"
     },
     {
       "titolo": "Sito di un installatore di fotovoltaico: pagine per impianti, batterie e pratiche senza promettere risparmi",
