@@ -2111,7 +2111,9 @@
     {
       "titolo": "Visite da ChatGPT e Perplexity: come riconoscerle in Analytics e capire su quali pagine arrivano",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "visite-chatgpt-perplexity-analytics-riconoscerle",
+      "data": "2026-12-10"
     },
     {
       "titolo": "Link esterni rotti o verso siti spariti: cosa controllare sul sito e cosa togliere",

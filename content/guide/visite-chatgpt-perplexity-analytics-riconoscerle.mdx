@@ -1,0 +1,98 @@
+---
+title: "Visite da ChatGPT e Perplexity: come vederle in Analytics · TiTrovano"
+description: "Dove trovare in Google Analytics le visite che arrivano da ChatGPT, Perplexity e Gemini, su quali pagine atterrano e cosa i numeri non possono dirti."
+h1: "Visite da ChatGPT e Perplexity: come riconoscerle in Analytics e capire su quali pagine arrivano?"
+rispostaBreve: "In Google Analytics le visite che arrivano da un assistente AI hanno come sorgente il sito dell'assistente, per esempio chatgpt.com o perplexity.ai. Google ha aggiunto un canale apposito, «Assistente AI», che raccoglie ChatGPT, Gemini, Copilot e altri, mentre Perplexity può restare tra i referral. Per vedere su quali pagine arrivano, metti insieme la sorgente della sessione e la pagina di destinazione."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-10"
+dateModified: "2026-12-10"
+guideCorrelate:
+  - "panoramiche-ai-google-search-console-visite"
+  - "come-capire-se-ai-consiglia-tua-attivita"
+  - "sito-cloudflare-assistenti-ai-riescono-leggerlo"
+faq:
+  - domanda: "Search Console mi mostra le visite da ChatGPT?"
+    risposta: "No. Search Console mostra solo come compare il sito nella Ricerca Google, comprese le Panoramiche AI. Le visite da ChatGPT, Perplexity e dagli altri assistenti si vedono solo nello strumento che conta le visite del sito, come Google Analytics."
+  - domanda: "Il parametro utm_source=chatgpt.com crea pagine doppie su Google?"
+    risposta: "Di solito no, se la pagina ha il tag canonico che indica il suo indirizzo pulito. È lo stesso caso degli altri parametri aggiunti agli indirizzi da newsletter e social."
+---
+
+## Il dubbio: «Qualcuno mi trova davvero tramite ChatGPT?»
+
+Un cliente al telefono ti dice: «Ho chiesto a ChatGPT un'officina vicino a casa ed è uscito il vostro nome». Ti fa piacere, ma ti chiedi se è un caso isolato o se succede spesso. E soprattutto: quali pagine del sito leggono queste persone quando arrivano?
+
+La risposta non sta in Search Console, che guarda solo Google. Sta nello strumento che conta le visite del sito, di solito Google Analytics. Bisogna però sapere dove guardare, perché queste visite si confondono facilmente con le altre.
+
+## Come si presentano le visite dagli assistenti AI
+
+Quando una persona clicca un link dentro una risposta di ChatGPT o di Perplexity, arriva sul tuo sito come da qualsiasi altro sito. Analytics registra da dove è venuta, cioè la **sorgente**: per esempio `chatgpt.com` o `perplexity.ai`.
+
+ChatGPT fa anche un passo in più. Nelle [domande frequenti per editori e sviluppatori](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq), OpenAI scrive che ChatGPT aggiunge da solo il parametro `utm_source=chatgpt.com` ai link che portano ai siti dai risultati di ricerca. Per questo a volte vedi i tuoi indirizzi con quella coda: non è un errore. Se ti preoccupa per Google, il caso è lo stesso spiegato in [indirizzi con parametri utm e ref](/guide/indirizzi-parametri-utm-ref-google-pagine-doppie): basta un tag canonico corretto.
+
+Nel 2026 Google Analytics ha poi aggiunto un canale nuovo al [gruppo di canali predefinito](https://support.google.com/analytics/answer/9756891?hl=it): **Assistente AI**. Secondo la guida di Analytics raccoglie le visite da fonti come ChatGPT, Gemini, Deepseek, Copilot o Grok. Le Panoramiche AI e la Modalità AI di Google non ci rientrano: restano nella ricerca organica.
+
+## Passo 1: guarda il canale Assistente AI
+
+Apri Google Analytics e vai nel report **Acquisizione traffico**. La tabella è divisa per canale: cerca la riga «Assistente AI».
+
+- **Se c'è**, hai già un primo numero: quante sessioni sono arrivate dagli assistenti nel periodo scelto.
+- **Se non c'è**, nel periodo non sono arrivate visite riconosciute come tali. Per un'attività locale con poche visite al mese è normale.
+
+Scegli un periodo lungo, almeno tre mesi. Con numeri piccoli una settimana non dice nulla.
+
+## Passo 2: controlla anche i referral
+
+Nella stessa tabella cambia la dimensione principale e scegli **sorgente / mezzo della sessione**. Ora vedi i siti di provenienza uno per uno. Cerca righe come:
+
+- `chatgpt.com / ai-assistant` oppure `chatgpt.com / referral`;
+- `perplexity.ai / referral`;
+- `gemini.google.com`, `copilot.microsoft.com`, `claude.ai`.
+
+Perplexity, per ora, non è tra le fonti che la guida di Google nomina per il canale Assistente AI: può quindi restare tra i **referral**, cioè le visite che arrivano da altri siti. Se guardi solo il canale nuovo, rischi di non vederla.
+
+## Passo 3: scopri su quali pagine arrivano
+
+Questo è il dato più utile. Ti dice quali pagine gli assistenti mostrano a chi chiede qualcosa sul tuo lavoro.
+
+Apri il report sulle **pagine di destinazione**, cioè le pagine da cui inizia la visita, e aggiungi un filtro o un confronto sulla sorgente della sessione. In alternativa, nel report Acquisizione traffico aggiungi la pagina di destinazione come seconda dimensione.
+
+Un esempio di cosa puoi trovare, per un'officina di fantasia:
+
+> Officina Ferretti, ultimi tre mesi, visite da chatgpt.com e perplexity.ai:
+> - «Tagliando auto ibride»: la pagina con più arrivi.
+> - «Contatti e orari»: seconda, quasi sempre visite brevi.
+> - Home: poche visite.
+> - Articolo «Spia del motore accesa: cosa fare»: qualche visita, quasi tutte da Perplexity.
+
+Da qui nascono le decisioni. La pagina del tagliando arriva agli assistenti: controlla che dica marche seguite, tempi, zona e come prenotare. La pagina contatti riceve visite brevi: forse chi arriva cerca solo il numero, e va bene così, purché sia scritto come testo e non dentro un'immagine.
+
+## Passo 4: se vuoi, crea un gruppo di canali tuo
+
+Il gruppo predefinito non si modifica. Analytics però permette di creare [gruppi di canali personalizzati](https://support.google.com/analytics/answer/13051316?hl=it) con regole tue, anche con le espressioni regolari, cioè formule che riconoscono più nomi insieme. Puoi fare un canale unico per tutti gli assistenti, Perplexity compreso, con una regola sulla sorgente della sessione come questa:
+
+> La sorgente corrisponde all'espressione regolare: `chatgpt|perplexity|gemini|copilot|claude`
+
+Due cautele. L'ordine dei canali conta: ogni visita finisce nel primo canale di cui rispetta le regole, quindi metti il tuo canale AI prima di «Referral». E la regola va aggiornata quando nasce un assistente nuovo o cambia un indirizzo.
+
+## Cosa i numeri non dicono
+
+- **Non tutte le visite si riconoscono.** Se il link si apre da un'app o da un browser che non passa la provenienza, Analytics può contare la visita come diretta. Il numero che vedi è un minimo, non il totale.
+- **Non vedi chi ti ha letto senza cliccare.** Molte persone leggono la risposta, trovano il tuo nome e poi ti chiamano o ti cercano su Google Maps. Analytics non lo può sapere. Per farti un'idea serve il metodo descritto in [come capire se l'AI consiglia la tua attività](/guide/come-capire-se-ai-consiglia-tua-attivita).
+- **Non vedi le Panoramiche AI di Google.** Per quelle c'è un report in Search Console: lo spieghiamo in [Panoramiche AI e Search Console](/guide/panoramiche-ai-google-search-console-visite).
+
+## Se le visite sono zero
+
+Prima di concludere che gli assistenti ti ignorano, controlla che il sito si lasci leggere. OpenAI spiega nella sua [documentazione sui crawler](https://developers.openai.com/api/docs/bots) che i siti che bloccano OAI-SearchBot, il programma usato per la ricerca di ChatGPT, non vengono mostrati nelle sue risposte di ricerca. Un blocco può arrivare anche da un firewall o da Cloudflare: lo vediamo in [sito dietro Cloudflare](/guide/sito-cloudflare-assistenti-ai-riescono-leggerlo).
+
+Poi lavora sulle pagine, non sul numero. Testo chiaro su cosa fai, dove e per chi, scritto nella pagina, come chiede anche la [guida introduttiva alla SEO](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=it) di Google. Nessuno può garantire che un assistente faccia il tuo nome: puoi solo rendere il sito facile da leggere e da capire.
+
+## Cosa non fare
+
+- **Aggiungere a mano `utm_source=chatgpt.com` ai link** che pubblichi altrove: falseresti proprio il dato che vuoi leggere.
+- **Giudicare da pochi giorni**: per un sito piccolo le visite dagli assistenti sono poche e cambiano molto da un mese all'altro.
+- **Riempire il sito di pagine scritte solo per l'AI**: le [norme anti-spam di Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=it) valgono anche qui, e una pagina inutile per chi legge non aiuta nessuno.
+
+## Se non hai tempo di farlo da solo
+
+Leggere questi report ogni mese e tradurli in pagine da sistemare richiede tempo. Se preferisci affidarlo a noi, [prenota la consulenza gratuita](/#attiva): guardiamo insieme da dove arrivano le visite al tuo sito e quali pagine conviene migliorare.
