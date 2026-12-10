@@ -2104,7 +2104,9 @@
     {
       "titolo": "Wix Stores: titoli, descrizioni e indirizzi dei prodotti, come impostarli per Google",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "wix-stores-titoli-descrizioni-indirizzi-prodotti",
+      "data": "2026-12-10"
     },
     {
       "titolo": "Visite da ChatGPT e Perplexity: come riconoscerle in Analytics e capire su quali pagine arrivano",
