@@ -1,0 +1,99 @@
+---
+title: "Link esterni rotti o verso siti spariti: cosa fare · TiTrovano"
+description: "Link del tuo sito che portano a pagine sparite o a domini finiti in mano ad altri: come trovarli, quali correggere, quali togliere e cosa evitare."
+h1: "Link esterni rotti o verso siti spariti: cosa controllare sul sito e cosa togliere?"
+rispostaBreve: "Fai un giro con uno strumento che controlla i link, poi apri a mano quelli che portano fuori dal sito. Se la pagina si è solo spostata, aggiorna l'indirizzo; se non esiste più, togli il link o sostituiscilo con una fonte ancora viva. Il caso da sistemare subito è il dominio scaduto e ricomprato da altri: il tuo sito manda i clienti su pagine che non controlli."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-11"
+dateModified: "2026-12-11"
+guideCorrelate:
+  - "link-altri-siti-attivita-locale-quali-evitare"
+  - "errore-404-search-console-pagine-non-esistono"
+  - "sito-hackerato-pagine-strane-google-cosa-fare"
+faq:
+  - domanda: "Search Console mi segnala i link esterni rotti?"
+    risposta: "No, il report sull'indicizzazione riguarda le pagine del tuo sito. I link che portano verso altri siti vanno controllati con uno strumento a parte o con un plugin, e poi aperti a mano."
+  - domanda: "Devo mettere nofollow a tutti i link esterni per sicurezza?"
+    risposta: "No. Un link a un fornitore, a un ente o a un'associazione con cui lavori davvero è normale e utile a chi legge. Google chiede di segnalare i link pagati e quelli scritti dagli utenti; nofollow serve quando non vuoi che il tuo sito venga associato alla pagina di destinazione."
+---
+
+## Il problema: link che portavano da qualche parte, e ora no
+
+Il sito è online da qualche anno. Nella pagina «Partner» c'è il link al consorzio con cui lavoravi, nel blog un articolo rimanda alla pagina di un ente sugli incentivi, nel piè di pagina c'è il nome dell'agenzia che ha fatto il sito. Nel frattempo il consorzio ha chiuso, l'ente ha rifatto il suo sito e l'agenzia ha cambiato nome.
+
+Chi clicca trova una pagina di errore. Nel caso peggiore trova altro: un dominio scaduto, ricomprato da qualcuno, che oggi mostra scommesse, pubblicità o pagine in un'altra lingua. Il cliente non sa che il sito di prima non c'è più. Vede solo che il link era sul tuo sito.
+
+Non è un problema che Google ti segnala. Il report [Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it) di Search Console riguarda le pagine del tuo sito; i link che portano fuori li devi controllare tu.
+
+## Dove si nascondono di solito
+
+Nei siti di attività e professionisti i link esterni stanno quasi sempre negli stessi posti:
+
+- **pagina partner, fornitori o marchi trattati**: il sito del produttore cambia, i cataloghi PDF spariscono;
+- **articoli del blog**: rimandi a normative, bandi, notizie, pagine di enti che vengono riorganizzate;
+- **piè di pagina**: «sito realizzato da», associazioni di categoria, certificazioni;
+- **pagina contatti**: vecchi link a mappe, a pagine social chiuse, a sistemi di prenotazione non più usati;
+- **pagine dei lavori o del portfolio**: link ai siti dei clienti, che nel tempo chiudono o cambiano dominio.
+
+## Come trovarli
+
+### Con uno strumento di controllo
+
+Il W3C, l'ente che cura gli standard del web, offre un [controllo gratuito dei link](https://validator.w3.org/checklink): inserisci l'indirizzo di una pagina e ti elenca i link che non rispondono. Puoi chiedergli di seguire anche le pagine collegate, entro un certo numero di livelli. Rispetta il file robots.txt del sito, quindi su alcuni siti si ferma prima.
+
+Su WordPress esiste il plugin [Broken Link Checker](https://wordpress.org/plugins/broken-link-checker/), che controlla i link di pagine e articoli e li elenca nel pannello. Ha una versione locale, che lavora dentro il sito, e una versione cloud, che fa il controllo dai server di chi lo sviluppa. Usalo per il controllo e poi disattivalo se non ti serve più: un plugin in meno è un aggiornamento in meno.
+
+Su Wix, Squarespace e Shopify non serve un plugin: usa il controllo del W3C sulle pagine principali, una alla volta.
+
+### Poi a mano
+
+Lo strumento ti dice quali link danno errore. Non ti dice quali portano a un sito che **risponde benissimo ma non è più quello di prima**. Per questo apri a mano i link esterni delle pagine importanti: home, servizi, partner, contatti. Bastano pochi minuti, e ti accorgi subito se un sito di una fiera o di un'associazione è diventato un'altra cosa.
+
+## Cosa fare, link per link
+
+Per ogni link che non va, scegli una di queste quattro strade:
+
+1. **La pagina si è spostata**: cerca la stessa pagina sul sito nuovo e aggiorna l'indirizzo. È il caso più comune con enti, ministeri e grandi produttori che rifanno il sito.
+2. **La pagina non esiste più ma l'informazione sì**: sostituisci il link con una fonte ufficiale aggiornata. Un articolo sugli incentivi del 2021 può rimandare alla pagina in vigore, o dire in una riga che le regole sono cambiate.
+3. **Il sito non esiste più**: togli il link e lascia, se serve, solo il nome. «Abbiamo lavorato con Consorzio Valle Verde (oggi non più attivo)» è più onesto di un link che non porta da nessuna parte.
+4. **Il dominio è passato a qualcun altro**: togli il link subito, senza aspettare il resto del lavoro.
+
+Un esempio dalla pagina partner di un'impresa edile di fantasia, prima e dopo:
+
+> Prima: «Siamo soci del Consorzio Costruttori Riuniti», con il link al vecchio dominio del consorzio, che oggi mostra annunci di casinò
+> Dopo: «Dal 2014 al 2020 abbiamo fatto parte del Consorzio Costruttori Riuniti, oggi sciolto.»
+
+Se hai dubbi su un sito che si apre ma ti sembra strano, puoi controllarlo con lo [stato del sito di Google Safe Browsing](https://transparencyreport.google.com/safe-browsing/search), che dice se Google lo considera pericoloso in quel momento. Se lo è, togli il link senza pensarci.
+
+## I domini scaduti: perché sono il caso più delicato
+
+Quando un'attività chiude, il suo dominio prima o poi scade e chiunque può ricomprarlo. Google descrive questa pratica tra le sue [norme anti-spam](https://developers.google.com/search/docs/essentials/spam-policies?hl=it), alla voce sull'abuso dei domini scaduti: domini comprati per sfruttare la reputazione che avevano, riempiti di contenuti di poco valore.
+
+Il tuo sito non c'entra con chi lo fa. Ma un tuo link vecchio, rimasto lì, continua a mandare verso quel dominio i tuoi clienti e chi legge il sito. Per questo, se trovi un link così, la scelta è semplice: si toglie.
+
+## Mettere nofollow non è una soluzione
+
+Qualcuno consiglia di aggiungere `rel="nofollow"` a tutti i link esterni e non pensarci più. Google spiega nella guida su [come qualificare i link in uscita](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links?hl=it) a cosa servono questi attributi: `sponsored` per i link pagati, `ugc` per quelli scritti dagli utenti, come i commenti, e `nofollow` quando non vuoi che il tuo sito venga associato alla pagina collegata.
+
+Sono indicazioni per Google, non per i clienti. Un link con nofollow che porta a una pagina di errore o a un sito di scommesse resta un brutto link per chi ci clicca. I link verso siti affidabili, invece, puoi lasciarli normali: un rimando al produttore o all'ente giusto aiuta chi legge a verificare quello che scrivi. Dei link che altri siti fanno verso di te parliamo in [link da altri siti: quali servono](/guide/link-altri-siti-attivita-locale-quali-evitare).
+
+## E gli assistenti AI?
+
+ChatGPT, Gemini e Perplexity, quando cercano sul web, leggono le tue pagine come un visitatore attento. Un articolo con fonti che non esistono più, o che rimandano a siti estranei, è meno utile anche per loro. Tenere le fonti vive non fa consigliare il tuo sito, ma rende più chiaro e più credibile quello che c'è scritto.
+
+## Cosa non fare
+
+- **Togliere tutti i link esterni** per paura: le fonti ufficiali e i partner veri servono a chi legge.
+- **Lasciare link a domini scaduti** perché «tanto quasi nessuno ci clicca».
+- **Sostituire un link rotto con la home** del sito esterno senza controllare che la home parli ancora di quello che scrivi.
+- **Confondere i link in uscita con le pagine sparite del tuo sito**: quelle sono un altro lavoro, che spieghiamo in [errore 404 su Google](/guide/errore-404-search-console-pagine-non-esistono).
+- **Ignorare link che non hai messo tu**: se compaiono link verso siti che non conosci, in pagine che non ricordi, il problema potrebbe essere un altro. Leggi la guida su [sito hackerato e pagine strane su Google](/guide/sito-hackerato-pagine-strane-google-cosa-fare).
+
+## Ogni quanto ricontrollare
+
+Non serve un controllo ogni settimana. Una volta all'anno, e ogni volta che rifai il sito o una pagina importante, è un buon ritmo. Se il sito ha un blog con tanti rimandi a normative e bandi, vale la pena guardare gli articoli più letti più spesso, perché sono quelli che invecchiano prima.
+
+## Se non hai tempo di farlo da solo
+
+Il controllo dei link è un lavoro di pazienza più che di tecnica. Se preferisci che lo facciamo noi insieme al resto del sito, [prenota la consulenza gratuita](/#attiva): guardiamo quali link portano dove e cosa conviene sistemare.

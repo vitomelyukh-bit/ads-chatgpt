@@ -2120,7 +2120,9 @@
     {
       "titolo": "Link esterni rotti o verso siti spariti: cosa controllare sul sito e cosa togliere",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "link-esterni-rotti-siti-spariti-cosa-togliere",
+      "data": "2026-12-11"
     },
     {
       "titolo": "Sito di un tappezziere o di un restauratore di mobili: come mostrare lavori, tessuti e materiali",
