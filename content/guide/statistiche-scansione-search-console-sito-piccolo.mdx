@@ -1,0 +1,90 @@
+---
+title: "Statistiche di scansione in Search Console: servono? · TiTrovano"
+description: "Il report Statistiche di scansione di Search Console serve a un sito piccolo? Quando aprirlo, cosa guardare e quali numeri puoi ignorare senza preoccuparti."
+h1: "Report «Statistiche di scansione» in Search Console: quando serve guardarlo per un sito piccolo?"
+rispostaBreve: "Quasi mai per abitudine: Google stesso scrive che il report è pensato per utenti avanzati e che un sito con meno di mille pagine non dovrebbe averne bisogno. Per un sito di un'attività locale bastano la sitemap aggiornata e il report Indicizzazione delle pagine. Le Statistiche di scansione diventano utili in pochi casi precisi: errori del server, cambio di hosting o di dominio, sito protetto da un firewall, molte pagine che Google conosce ma non visita."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-12"
+dateModified: "2026-12-12"
+guideCorrelate:
+  - "errore-server-5xx-search-console"
+  - "rilevata-non-indicizzata-search-console"
+  - "cambio-hosting-cosa-controllare-google"
+faq:
+  - domanda: "Le richieste di Google al mio sito sono calate: devo preoccuparmi?"
+    risposta: "Da solo, un calo delle richieste non è un problema: su un sito piccolo il numero sale e scende per motivi normali, per esempio perché da settimane non hai cambiato niente. Diventa un segnale solo se insieme vedi lo stato dell'host non verde, tempi di risposta che salgono o errori del server nel report Indicizzazione delle pagine."
+  - domanda: "Non trovo il report nel mio Search Console: perché?"
+    risposta: "Il report c'è solo per le proprietà di tipo dominio o per quelle che partono dalla radice del sito, come https://www.tuodominio.it/. Se hai verificato solo una sezione del sito, per esempio /blog/, non lo vedi. Come aggiungere una proprietà che copre tutto il sito lo spieghiamo nella guida su come collegare Search Console."
+---
+
+## Il dubbio: «devo guardare anche questo?»
+
+Apri Google Search Console, vai nelle impostazioni e trovi una voce che si chiama **Statistiche di scansione**. Dentro ci sono grafici con migliaia di richieste, dimensioni in kilobyte, tempi in millisecondi. Ti chiedi se quei numeri vanno bene, se devi fare qualcosa, se il tuo sito è «visto poco» da Google.
+
+La risposta, per il sito di un'attività locale, è quasi sempre: puoi lasciarlo stare. La [guida ufficiale al report Statistiche di scansione](https://support.google.com/webmasters/answer/9679690?hl=it) dice che è pensato per utenti avanzati e che, se il sito ha meno di mille pagine, non dovresti aver bisogno di usarlo né di preoccuparti di questo livello di dettaglio. Il sito di un idraulico, di uno studio dentistico o di un ristorante ne ha di solito qualche decina.
+
+Ci sono però alcune situazioni in cui aprirlo ti fa risparmiare giorni di tentativi. Vediamo prima cosa mostra, poi quando serve.
+
+## Cosa mostra il report, in parole semplici
+
+«Scansione» vuol dire che Googlebot, il programma di Google che legge i siti, chiede una pagina o un file al tuo server. Il report mette in fila queste richieste degli ultimi tre mesi circa e ti fa vedere:
+
+- **quante richieste** ha fatto Google, giorno per giorno;
+- **quanti dati** ha scaricato;
+- **il tempo medio di risposta**, cioè quanto ci mette il server a rispondere;
+- **lo stato dell'host**, cioè se Google ha avuto problemi a raggiungere il sito;
+- le richieste divise **per tipo di risposta** (pagina trovata, non trovata, reindirizzata, errore), **per tipo di file** (pagine, immagini, fogli di stile, script), **per scopo** (pagine nuove da scoprire o pagine già note da ricontrollare) e **per tipo di Googlebot** (da smartphone, da computer, per le immagini).
+
+Cliccando su un gruppo vedi alcuni indirizzi di esempio. Non sono l'elenco completo, ma bastano per capire di quali pagine si parla.
+
+Il report c'è solo per le proprietà che coprono tutto il sito: di tipo dominio oppure con l'indirizzo che parte dalla radice. Se non lo trovi, rileggi la guida su [come collegare Search Console](/guide/collegare-search-console-wordpress-wix-shopify).
+
+## Cosa basta di solito a un sito piccolo
+
+Nella sua guida al [budget di scansione](https://developers.google.com/crawling/docs/crawl-budget?hl=it) Google scrive che, se il sito non ha moltissime pagine che cambiano di continuo, o se le pagine nuove vengono visitate in tempi brevi, quella guida non serve: per la Ricerca basta tenere aggiornata la sitemap e controllare con regolarità il [report Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it).
+
+Tradotto: per un sito di trenta pagine la routine utile è questa.
+
+1. **La sitemap è inviata** e non dà errori. Se non sai dove sia, parti da [come trovare e inviare la sitemap](/guide/sitemap-dove-si-trova-come-inviarla-google).
+2. **Le pagine dei servizi sono indicizzate**: nel report Indicizzazione delle pagine non ci sono servizi importanti tra quelle escluse.
+3. **Le pagine nuove compaiono** dopo qualche giorno o qualche settimana, controllando con lo strumento Controllo URL.
+
+Se queste tre cose vanno, le Statistiche di scansione non ti diranno niente di utile.
+
+## Quando invece conviene aprirlo
+
+### Hai errori del server nel report Indicizzazione
+
+Se vedi «Errore del server (5xx)», le Statistiche di scansione ti dicono se il problema è passeggero o continuo. Guarda **lo stato dell'host**: deve essere verde. Se non lo è, il report divide i problemi in tre gruppi: lettura del file robots.txt, risoluzione DNS (il collegamento tra il nome del dominio e il server) e connessione al server. Sapere quale dei tre è rosso ti dice a chi chiedere aiuto. La procedura completa è nella guida sull'[errore del server 5xx](/guide/errore-server-5xx-search-console).
+
+### Hai cambiato hosting o dominio
+
+Dopo un trasloco del sito, nei giorni seguenti guarda due cose: che lo stato dell'host resti verde e che il **tempo medio di risposta** non sia salito di molto rispetto a prima. Un salto netto proprio dal giorno del trasloco dice che il nuovo server risponde più lentamente. Cosa controllare nel complesso lo trovi in [cambio di hosting](/guide/cambio-hosting-cosa-controllare-google).
+
+### Molte pagine sono «Rilevate, ma non indicizzate»
+
+Vuol dire che Google conosce gli indirizzi ma non li ha ancora visitati. Su un sito piccolo spesso passa da solo. Se invece dura, le Statistiche di scansione aiutano a capire se Google sta rallentando perché il server risponde piano o dà errori. Ne parliamo in [«Rilevata, ma attualmente non indicizzata»](/guide/rilevata-non-indicizzata-search-console).
+
+### Il sito è dietro un firewall o un servizio di protezione
+
+Plugin di sicurezza, firewall dell'hosting o servizi come Cloudflare a volte scambiano le visite di Google per un attacco. Nel report lo vedi come richieste che finiscono in errore mentre tu, dal tuo telefono, apri il sito senza problemi. Lo stesso tipo di blocco può riguardare gli assistenti AI: se usi Cloudflare, leggi anche [se gli assistenti AI riescono a leggere il sito](/guide/sito-cloudflare-assistenti-ai-riescono-leggerlo).
+
+## Cosa puoi ignorare senza ansia
+
+- **Le richieste che salgono e scendono.** Su un sito che cambia poco è normale che Google passi meno spesso. Non vuol dire che il sito sia penalizzato.
+- **Le risposte «non trovata (404)»** su indirizzi vecchi che non esistono più: se nessuno li linka e non erano pagine importanti, vanno bene così.
+- **Le richieste per fogli di stile, script e immagini**: Google li scarica per vedere la pagina come la vede un visitatore.
+- **Un picco isolato** nel tempo di risposta, un giorno solo, senza errori intorno.
+
+## Il messaggio da mandare a chi gestisce il sito
+
+Se qualcosa non torna, non serve che tu sappia correggerlo. Serve descrivere bene cosa vedi:
+
+> Ciao Paola, nelle Statistiche di scansione di Search Console lo stato dell'host è rosso dal 2 dicembre, alla voce connessione al server. Il tempo medio di risposta è passato da circa 300 a oltre 1.500 millisecondi dal giorno in cui abbiamo spostato il sito sul nuovo hosting. Da me il sito si apre. Puoi controllare se il firewall del nuovo server blocca o rallenta le visite di Googlebot e mandarmi i log di quei giorni?
+
+I log sono il registro in cui il server annota ogni visita e ogni errore. È la prima cosa che un tecnico guarda.
+
+## Se non hai tempo di farlo da solo
+
+Capire quali report di Search Console guardare e quali ignorare è parte del lavoro che facciamo sui siti delle attività locali. Se preferisci che sia qualcun altro a tenerli d'occhio, [prenota la consulenza gratuita](/#attiva): guardiamo insieme il tuo Search Console e ti diciamo se c'è qualcosa da sistemare.
