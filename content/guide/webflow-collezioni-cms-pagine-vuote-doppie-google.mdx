@@ -1,0 +1,97 @@
+---
+title: "Webflow: pagine CMS vuote o doppie su Google · TiTrovano"
+description: "Il CMS di Webflow crea una pagina per ogni voce delle collezioni, anche vuota o ripetuta. Come trovarle, cosa riempire, cosa escludere e cosa archiviare."
+h1: "Webflow: pagine delle collezioni CMS vuote o doppie, come evitarle su Google?"
+rispostaBreve: "In Webflow ogni voce di una collezione con una pagina modello diventa una pagina pubblica, anche se è rimasta mezza vuota o ripete un'altra voce. Prima trova queste pagine nella sitemap e nel report Indicizzazione di Search Console, poi decidi voce per voce: riempila, uniscila a un'altra con un reindirizzamento, archiviala oppure escludila da Google con l'interruttore Sitemap Indexing. Le parti del modello che restano vuote si nascondono con la visibilità condizionale."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-12"
+dateModified: "2026-12-12"
+guideCorrelate:
+  - "webflow-seo-cosa-controllare-sito-su-misura"
+  - "soft-404-search-console-cosa-significa"
+  - "esclusa-tag-noindex-search-console"
+faq:
+  - domanda: "Posso togliere la pagina modello a una collezione che serve solo per i filtri?"
+    risposta: "Se nessuno deve aprire quelle pagine, sì: chiedi a chi ha fatto il sito di valutarlo, perché i dati della collezione restano usabili negli elenchi. Prima controlla che nessuna di quelle pagine riceva visite da Google o link da altri siti; se ne riceve, serve un reindirizzamento verso la pagina giusta."
+  - domanda: "Se escludo una voce con Sitemap Indexing sparisce subito da Google?"
+    risposta: "No. La pagina riceve un'indicazione noindex ed esce dalla sitemap, ma Google deve ripassare e leggerla prima di toglierla dai risultati. Nel frattempo non bloccare quella pagina nel robots.txt, altrimenti Google non vede il noindex."
+---
+
+## Il problema: pagine che nessuno ha scritto davvero
+
+Il CMS di Webflow serve a non rifare la stessa pagina a mano: crei una collezione (servizi, progetti, articoli, membri del team), scrivi le voci e Webflow le impagina tutte con lo stesso modello. Comodo, finché qualcuno non apre il sito e trova pagine come queste:
+
+- un progetto con solo il titolo e una foto, perché il resto «lo scriviamo dopo»;
+- due servizi quasi identici, «Ristrutturazione bagno» e «Rifacimento bagno», creati in momenti diversi;
+- pagine di categorie, tag o autori che il grafico aveva pensato solo per i filtri, ma che hanno comunque un indirizzo pubblico;
+- voci di prova rimaste online dal periodo della costruzione del sito.
+
+Per chi arriva da Google sono pagine deludenti: niente da leggere, nessun motivo per chiamare. E per Google sono pagine che non meritano di comparire, o che si contendono la stessa ricerca con un'altra pagina del tuo sito.
+
+## Perché succede su Webflow
+
+Quando una collezione ha una pagina modello, ogni voce pubblicata diventa una pagina con un suo indirizzo, anche se metà dei campi è vuota. Webflow non sa se il testo è pronto: pubblica quello che c'è.
+
+Le conseguenze su Google sono due, e il report [Indicizzazione delle pagine](https://support.google.com/webmasters/answer/7440203?hl=it) di Search Console le mostra entrambe:
+
+- **pagine vuote**: una pagina senza contenuto principale che risponde come se fosse tutto a posto può finire tra i **soft 404**, cioè pagine che per Google sembrano «non trovate». Ne parliamo in [cosa significa soft 404 in Search Console](/guide/soft-404-search-console-cosa-significa);
+- **pagine doppie**: tra due pagine con lo stesso contenuto Google ne sceglie una da mostrare e mette da parte l'altra, come spiega nella guida sugli [URL duplicati](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls?hl=it). Non è una penalizzazione, ma può scegliere quella sbagliata.
+
+## Primo passo: fai l'elenco
+
+Prima di cancellare qualcosa, guarda cosa c'è online.
+
+1. **Apri la sitemap**: tuodominio.it/sitemap.xml, se è attiva. Contiene gli indirizzi di tutte le voci pubblicate. Scorrila collezione per collezione e segna quelle che non riconosci.
+2. **Apri il report Indicizzazione delle pagine** e guarda i motivi «Soft 404», «Duplicata, Google ha scelto una pagina canonica diversa dall'utente» e «Pagina scansionata, ma attualmente non indicizzata»: spesso lì dentro ci sono proprio le voci più povere del CMS.
+3. **Controlla le visite**: nel report Rendimento di Search Console filtra per pagina e verifica se qualcuna di queste porta già clic. Quelle vanno trattate con più attenzione.
+
+Un foglio con tre colonne basta: indirizzo, cosa c'è dentro, cosa farne.
+
+## Quattro decisioni, voce per voce
+
+### Riempila, se è un servizio vero
+
+Se la voce corrisponde a qualcosa che fai e che i clienti cercano, la soluzione è scriverla. Un esempio per uno studio di architettura immaginario:
+
+> **Prima:** «Casa Lorenzi». Una foto della cucina, nessun testo.
+>
+> **Dopo:** «Casa Lorenzi: ristrutturazione di un appartamento anni Sessanta». Cosa chiedevano i proprietari, cosa è stato cambiato (pianta, impianti, cucina aperta sul soggiorno), quali materiali sono stati scelti e perché, quanto sono durati i lavori, sei foto con una didascalia ciascuna.
+
+Il modello del CMS dà la struttura, ma il testo deve essere diverso in ogni voce. Le [norme anti-spam di Google](https://developers.google.com/search/docs/essentials/spam-policies?hl=it) considerano abuso le pagine prodotte in serie per occupare ricerche senza dare valore a chi legge: duplicare una voce e cambiare solo il nome rientra in quel rischio.
+
+### Uniscila a un'altra, se ripete un servizio
+
+«Ristrutturazione bagno» e «Rifacimento bagno» sono la stessa cosa detta in due modi. Tieni la voce più completa, sposta nell'altra i dettagli utili e togli la doppia. Se quella tolta riceveva visite o link, aggiungi un reindirizzamento 301 dal vecchio indirizzo al nuovo, dalla sezione dei [reindirizzamenti di Webflow](https://help.webflow.com/hc/en-us/articles/33961294898835-How-do-I-set-up-redirects-in-Webflow).
+
+### Archiviala, se non serve più
+
+Per le voci di prova o i servizi che non fai più c'è l'archivio. Secondo la guida di Webflow su come [salvare e pubblicare le voci delle collezioni](https://help.webflow.com/hc/en-us/articles/33961230697107-Save-and-publish-Collection-items), una voce archiviata esce dal sito alla successiva pubblicazione completa, ma resta nel CMS e si può recuperare. Se invece togli la pubblicazione a una voce, sparisce subito dal sito e torna bozza. Ricordati di pubblicare: finché non lo fai, la voce archiviata resta online.
+
+### Escludila da Google, se deve restare sul sito
+
+Alcune pagine servono a chi naviga ma non a chi cerca su Google: un membro del team con due righe, una categoria usata per filtrare i progetti. Qui c'è l'interruttore **Sitemap Indexing**, nei dettagli di ogni voce. Webflow spiega nella guida su come [disattivare l'indicizzazione](https://help.webflow.com/hc/en-us/articles/33961368603539-Disable-search-engine-indexing) che, se lo spegni, la pagina riceve un'indicazione noindex e viene tolta dalla sitemap. Serve un piano del sito a pagamento, e va salvato e pubblicato.
+
+Non bloccare le stesse pagine anche nel robots.txt: Google scrive nella guida sul [blocco dell'indicizzazione con noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing?hl=it) che deve poter aprire la pagina per leggere il noindex. Le voci escluse compariranno poi in Search Console come «Esclusa in base al tag noindex», ed è normale: lo spieghiamo in [«Esclusa in base al tag noindex»](/guide/esclusa-tag-noindex-search-console).
+
+## Nel modello: nascondi i campi vuoti
+
+Anche le voci buone possono avere un campo vuoto, per esempio la sezione «Risultato» o la galleria. Se il modello la mostra comunque, la pagina ha un titolo seguito dal nulla. Webflow permette di mostrare o nascondere un elemento a seconda che un campo sia compilato, con la [visibilità condizionale](https://help.webflow.com/hc/en-us/articles/33961320868115-Conditional-visibility): funziona per gli elementi che stanno in una pagina modello o in un elenco della collezione.
+
+Nascondere un titolo senza testo rende la pagina più pulita, ma non la rende più ricca. Se dopo averlo fatto la voce si riduce a un titolo e una foto, torna alle quattro decisioni sopra.
+
+## E gli assistenti AI?
+
+ChatGPT, Gemini e Perplexity leggono il testo delle pagine che trovano. Una pagina di progetto con solo una foto non dice loro cosa fai, per chi e dove; una con il racconto del lavoro sì. Nessuno può garantire che un assistente faccia il tuo nome, ma pagine piene e non ripetute sono quelle che hanno qualcosa da dire.
+
+## Cosa non fare
+
+- **Escludere tutto il CMS** per non pensarci: rischi di togliere da Google proprio le pagine dei servizi e dei progetti, che sono quelle che i clienti cercano.
+- **Creare voci in serie** cambiando solo il nome della zona o del servizio.
+- **Eliminare voci con visite** senza reindirizzarle: chi arriva dal vecchio link trova una pagina che non c'è più.
+
+Per le altre impostazioni di base, come il dominio predefinito e i titoli delle pagine del CMS, parti da [Webflow e SEO: cosa controllare](/guide/webflow-seo-cosa-controllare-sito-su-misura).
+
+## Se non hai tempo di farlo da solo
+
+Rivedere le collezioni voce per voce richiede qualche ora e un po' di confidenza con Webflow. Se preferisci che lo facciamo noi, insieme alle pagine nuove da scrivere, [prenota la consulenza gratuita](/#attiva).

@@ -1883,7 +1883,9 @@
     {
       "titolo": "Webflow: pagine delle collezioni CMS vuote o doppie, come evitarle su Google",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "webflow-collezioni-cms-pagine-vuote-doppie-google",
+      "data": "2026-12-12"
     },
     {
       "titolo": "Il sito di prova o la copia di sviluppo è finita su Google: come toglierla",
