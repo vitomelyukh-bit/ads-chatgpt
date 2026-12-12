@@ -378,7 +378,9 @@
     {
       "titolo": "Il sito compare su Google ma nessuno clicca: come migliorare titolo e descrizione",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-compare-google-nessuno-clicca-titolo-descrizione",
+      "data": "2026-12-12"
     },
     {
       "titolo": "Sito di un'impresa di pulizie: farsi trovare dalle aziende e dai condomini",
