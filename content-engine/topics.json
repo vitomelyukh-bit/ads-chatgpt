@@ -2159,7 +2159,9 @@
     {
       "titolo": "Sito di una piscina o di una scuola di nuoto: pagine per corsi, età e orari",
       "tema": "seo",
-      "stato": "da-fare"
+      "stato": "fatto",
+      "slug": "sito-piscina-scuola-nuoto-corsi-eta-orari",
+      "data": "2026-12-13"
     },
     {
       "titolo": "WordPress: commenti spam e pagine dei commenti, come evitare che finiscano su Google",
