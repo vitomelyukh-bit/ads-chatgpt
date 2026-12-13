@@ -1,0 +1,96 @@
+---
+title: "Wix Multilingual: sito in due lingue e Google · TiTrovano"
+description: "Hai attivato Wix Multilingual ma Google mostra la lingua sbagliata o non trova le pagine tradotte? Cosa controllare: indirizzi, titoli, hreflang, cambio automatico."
+h1: "Wix Multilingual: sito in due lingue, cosa controllare perché Google mostri la versione giusta?"
+rispostaBreve: "Wix Multilingual aggiunge da solo i tag hreflang che collegano le versioni di ogni pagina, ma non traduce da solo quello che Google legge per primo: titolo, descrizione e indirizzo di ogni pagina nella seconda lingua vanno scritti da te. Poi controlla che le pagine tradotte siano indicizzabili, lascia spento il cambio automatico di lingua in base al browser e, se usi i sottodomini, verifica ogni lingua in Search Console."
+ordine: 100
+tema: "seo"
+datePublished: "2026-12-13"
+dateModified: "2026-12-13"
+guideCorrelate:
+  - "sito-italiano-inglese-google-lingua-giusta"
+  - "wix-titoli-descrizioni-indirizzi-pagine"
+  - "wix-reindirizzamenti-301-cambio-indirizzo-pagina"
+faq:
+  - domanda: "Meglio sottocartelle o sottodomini per la seconda lingua?"
+    risposta: "Per un'attività locale di solito bastano le sottocartelle, che sono anche la scelta predefinita di Wix: una lingua sola da seguire in Search Console e un unico sito agli occhi di Google. Secondo Wix i motori di ricerca trattano i sottodomini come siti distinti, con una sitemap ciascuno, e chiedono più lavoro di controllo."
+  - domanda: "Posso lasciare la traduzione automatica così com'è?"
+    risposta: "Puoi usarla come punto di partenza, ma rileggila. Una pagina tradotta male o a metà è poco utile per un cliente straniero e non aiuta nemmeno Google a capire di cosa parla. Le pagine che portano prenotazioni e telefonate meritano una revisione a mano."
+---
+
+## Il problema: hai tradotto il sito, ma su Google non cambia niente
+
+Hai attivato Wix Multilingual, hai aggiunto l'inglese e magari il tedesco, hai tradotto i testi. Poi chiedi a un cliente straniero di cercarti, e su Google compare la pagina in italiano. Oppure compare la versione inglese, ma con il titolo e la descrizione ancora in italiano. Oppure, in Search Console, le pagine in inglese non si vedono proprio.
+
+Per un'attività che lavora con turisti o clienti esteri, un agriturismo, una scuola di cucina, un noleggio di bici, è un peccato: la traduzione c'è, ma chi la cercherebbe non la trova. La buona notizia è che su Wix la parte tecnica più difficile è già fatta. Quello che manca, quasi sempre, sono pochi controlli fatti a mano.
+
+## Cosa fa Wix da solo
+
+Le regole generali di Google per i siti in più lingue le abbiamo spiegate in [sito in italiano e in inglese: come far mostrare la lingua giusta](/guide/sito-italiano-inglese-google-lingua-giusta). In breve: un indirizzo diverso per ogni lingua, le versioni di ogni pagina collegate tra loro, niente spostamenti automatici del visitatore.
+
+Su Wix una parte di questo succede senza toccare nulla:
+
+- **Indirizzi separati per lingua.** Secondo la guida di Wix sulla [struttura degli indirizzi dei siti multilingue](https://support.wix.com/en/article/wix-multilingual-editing-your-multilingual-sites-url-structure), la scelta predefinita sono le sottocartelle, cioè il codice della lingua dopo il dominio (tuodominio.it/en). In alternativa puoi usare i sottodomini (en.tuodominio.it).
+- **Tag hreflang e x-default.** Sono righe nascoste nel codice della pagina che dicono a Google «questa è la versione inglese di quella pagina italiana» e «questa è la versione da mostrare se nessuna lingua corrisponde». La guida di Wix sull'[ottimizzazione SEO dei siti multilingue](https://support.wix.com/en/article/wix-multilingual-optimizing-seo-settings-for-multilingual-sites) dice che Wix li aggiunge da solo alle pagine multilingue.
+
+Quindi non devi scrivere codice. Ma Wix non può sapere come un cliente tedesco cerca la tua attività: quella parte resta a te.
+
+## I controlli da fare, uno per uno
+
+### 1. Titolo e descrizione in ogni lingua
+
+È l'errore più frequente. I testi della pagina sono tradotti, ma il titolo per Google e la descrizione sono rimasti in italiano, oppure sono la traduzione parola per parola di quelli italiani. La stessa guida di Wix consiglia di scrivere per ogni pagina un titolo, una descrizione e un indirizzo nella lingua di quella versione, partendo dalle parole che usa chi cerca in quella lingua.
+
+Nell'editor passa alla seconda lingua e apri le impostazioni SEO della pagina: lì scrivi titolo e descrizione per quella versione. Un esempio per un agriturismo, con nomi di fantasia:
+
+> Italiano: «Agriturismo con piscina in collina: camere e cucina di casa | Casale Le Ginestre»
+>
+> Inglese, prima: «Agriturismo con piscina in collina: camere e cucina di casa | Casale Le Ginestre»
+>
+> Inglese, dopo: «Farm stay with pool in the hills: rooms, home cooking and wine tours | Casale Le Ginestre»
+
+> Descrizione in inglese: «Family-run farm stay with six rooms, an outdoor pool and dinners made with our own produce. Cooking classes and wine tours on request. Book directly with us.»
+
+Nota che nella versione inglese «farm stay» spiega cosa sei a chi non conosce la parola «agriturismo», e che i servizi elencati sono quelli che un ospite straniero chiede davvero. Come impostare titoli e descrizioni su Wix lo trovi in [titoli, descrizioni e indirizzi delle pagine Wix](/guide/wix-titoli-descrizioni-indirizzi-pagine).
+
+### 2. L'indirizzo della pagina tradotta
+
+Una pagina inglese con indirizzo tuodominio.it/en/camere-e-colazione funziona, ma tuodominio.it/en/rooms è più chiaro per chi lo vede nei risultati. Wix permette di cambiare la parte finale dell'indirizzo per ogni lingua e, secondo la sua guida, quando pubblichi crea un reindirizzamento dal vecchio indirizzo al nuovo.
+
+Fallo una volta, all'inizio, e poi non toccarlo più. Se cambi spesso gli indirizzi, Google deve ogni volta scoprire quelli nuovi. Se ne hai già cambiati, controlla i reindirizzamenti come spiegato in [reindirizzamenti 301 su Wix](/guide/wix-reindirizzamenti-301-cambio-indirizzo-pagina).
+
+### 3. Le pagine tradotte devono essere indicizzabili
+
+La guida di Wix ricorda di controllare che l'indicizzazione sia attiva per ogni pagina, in ogni lingua, e poi di pubblicare. Se una pagina era nascosta ai motori di ricerca quando l'hai creata, spesso lo resta anche nella versione tradotta.
+
+Controlla almeno le pagine che portano clienti: home, camere o servizi, prezzi indicativi se li hai, come arrivare, contatti. Se in una lingua il sito è tradotto solo a metà, valuta di non pubblicare quella lingua finché non è pronta: una versione con mezze pagine in italiano non aiuta il cliente e confonde Google sulla lingua della pagina.
+
+### 4. Il cambio automatico di lingua: lascialo spento
+
+Wix ha un'opzione che manda il visitatore sulla versione nella lingua del suo browser. Sembra comoda, ma la stessa guida di Wix sul [cambio automatico di lingua](https://support.wix.com/en/article/wix-multilingual-automatically-showing-your-site-to-visitors-in-the-language-of-their-browser) avverte che non è consigliato per i motori di ricerca e può danneggiare la SEO del sito.
+
+Anche Google, nella guida sui [siti in più lingue](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites?hl=it), consiglia di non spostare in automatico le persone da una lingua all'altra in base a quella che pensi sia la loro lingua. Meglio un selettore di lingua ben visibile, in alto, che lasci scegliere il visitatore.
+
+### 5. Se usi i sottodomini: una verifica per lingua
+
+Con le sottocartelle tutte le lingue stanno sotto lo stesso dominio, e in Search Console le vedi insieme. Con i sottodomini è diverso: Wix spiega che i motori di ricerca trattano ogni sottodominio come un sito distinto, e nella guida sulla [verifica dei sottodomini multilingue](https://support.wix.com/en/article/wix-multilingual-verifying-your-multilingual-subdomains-and-submitting-sitemaps-with-google-search-console) indica di verificare ogni sottodominio e inviare la sitemap di ciascuno.
+
+Se hai scelto i sottodomini e in Search Console vedi solo l'italiano, probabilmente manca proprio questo passaggio.
+
+## Negozio, blog e prenotazioni
+
+Le pagine delle app Wix hanno le loro traduzioni. Per i prodotti di Wix Stores, la guida sulla [traduzione del negozio](https://support.wix.com/en/article/translating-your-store-using-wix-multilingual) indica che le impostazioni SEO si traducono prodotto per prodotto. Per il blog, la guida sulla [traduzione del blog](https://support.wix.com/en/article/wix-multilingual-translating-your-blog) spiega che si traducono articoli e categorie, compresi descrizioni e indirizzi.
+
+Non serve tradurre tutto. Un articolo su una sagra del paese forse interessa solo chi abita vicino. Le pagine dei servizi, le domande frequenti degli ospiti e le informazioni pratiche, invece, sono quelle che uno straniero cerca prima di prenotare.
+
+## E gli assistenti AI?
+
+Chi chiede a ChatGPT, Gemini o Perplexity «a farm stay near the hills with cooking classes» riceve risposte costruite anche leggendo pagine web. Una pagina inglese con testo vero, titolo chiaro e servizi scritti per esteso è più facile da capire di una pagina con le foto e due righe tradotte in automatico. Nessuno può garantirti di essere consigliato, ma una versione inglese completa è il minimo perché il tuo sito possa essere letto da chi cerca in inglese.
+
+## Come controllare il risultato
+
+Dopo qualche settimana apri Search Console e, nel report sul rendimento, filtra per pagina: scrivi /en/ (o il codice della tua lingua) e guarda se le pagine tradotte compaiono nelle ricerche. Con lo strumento di controllo di un indirizzo puoi vedere se una singola pagina inglese è indicizzata. Se non lo è, ricomincia dai punti 3 e 1.
+
+## Se non hai tempo di farlo da solo
+
+Se hai un sito Wix in più lingue e non sai da dove cominciare con titoli, indirizzi e controlli, possiamo guardarlo insieme: [prenota la consulenza gratuita](/#attiva).
